@@ -1,0 +1,69 @@
+---
+title: "Fastest veterans"
+---
+
+```{r}
+library(tidyverse)
+
+results <- read_csv("data/results.csv", show_col_types = FALSE, guess_max = 20000)
+format_time <- \(s) sprintf("%d:%02d:%02d", s %/% 3600, (s %% 3600) %/% 60, s %% 60)
+groups <- c("40-49", "50-59", "60-69", "70+")
+
+finished <- results |> filter(status == "finished", course == "standard", !is.na(time_s))
+
+# Each runner's fastest time within each age group.
+veterans <- finished |>
+  filter(age >= 40) |>
+  mutate(
+    age_group = cut(age, c(39, 49, 59, 69, Inf), labels = groups),
+    field = recode_values(sex, "F" ~ "Women", "M" ~ "Men")
+  ) |>
+  arrange(time_s) |>
+  distinct(person_id, age_group, .keep_all = TRUE) |>
+  mutate(rank = min_rank(time_s), .by = c(field, age_group))
+
+top_ten <- function(who) {
+  for (g in groups) {
+    cat("\n\n### ", who, " ", g, "\n\n", sep = "")
+    veterans |>
+      filter(field == who, age_group == g, rank <= 10) |>
+      transmute(Rank = rank, Name = name, Time = format_time(time_s), Age = age, Year = season) |>
+      knitr::kable(align = "rlrrr") |>
+      print()
+  }
+}
+```
+
+The fastest known time in each age group, on the standard course.
+
+```{r}
+veterans |>
+  filter(rank == 1) |>
+  transmute(`Age group` = age_group, field, best = str_glue("{name}, {format_time(time_s)} (age {age}, {season})")) |>
+  summarise(best = str_flatten(best, "; "), .by = c(`Age group`, field)) |>
+  pivot_wider(names_from = field, values_from = best) |>
+  arrange(`Age group`) |>
+  select(`Age group`, Women, Men) |>
+  knitr::kable()
+```
+
+::: {.callout-note}
+## These lists have gaps
+Age comes from year of birth, which is missing for `r scales::percent(mean(is.na(finished$age)), accuracy = 1)` of standard-course finishes, so some fast veterans will not appear. Someone born late in December can be listed one year too old. The adjusted courses of 2004, 2019 and 2020 are left out. If you know of a missing time, please [open an issue](https://github.com/MattBixley/kepler/issues).
+:::
+
+Each runner appears once per age group, with their best time.
+
+## Women
+
+```{r}
+#| results: asis
+top_ten("Women")
+```
+
+## Men
+
+```{r}
+#| results: asis
+top_ten("Men")
+```

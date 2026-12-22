@@ -51,3 +51,8 @@ test_that("manual merges are applied", {
   expect_false(anyNA(id_of(c(manual$key_a, manual$key_b))))
   expect_equal(id_of(manual$key_a), id_of(manual$key_b))
 })
+
+test_that("age is race year minus birth year, including the postponed 2021 race", {
+  known <- filter(results, !is.na(yob))
+  expect_equal(known$age, known$season - known$yob)
+})

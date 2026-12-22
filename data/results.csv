@@ -11861,397 +11861,397 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,age,cit
 2020,KC06452,Robbie Ford,M,DNS,,,,adjusted,,,,,,147,official,,Robbie Ford,FALSE,FALSE,FALSE,FALSE,name:robbie ford|M
 2020,KC04795,Steven Pleciak,M,DNS,,,,adjusted,,,,,,379,official,,Steven Pleciak,FALSE,FALSE,FALSE,FALSE,name:steven pleciak|M
 2020,KC06457,William Styles,M,DNS,,,,adjusted,,,,,,458,official,,William Styles,FALSE,FALSE,FALSE,FALSE,name:william styles|M
-2021,KC05662,Daniel Jones,M,finished,1,1,16657,standard,1990,32,Wellington,NZL,,189,both,exact,Daniel Jones,FALSE,FALSE,FALSE,FALSE,duv:729630
-2021,KC06458,David Haunschmidt,M,finished,2,2,17798,standard,1989,33,Wellington,NZL,,158,both,exact,David Haunschmidt,FALSE,FALSE,FALSE,FALSE,duv:1365460
-2021,KC05402,Andy Good,M,finished,3,3,18324,standard,1987,35,Christchurch,NZL,,138,both,exact,Andy Good,FALSE,FALSE,FALSE,FALSE,duv:883727
-2021,KC05679,Greg Bassam,M,finished,4,4,19213,standard,1986,36,Tauranga,NZL,,17,both,same_time_similar_name,Gregory Bassam,FALSE,FALSE,FALSE,FALSE,duv:1187852
-2021,KC06189,Daniele Danesin,M,finished,5,5,19283,standard,1985,37,Christchurch,ITA,,90,both,exact,Daniele Danesin,FALSE,FALSE,FALSE,FALSE,duv:1388040
-2021,KC06459,Ruth Charlotte Croft,F,finished,6,1,19589,standard,1989,33,Greymouth,NZL,,81,both,same_time_similar_name,Ruth Croft,FALSE,FALSE,FALSE,FALSE,duv:402389
-2021,KC06460,Gavin Dale,M,finished,7,6,19993,standard,1994,28,Fairlie,GBR,,89,both,exact,Gavin Dale,FALSE,FALSE,FALSE,FALSE,duv:1469035
-2021,KC06199,Louis Schindler,M,finished,8,7,20308,standard,1977,45,Nelson,NZL,,334,both,exact,Louis Schindler,FALSE,FALSE,FALSE,FALSE,duv:1246056
-2021,KC05668,Martin Gaffuri,M,finished,9,8,20361,standard,1985,37,Val-de-Charmey,FRA,,424,both,exact,Martin Gaffuri,FALSE,FALSE,FALSE,FALSE,duv:192324
-2021,KC06461,Nicholas Cox,M,finished,10,9,20473,standard,1989,33,Porirua,NZL,,80,both,exact,Nicholas Cox,FALSE,FALSE,FALSE,FALSE,duv:1328589
+2021,KC05662,Daniel Jones,M,finished,1,1,16657,standard,1990,31,Wellington,NZL,,189,both,exact,Daniel Jones,FALSE,FALSE,FALSE,FALSE,duv:729630
+2021,KC06458,David Haunschmidt,M,finished,2,2,17798,standard,1989,32,Wellington,NZL,,158,both,exact,David Haunschmidt,FALSE,FALSE,FALSE,FALSE,duv:1365460
+2021,KC05402,Andy Good,M,finished,3,3,18324,standard,1987,34,Christchurch,NZL,,138,both,exact,Andy Good,FALSE,FALSE,FALSE,FALSE,duv:883727
+2021,KC05679,Greg Bassam,M,finished,4,4,19213,standard,1986,35,Tauranga,NZL,,17,both,same_time_similar_name,Gregory Bassam,FALSE,FALSE,FALSE,FALSE,duv:1187852
+2021,KC06189,Daniele Danesin,M,finished,5,5,19283,standard,1985,36,Christchurch,ITA,,90,both,exact,Daniele Danesin,FALSE,FALSE,FALSE,FALSE,duv:1388040
+2021,KC06459,Ruth Charlotte Croft,F,finished,6,1,19589,standard,1989,32,Greymouth,NZL,,81,both,same_time_similar_name,Ruth Croft,FALSE,FALSE,FALSE,FALSE,duv:402389
+2021,KC06460,Gavin Dale,M,finished,7,6,19993,standard,1994,27,Fairlie,GBR,,89,both,exact,Gavin Dale,FALSE,FALSE,FALSE,FALSE,duv:1469035
+2021,KC06199,Louis Schindler,M,finished,8,7,20308,standard,1977,44,Nelson,NZL,,334,both,exact,Louis Schindler,FALSE,FALSE,FALSE,FALSE,duv:1246056
+2021,KC05668,Martin Gaffuri,M,finished,9,8,20361,standard,1985,36,Val-de-Charmey,FRA,,424,both,exact,Martin Gaffuri,FALSE,FALSE,FALSE,FALSE,duv:192324
+2021,KC06461,Nicholas Cox,M,finished,10,9,20473,standard,1989,32,Porirua,NZL,,80,both,exact,Nicholas Cox,FALSE,FALSE,FALSE,FALSE,duv:1328589
 2021,KC06462,Jason Palmer,M,finished,11,10,21014,standard,,,Balclutha,NZL,,281,both,exact,Jason Palmer,FALSE,FALSE,FALSE,FALSE,duv:1345844
-2021,KC05670,Nancy Jiang,F,finished,12,2,21192,standard,1990,32,Queenstown,NZL,,188,both,exact,Nancy Jiang,FALSE,FALSE,FALSE,FALSE,duv:1028481
-2021,KC06463,Sam MacAulay,M,finished,13,11,21214,standard,1993,29,Dunedin,NZL,,222,both,exact,Sam Macaulay,FALSE,FALSE,FALSE,FALSE,duv:1558641
+2021,KC05670,Nancy Jiang,F,finished,12,2,21192,standard,1990,31,Queenstown,NZL,,188,both,exact,Nancy Jiang,FALSE,FALSE,FALSE,FALSE,duv:1028481
+2021,KC06463,Sam MacAulay,M,finished,13,11,21214,standard,1993,28,Dunedin,NZL,,222,both,exact,Sam Macaulay,FALSE,FALSE,FALSE,FALSE,duv:1558641
 2021,KC06464,Sarn Hunnisett,M,finished,14,12,21233,standard,,,Invercargill,NZL,,180,both,exact,Sarn Hunnisett,FALSE,FALSE,FALSE,FALSE,duv:1552566
-2021,KC05936,Hamish Laing,M,finished,15,13,21386,standard,1992,30,Wellington,NZL,,200,both,exact,Hamish Laing,FALSE,FALSE,FALSE,FALSE,duv:1328593
-2021,KC06465,Brendan Clark,M,finished,16,14,21605,standard,1981,41,Wanaka,NZL,,73,both,exact,Brendan Clark,FALSE,FALSE,FALSE,FALSE,duv:200669
-2021,KC05665,Hywel Dinnick,M,finished,17,15,21629,standard,1989,33,Queenstown,GBR,,99,both,exact,Hywel Dinnick,FALSE,FALSE,FALSE,FALSE,duv:389898
-2021,KC06466,Dayle Mclauchlan,M,finished,18,16,21630,standard,1980,42,Christchurch,NZL,,243,both,exact,Dayle Mclauchlan,FALSE,FALSE,FALSE,FALSE,duv:1388054
+2021,KC05936,Hamish Laing,M,finished,15,13,21386,standard,1992,29,Wellington,NZL,,200,both,exact,Hamish Laing,FALSE,FALSE,FALSE,FALSE,duv:1328593
+2021,KC06465,Brendan Clark,M,finished,16,14,21605,standard,1981,40,Wanaka,NZL,,73,both,exact,Brendan Clark,FALSE,FALSE,FALSE,FALSE,duv:200669
+2021,KC05665,Hywel Dinnick,M,finished,17,15,21629,standard,1989,32,Queenstown,GBR,,99,both,exact,Hywel Dinnick,FALSE,FALSE,FALSE,FALSE,duv:389898
+2021,KC06466,Dayle Mclauchlan,M,finished,18,16,21630,standard,1980,41,Christchurch,NZL,,243,both,exact,Dayle Mclauchlan,FALSE,FALSE,FALSE,FALSE,duv:1388054
 2021,KC03716,Kristian Day,M,finished,19,17,21939,standard,,,LowerHutt,NZL,,95,both,exact,Kristian Day,FALSE,FALSE,FALSE,FALSE,duv:167455
-2021,KC06467,Katie Morgan,F,finished,20,3,22004,standard,1989,33,Fairlie,AUS,,262,both,exact,Katie Morgan,FALSE,FALSE,FALSE,FALSE,duv:875975
-2021,KC06468,George Hedley,M,finished,21,18,22138,standard,1989,33,Queenstown,NZL,,161,both,exact,George Hedley,FALSE,FALSE,FALSE,FALSE,duv:1527810
-2021,KC06469,Stuart Munro,M,finished,22,19,22232,standard,1985,37,Wellington,NZL,,266,both,exact,Stuart Munro,FALSE,FALSE,FALSE,FALSE,duv:1388064
+2021,KC06467,Katie Morgan,F,finished,20,3,22004,standard,1989,32,Fairlie,AUS,,262,both,exact,Katie Morgan,FALSE,FALSE,FALSE,FALSE,duv:875975
+2021,KC06468,George Hedley,M,finished,21,18,22138,standard,1989,32,Queenstown,NZL,,161,both,exact,George Hedley,FALSE,FALSE,FALSE,FALSE,duv:1527810
+2021,KC06469,Stuart Munro,M,finished,22,19,22232,standard,1985,36,Wellington,NZL,,266,both,exact,Stuart Munro,FALSE,FALSE,FALSE,FALSE,duv:1388064
 2021,KC06470,Ben Phillipson,M,finished,23,20,22477,standard,,,Queenstown,NZL,,287,both,exact,Ben Phillipson,FALSE,FALSE,FALSE,FALSE,duv:1527813
-2021,KC06471,Ben Gatting,M,finished,24,21,22496,standard,1996,26,Auckland,NZL,,132,both,exact,Ben Gatting,FALSE,FALSE,FALSE,FALSE,duv:1730748
+2021,KC06471,Ben Gatting,M,finished,24,21,22496,standard,1996,25,Auckland,NZL,,132,both,exact,Ben Gatting,FALSE,FALSE,FALSE,FALSE,duv:1730748
 2021,KC06472,Thomas Wardhaugh,M,finished,25,22,22601,standard,,,Dunedin,NZL,,397,both,exact,Thomas Wardhaugh,FALSE,FALSE,FALSE,FALSE,duv:1730749
 2021,KC06473,Genevieve Coffey,F,finished,26,4,22696,standard,,,Lower Hutt,NZL,,76,both,exact,Genevieve Coffey,FALSE,FALSE,FALSE,FALSE,duv:1073357
 2021,KC05956,Nikki Dukes,F,finished,27,5,22857,standard,,,Whangaparaoa,NZL,,106,both,exact,Nikki Dukes,FALSE,FALSE,FALSE,FALSE,duv:1440824
 2021,KC06474,Evan Caygill,M,finished,28,23,22920,standard,,,Christchurch,NZL,,64,both,exact,Evan Caygill,FALSE,FALSE,FALSE,FALSE,duv:1730750
-2021,KC06475,Kit Bennett,M,finished,29,24,23033,standard,1991,31,Wellington,NZL,,23,both,exact,Kit Bennett,FALSE,FALSE,FALSE,FALSE,duv:1730751
+2021,KC06475,Kit Bennett,M,finished,29,24,23033,standard,1991,30,Wellington,NZL,,23,both,exact,Kit Bennett,FALSE,FALSE,FALSE,FALSE,duv:1730751
 2021,KC06203,Adam Sharman,M,finished,30,25,23085,standard,,,Wanaka,NZL,,340,both,exact,Adam Sharman,FALSE,FALSE,FALSE,FALSE,duv:1536490
-2021,KC04486,James MacMillan Armstrong,M,finished,31,26,23306,standard,1978,44,Te Anau,NZL,,223,both,exact,James Macmillan Armstrong,FALSE,FALSE,FALSE,FALSE,duv:480675
-2021,KC05228,Takaaki Hatanaka,M,finished,32,27,23410,standard,1976,46,Hamilton,JPN,,157,both,exact,Takaaki Hatanaka,FALSE,FALSE,FALSE,FALSE,duv:910733
-2021,KC04201,Matthew Gummer,M,finished,33,28,23666,standard,1986,36,Christchurch,NZL,,145,both,exact,Matthew Gummer,FALSE,FALSE,FALSE,FALSE,duv:368036
+2021,KC04486,James MacMillan Armstrong,M,finished,31,26,23306,standard,1978,43,Te Anau,NZL,,223,both,exact,James Macmillan Armstrong,FALSE,FALSE,FALSE,FALSE,duv:480675
+2021,KC05228,Takaaki Hatanaka,M,finished,32,27,23410,standard,1976,45,Hamilton,JPN,,157,both,exact,Takaaki Hatanaka,FALSE,FALSE,FALSE,FALSE,duv:910733
+2021,KC04201,Matthew Gummer,M,finished,33,28,23666,standard,1986,35,Christchurch,NZL,,145,both,exact,Matthew Gummer,FALSE,FALSE,FALSE,FALSE,duv:368036
 2021,KC06476,Joshua Murray,M,finished,34,29,23725,standard,,,Auckland,NZL,,268,both,exact,Joshua Murray,FALSE,FALSE,FALSE,FALSE,duv:1730752
 2021,KC05079,Bryan Stout,M,finished,35,30,23938,standard,,,Invercargill,NZL,,360,both,exact,Bryan Stout,FALSE,FALSE,FALSE,FALSE,duv:752858
-2021,KC05183,Adam Carlson,M,finished,36,31,24014,standard,1977,45,Arthurs Point,NZL,,60,both,exact,Adam Carlson,FALSE,FALSE,FALSE,FALSE,duv:862628
-2021,KC06477,Richard Campbell,M,finished,37,32,24041,standard,1982,40,Dunedin,NZL,,56,both,exact,Richard Campbell,FALSE,FALSE,FALSE,FALSE,duv:169125
-2021,KC06478,Butch Borlase,M,finished,38,33,24077,standard,1972,50,Wellington,NZL,,33,both,exact,Butch Borlase,FALSE,FALSE,FALSE,FALSE,duv:1730753
-2021,KC06479,Alex Charlick,M,finished,39,34,24150,standard,1993,29,Queenstown,NZL,,69,both,exact,Alex Charlick,FALSE,FALSE,FALSE,FALSE,duv:1730754
-2021,KC06480,Joshua Moon,M,finished,40,35,24206,standard,1986,36,Christchurch,NZL,,261,both,exact,Joshua Moon,FALSE,FALSE,FALSE,FALSE,duv:1730755
-2021,KC06481,Damon Aitken,M,finished,41,36,24211,standard,1973,49,Auckland,NZL,,3,both,exact,Damon Aitken,FALSE,FALSE,FALSE,FALSE,duv:912965
-2021,KC06482,Dominic Douglas,M,finished,42,37,24215,standard,1987,35,South Yarra,AUS,,104,both,exact,Dominic Douglas,FALSE,FALSE,FALSE,FALSE,duv:1082136
-2021,KC06483,Richard Ablitt,M,finished,43,38,24258,standard,1979,43,Christchurch,GBR,,1,both,exact,Richard Ablitt,FALSE,FALSE,FALSE,FALSE,duv:1233022
-2021,KC06229,Jessica Campbell,F,finished,44,6,24289,standard,1986,36,Christchurch,AUS,,54,both,exact,Jessica Campbell,FALSE,FALSE,FALSE,FALSE,duv:1178176
-2021,KC06221,Mark Robinson,M,finished,45,39,24525,standard,1983,39,Christchurch,NZL,,318,both,exact,Mark Robinson,FALSE,FALSE,FALSE,FALSE,duv:1455724
-2021,KC06220,Jamie Hall,M,finished,46,40,24670,standard,1992,30,Rotorua,NZL,,146,both,exact,Jamie Hall,FALSE,FALSE,FALSE,FALSE,duv:509674
-2021,KC05464,Catherine Calverley,F,finished,47,7,24720,standard,1986,36,Christchurch,NZL,,52,both,exact,Catherine Calverley,FALSE,FALSE,FALSE,FALSE,duv:1039856
-2021,KC06484,Bridget Douglas,F,finished,48,8,24734,standard,1971,51,Wellington,NZL,,102,both,exact,Bridget Douglas,FALSE,FALSE,FALSE,FALSE,duv:1730756
+2021,KC05183,Adam Carlson,M,finished,36,31,24014,standard,1977,44,Arthurs Point,NZL,,60,both,exact,Adam Carlson,FALSE,FALSE,FALSE,FALSE,duv:862628
+2021,KC06477,Richard Campbell,M,finished,37,32,24041,standard,1982,39,Dunedin,NZL,,56,both,exact,Richard Campbell,FALSE,FALSE,FALSE,FALSE,duv:169125
+2021,KC06478,Butch Borlase,M,finished,38,33,24077,standard,1972,49,Wellington,NZL,,33,both,exact,Butch Borlase,FALSE,FALSE,FALSE,FALSE,duv:1730753
+2021,KC06479,Alex Charlick,M,finished,39,34,24150,standard,1993,28,Queenstown,NZL,,69,both,exact,Alex Charlick,FALSE,FALSE,FALSE,FALSE,duv:1730754
+2021,KC06480,Joshua Moon,M,finished,40,35,24206,standard,1986,35,Christchurch,NZL,,261,both,exact,Joshua Moon,FALSE,FALSE,FALSE,FALSE,duv:1730755
+2021,KC06481,Damon Aitken,M,finished,41,36,24211,standard,1973,48,Auckland,NZL,,3,both,exact,Damon Aitken,FALSE,FALSE,FALSE,FALSE,duv:912965
+2021,KC06482,Dominic Douglas,M,finished,42,37,24215,standard,1987,34,South Yarra,AUS,,104,both,exact,Dominic Douglas,FALSE,FALSE,FALSE,FALSE,duv:1082136
+2021,KC06483,Richard Ablitt,M,finished,43,38,24258,standard,1979,42,Christchurch,GBR,,1,both,exact,Richard Ablitt,FALSE,FALSE,FALSE,FALSE,duv:1233022
+2021,KC06229,Jessica Campbell,F,finished,44,6,24289,standard,1986,35,Christchurch,AUS,,54,both,exact,Jessica Campbell,FALSE,FALSE,FALSE,FALSE,duv:1178176
+2021,KC06221,Mark Robinson,M,finished,45,39,24525,standard,1983,38,Christchurch,NZL,,318,both,exact,Mark Robinson,FALSE,FALSE,FALSE,FALSE,duv:1455724
+2021,KC06220,Jamie Hall,M,finished,46,40,24670,standard,1992,29,Rotorua,NZL,,146,both,exact,Jamie Hall,FALSE,FALSE,FALSE,FALSE,duv:509674
+2021,KC05464,Catherine Calverley,F,finished,47,7,24720,standard,1986,35,Christchurch,NZL,,52,both,exact,Catherine Calverley,FALSE,FALSE,FALSE,FALSE,duv:1039856
+2021,KC06484,Bridget Douglas,F,finished,48,8,24734,standard,1971,50,Wellington,NZL,,102,both,exact,Bridget Douglas,FALSE,FALSE,FALSE,FALSE,duv:1730756
 2021,KC06485,Matthew Raill,M,finished,49,41,24811,standard,,,Auckland,NZL,,297,both,exact,Matthew Raill,FALSE,FALSE,FALSE,FALSE,duv:1730757
 2021,KC05616,Kristy Eyles,F,finished,50,9,24883,standard,,,Dunedin,NZL,,116,both,exact,Kristy Eyles,FALSE,FALSE,FALSE,FALSE,duv:1039943
-2021,KC06486,Gwynfor Ashcroft,M,finished,51,42,24885,standard,1975,47,Napier,CAN,,11,both,same_time_similar_name,Gwyn Ashcroft,FALSE,FALSE,FALSE,FALSE,duv:803260
-2021,KC06487,Emily Osborne,F,finished,52,10,24920,standard,1992,30,Wellington,CAN,,278,both,exact,Emily Osborne,FALSE,FALSE,FALSE,FALSE,duv:1455534
-2021,KC06488,Brent Marshall,M,finished,53,43,24970,standard,1975,47,Christchurch,NZL,,226,both,exact,Brent Marshall,FALSE,FALSE,FALSE,FALSE,duv:1528054
-2021,KC06489,Chris Atkinson,M,finished,54,44,25124,standard,1971,51,Cambridge,GBR,,13,both,exact,Chris Atkinson,FALSE,FALSE,FALSE,FALSE,duv:653823
-2021,KC06490,Julia Chamberlain,F,finished,55,11,25140,standard,1996,26,Darfield,NZL,,67,both,exact,Julia Chamberlain,FALSE,FALSE,FALSE,FALSE,duv:1730758
-2021,KC02135,John Bayne,M,finished,56,45,25184,standard,1964,58,Dunedin,NZL,,20,both,exact,John Bayne,FALSE,FALSE,FALSE,FALSE,duv:40859
-2021,KC04194,Ruby Muir,F,finished,57,12,25195,standard,1990,32,Wellington,NZL,,265,both,exact,Ruby Muir,FALSE,FALSE,FALSE,FALSE,duv:368030
-2021,KC06491,Rebecca Sheffield,F,finished,58,13,25280,standard,1985,37,Lake Hayes,NZL,,341,both,exact,Rebecca Sheffield,FALSE,FALSE,FALSE,FALSE,duv:1550444
-2021,KC05185,Patrick Fauth,M,finished,59,46,25302,standard,1992,30,Oamaru,NZL,,118,both,exact,Patrick Fauth,FALSE,FALSE,FALSE,FALSE,duv:910697
+2021,KC06486,Gwynfor Ashcroft,M,finished,51,42,24885,standard,1975,46,Napier,CAN,,11,both,same_time_similar_name,Gwyn Ashcroft,FALSE,FALSE,FALSE,FALSE,duv:803260
+2021,KC06487,Emily Osborne,F,finished,52,10,24920,standard,1992,29,Wellington,CAN,,278,both,exact,Emily Osborne,FALSE,FALSE,FALSE,FALSE,duv:1455534
+2021,KC06488,Brent Marshall,M,finished,53,43,24970,standard,1975,46,Christchurch,NZL,,226,both,exact,Brent Marshall,FALSE,FALSE,FALSE,FALSE,duv:1528054
+2021,KC06489,Chris Atkinson,M,finished,54,44,25124,standard,1971,50,Cambridge,GBR,,13,both,exact,Chris Atkinson,FALSE,FALSE,FALSE,FALSE,duv:653823
+2021,KC06490,Julia Chamberlain,F,finished,55,11,25140,standard,1996,25,Darfield,NZL,,67,both,exact,Julia Chamberlain,FALSE,FALSE,FALSE,FALSE,duv:1730758
+2021,KC02135,John Bayne,M,finished,56,45,25184,standard,1964,57,Dunedin,NZL,,20,both,exact,John Bayne,FALSE,FALSE,FALSE,FALSE,duv:40859
+2021,KC04194,Ruby Muir,F,finished,57,12,25195,standard,1990,31,Wellington,NZL,,265,both,exact,Ruby Muir,FALSE,FALSE,FALSE,FALSE,duv:368030
+2021,KC06491,Rebecca Sheffield,F,finished,58,13,25280,standard,1985,36,Lake Hayes,NZL,,341,both,exact,Rebecca Sheffield,FALSE,FALSE,FALSE,FALSE,duv:1550444
+2021,KC05185,Patrick Fauth,M,finished,59,46,25302,standard,1992,29,Oamaru,NZL,,118,both,exact,Patrick Fauth,FALSE,FALSE,FALSE,FALSE,duv:910697
 2021,KC06492,Tiaan Mckinnel,M,finished,60,47,25338,standard,,,Ettrick,NZL,,242,both,exact,Tiaan Mckinnel,FALSE,FALSE,FALSE,FALSE,duv:1730759
 2021,KC06493,Joe Stadler,M,finished,61,48,25340,standard,,,Christchurch,NZL,,352,both,exact,Joe Stadler,FALSE,FALSE,FALSE,FALSE,duv:1730760
 2021,KC06255,Lance Cropper,M,finished,62,49,25439,standard,,,Amberley,NZL,,82,both,exact,Lance Cropper,FALSE,FALSE,FALSE,FALSE,duv:1536519
-2021,KC05260,Jason Russell,M,finished,63,50,25612,standard,1976,46,Invercargill,NZL,,328,both,exact,Jason Russell,FALSE,FALSE,FALSE,FALSE,duv:910762
-2021,KC03970,Kelly McFadzien,F,finished,64,14,25627,standard,1980,42,Auckland,NZL,,238,both,exact,Kelly Mcfadzien,FALSE,FALSE,FALSE,FALSE,duv:250202
-2021,KC06494,Barry Harrison,M,finished,65,51,25735,standard,1973,49,Auckland,NZL,,152,both,exact,Barry Harrison,FALSE,FALSE,FALSE,FALSE,duv:509705
-2021,KC06495,Matt Bowater,M,finished,66,52,25782,standard,1995,27,Cromwell,NZL,,35,both,exact,Matt Bowater,FALSE,FALSE,FALSE,FALSE,duv:1168315
-2021,KC06496,Christian Ruegg,M,finished,67,53,25878,standard,1987,35,Christchurch,NZL,,326,both,exact,Christian Ruegg,FALSE,FALSE,FALSE,FALSE,duv:1115574
+2021,KC05260,Jason Russell,M,finished,63,50,25612,standard,1976,45,Invercargill,NZL,,328,both,exact,Jason Russell,FALSE,FALSE,FALSE,FALSE,duv:910762
+2021,KC03970,Kelly McFadzien,F,finished,64,14,25627,standard,1980,41,Auckland,NZL,,238,both,exact,Kelly Mcfadzien,FALSE,FALSE,FALSE,FALSE,duv:250202
+2021,KC06494,Barry Harrison,M,finished,65,51,25735,standard,1973,48,Auckland,NZL,,152,both,exact,Barry Harrison,FALSE,FALSE,FALSE,FALSE,duv:509705
+2021,KC06495,Matt Bowater,M,finished,66,52,25782,standard,1995,26,Cromwell,NZL,,35,both,exact,Matt Bowater,FALSE,FALSE,FALSE,FALSE,duv:1168315
+2021,KC06496,Christian Ruegg,M,finished,67,53,25878,standard,1987,34,Christchurch,NZL,,326,both,exact,Christian Ruegg,FALSE,FALSE,FALSE,FALSE,duv:1115574
 2021,KC04203,Malcolm McLeod,M,finished,68,54,25959,standard,,,Alexandra,NZL,,245,both,exact,Malcolm Mcleod,FALSE,FALSE,FALSE,FALSE,duv:368037
-2021,KC04518,Georgina Toomey,F,finished,69,15,26218,standard,1987,35,Christchurch,NZL,,382,both,exact,Georgina Toomey,FALSE,FALSE,FALSE,FALSE,duv:480699
+2021,KC04518,Georgina Toomey,F,finished,69,15,26218,standard,1987,34,Christchurch,NZL,,382,both,exact,Georgina Toomey,FALSE,FALSE,FALSE,FALSE,duv:480699
 2021,KC06497,Dahna Hunter,F,finished,70,16,26261,standard,,,Queenstown,NZL,,181,both,exact,Dahna Hunter,FALSE,FALSE,FALSE,FALSE,duv:1559035
 2021,KC06498,Scott Fletcher,M,finished,71,55,26341,standard,,,Christchurch,NZL,,122,both,exact,Scott Fletcher,FALSE,FALSE,FALSE,FALSE,duv:1681899
 2021,KC06499,Scott Emmens,M,finished,72,56,26423,standard,,,Christchurch,NZL,,111,both,exact,Scott Emmens,FALSE,FALSE,FALSE,FALSE,duv:1624883
-2021,KC03849,Andrew Stanley,M,finished,73,57,26447,standard,1963,59,Rotorua,NZL,,355,both,exact,Andrew Stanley,FALSE,FALSE,FALSE,FALSE,duv:254284
+2021,KC03849,Andrew Stanley,M,finished,73,57,26447,standard,1963,58,Rotorua,NZL,,355,both,exact,Andrew Stanley,FALSE,FALSE,FALSE,FALSE,duv:254284
 2021,KC06500,Vic Grayling,F,finished,74,17,26463,standard,,,Auckland,NZL,,142,both,exact,Vic Grayling,FALSE,FALSE,FALSE,FALSE,duv:1730761
 2021,KC06277,Gareth Brooks,M,finished,75,58,26547,standard,,,Christchurch,NZL,,45,both,exact,Gareth Brooks,FALSE,FALSE,FALSE,FALSE,duv:1536528
-2021,KC06231,Michelle Ashley,F,finished,76,18,26627,standard,1992,30,Wellington,NZL,,12,both,exact,Michelle Ashley,FALSE,FALSE,FALSE,FALSE,duv:1536506
-2021,KC02615,Matthew Bixley,M,finished,77,59,26657,standard,1972,50,Dunedin,NZL,,27,both,same_time_similar_name,Matt Bixley,FALSE,FALSE,FALSE,FALSE,duv:81731
-2021,KC06501,Shannon Bateup,M,finished,78,60,26706,standard,1989,33,Christchurch,NZL,,18,both,exact,Shannon Bateup,FALSE,FALSE,FALSE,FALSE,duv:1546844
-2021,KC04754,Tania Miller,F,finished,79,19,26723,standard,1973,49,Alexandra,NZL,,253,both,exact,Tania Miller,FALSE,FALSE,FALSE,FALSE,duv:508691
+2021,KC06231,Michelle Ashley,F,finished,76,18,26627,standard,1992,29,Wellington,NZL,,12,both,exact,Michelle Ashley,FALSE,FALSE,FALSE,FALSE,duv:1536506
+2021,KC02615,Matthew Bixley,M,finished,77,59,26657,standard,1972,49,Dunedin,NZL,,27,both,same_time_similar_name,Matt Bixley,FALSE,FALSE,FALSE,FALSE,duv:81731
+2021,KC06501,Shannon Bateup,M,finished,78,60,26706,standard,1989,32,Christchurch,NZL,,18,both,exact,Shannon Bateup,FALSE,FALSE,FALSE,FALSE,duv:1546844
+2021,KC04754,Tania Miller,F,finished,79,19,26723,standard,1973,48,Alexandra,NZL,,253,both,exact,Tania Miller,FALSE,FALSE,FALSE,FALSE,duv:508691
 2021,KC06502,Harry Gaddum,M,finished,80,61,26767,standard,,,Hasttings,NZL,,431,both,exact,Harry Gaddum,FALSE,FALSE,FALSE,FALSE,duv:1730762
-2021,KC03075,Dave Heatley,M,finished,81,62,26855,standard,1961,61,Lower Hutt,NZL,,160,both,exact,Dave Heatley,FALSE,FALSE,FALSE,FALSE,duv:50330
-2021,KC06503,Christian Stockle,M,finished,82,63,26870,standard,1977,45,Auckland,NZL,,430,both,exact,Christian Stockle,FALSE,FALSE,FALSE,FALSE,duv:509582
+2021,KC03075,Dave Heatley,M,finished,81,62,26855,standard,1961,60,Lower Hutt,NZL,,160,both,exact,Dave Heatley,FALSE,FALSE,FALSE,FALSE,duv:50330
+2021,KC06503,Christian Stockle,M,finished,82,63,26870,standard,1977,44,Auckland,NZL,,430,both,exact,Christian Stockle,FALSE,FALSE,FALSE,FALSE,duv:509582
 2021,KC06504,Peter Stevens,M,finished,83,64,26887,standard,,,Rosedale,NZL,,358,both,exact,Peter Stevens,FALSE,FALSE,FALSE,FALSE,duv:1730763
 2021,KC06505,Arthur Davey,M,finished,84,65,27009,standard,,,Lower Shotover,NZL,,92,both,exact,Arthur Davey,FALSE,FALSE,FALSE,FALSE,duv:1730764
 2021,KC06506,Carlos da Costa,M,finished,85,66,27096,standard,,,Christchurch,NZL,,87,both,exact,Carlos Da Costa,FALSE,FALSE,FALSE,FALSE,duv:1730765
 2021,KC06507,Tanya da Costa,F,finished,85,20,27096,standard,,,Christchurch,NZL,,88,both,exact,Tanya Da Costa,FALSE,FALSE,FALSE,FALSE,duv:1730766
-2021,KC04262,David Mavor,M,finished,87,67,27109,standard,1968,54,Ashburton,NZL,,233,both,exact,David Mavor,FALSE,FALSE,FALSE,FALSE,duv:368085
-2021,KC06508,Frances Redmond,F,finished,87,21,27109,standard,1997,25,Auckland,NZL,,299,both,exact,Frances Redmond,FALSE,FALSE,FALSE,FALSE,duv:1730767
-2021,KC06387,James Rees,M,finished,89,68,27147,standard,1987,35,Wellington,NZL,,304,both,same_time_similar_name,James Rees Phillips,FALSE,FALSE,FALSE,FALSE,duv:1536596
+2021,KC04262,David Mavor,M,finished,87,67,27109,standard,1968,53,Ashburton,NZL,,233,both,exact,David Mavor,FALSE,FALSE,FALSE,FALSE,duv:368085
+2021,KC06508,Frances Redmond,F,finished,87,21,27109,standard,1997,24,Auckland,NZL,,299,both,exact,Frances Redmond,FALSE,FALSE,FALSE,FALSE,duv:1730767
+2021,KC06387,James Rees,M,finished,89,68,27147,standard,1987,34,Wellington,NZL,,304,both,same_time_similar_name,James Rees Phillips,FALSE,FALSE,FALSE,FALSE,duv:1536596
 2021,KC06509,Phil Lindsay,M,finished,90,69,27180,standard,,,Christchurch,NZL,,217,both,exact,Phil Lindsay,FALSE,FALSE,FALSE,FALSE,duv:1042140
 2021,KC06510,John Lang,M,finished,91,70,27202,standard,,,Matakohe,NZL,,204,both,exact,John Lang,FALSE,FALSE,FALSE,FALSE,duv:1730768
-2021,KC05991,David Maw,M,finished,92,71,27221,standard,1979,43,Barrhill,NZL,,234,both,exact,David Maw,FALSE,FALSE,FALSE,FALSE,duv:1440838
-2021,KC05302,Olivia Roborgh,F,finished,93,22,27255,standard,1979,43,Queenstown,NZL,,319,both,exact,Olivia Roborgh,FALSE,FALSE,FALSE,FALSE,duv:910788
-2021,KC03896,Glen Christiansen,M,finished,94,72,27260,standard,1975,47,Cromwell,NZL,,72,both,exact,Glen Christiansen,FALSE,FALSE,FALSE,FALSE,duv:254321
-2021,KC06511,Randy van der Gracht,M,finished,95,73,27347,standard,1993,29,Queenstown,CAN,,388,both,exact,Randy Van Der Gracht,FALSE,FALSE,FALSE,FALSE,duv:1546842
+2021,KC05991,David Maw,M,finished,92,71,27221,standard,1979,42,Barrhill,NZL,,234,both,exact,David Maw,FALSE,FALSE,FALSE,FALSE,duv:1440838
+2021,KC05302,Olivia Roborgh,F,finished,93,22,27255,standard,1979,42,Queenstown,NZL,,319,both,exact,Olivia Roborgh,FALSE,FALSE,FALSE,FALSE,duv:910788
+2021,KC03896,Glen Christiansen,M,finished,94,72,27260,standard,1975,46,Cromwell,NZL,,72,both,exact,Glen Christiansen,FALSE,FALSE,FALSE,FALSE,duv:254321
+2021,KC06511,Randy van der Gracht,M,finished,95,73,27347,standard,1993,28,Queenstown,CAN,,388,both,exact,Randy Van Der Gracht,FALSE,FALSE,FALSE,FALSE,duv:1546842
 2021,KC06350,Matt Halverson,M,finished,96,74,27387,standard,,,Christchurch,NZL,,147,both,exact,Matt Halverson,FALSE,FALSE,FALSE,FALSE,duv:1536573
 2021,KC06512,Cushla Holdaway,F,finished,97,23,27515,standard,,,Methven,NZL,,171,both,exact,Cushla Holdaway,FALSE,FALSE,FALSE,FALSE,duv:1730769
-2021,KC06513,Emily Marfell,F,finished,98,24,27581,standard,1978,44,Blenheim,NZL,,224,both,exact,Emily Marfell,FALSE,FALSE,FALSE,FALSE,duv:1550471
+2021,KC06513,Emily Marfell,F,finished,98,24,27581,standard,1978,43,Blenheim,NZL,,224,both,exact,Emily Marfell,FALSE,FALSE,FALSE,FALSE,duv:1550471
 2021,KC06514,Mike Casey,M,finished,99,75,27583,standard,,,Cromwell,AUS,,63,both,exact,Mike Casey,FALSE,FALSE,FALSE,FALSE,duv:400097
-2021,KC06515,Paul Lenihan,M,finished,100,76,27697,standard,1988,34,Warkworth,NZL,,213,both,exact,Paul Lenihan,FALSE,FALSE,FALSE,FALSE,duv:1730770
-2021,KC02764,Anton Marsden,M,finished,101,77,27717,standard,1976,46,Wellington,NZL,,225,both,exact,Anton Marsden,FALSE,FALSE,FALSE,FALSE,duv:107940
-2021,KC06516,Peter van Keulen,M,finished,102,78,27731,standard,1970,52,Christchurch,NZL,,390,both,exact,Peter Van Keulen,FALSE,FALSE,FALSE,FALSE,duv:1570234
-2021,KC06517,Emma Suttie,F,finished,103,25,27752,standard,1975,47,Pyes P?,NZL,,367,both,exact,Emma Suttie,FALSE,FALSE,FALSE,FALSE,duv:1250480
-2021,KC06518,Jonathan Evans,M,finished,104,79,27777,standard,1982,40,Wellington,NZL,,114,both,exact,Jonathan Evans,FALSE,FALSE,FALSE,FALSE,duv:913026
+2021,KC06515,Paul Lenihan,M,finished,100,76,27697,standard,1988,33,Warkworth,NZL,,213,both,exact,Paul Lenihan,FALSE,FALSE,FALSE,FALSE,duv:1730770
+2021,KC02764,Anton Marsden,M,finished,101,77,27717,standard,1976,45,Wellington,NZL,,225,both,exact,Anton Marsden,FALSE,FALSE,FALSE,FALSE,duv:107940
+2021,KC06516,Peter van Keulen,M,finished,102,78,27731,standard,1970,51,Christchurch,NZL,,390,both,exact,Peter Van Keulen,FALSE,FALSE,FALSE,FALSE,duv:1570234
+2021,KC06517,Emma Suttie,F,finished,103,25,27752,standard,1975,46,Pyes P?,NZL,,367,both,exact,Emma Suttie,FALSE,FALSE,FALSE,FALSE,duv:1250480
+2021,KC06518,Jonathan Evans,M,finished,104,79,27777,standard,1982,39,Wellington,NZL,,114,both,exact,Jonathan Evans,FALSE,FALSE,FALSE,FALSE,duv:913026
 2021,KC06519,Kylee Henriksen,F,finished,105,26,27810,standard,,,Invercargill,NZL,,165,both,exact,Kylee Henriksen,FALSE,FALSE,FALSE,FALSE,duv:1730771
-2021,KC06253,Jennifer Overend,F,finished,106,27,27817,standard,1977,45,Beachlands,NZL,,279,both,exact,Jennifer Overend,FALSE,FALSE,FALSE,FALSE,duv:1455577
+2021,KC06253,Jennifer Overend,F,finished,106,27,27817,standard,1977,44,Beachlands,NZL,,279,both,exact,Jennifer Overend,FALSE,FALSE,FALSE,FALSE,duv:1455577
 2021,KC06520,Naomi Mcgarva,F,finished,107,28,27855,standard,,,Auckland,NZL,,239,both,exact,Naomi Mcgarva,FALSE,FALSE,FALSE,FALSE,duv:1730772
 2021,KC06521,Lena Sutherland,F,finished,108,29,27987,standard,,,Alexandra,NZL,,366,both,exact,Lena Sutherland,FALSE,FALSE,FALSE,FALSE,duv:1730773
-2021,KC06522,Kieran Shanahan,M,finished,109,80,28024,standard,1990,32,Christchurch,NZL,,339,both,exact,Kieran Shanahan,FALSE,FALSE,FALSE,FALSE,duv:1730774
-2021,KC06027,Kirk Pritchard,M,finished,110,81,28063,standard,1983,39,Alexandra,NZL,,294,both,exact,Kirk Pritchard,FALSE,FALSE,FALSE,FALSE,duv:1440853
+2021,KC06522,Kieran Shanahan,M,finished,109,80,28024,standard,1990,31,Christchurch,NZL,,339,both,exact,Kieran Shanahan,FALSE,FALSE,FALSE,FALSE,duv:1730774
+2021,KC06027,Kirk Pritchard,M,finished,110,81,28063,standard,1983,38,Alexandra,NZL,,294,both,exact,Kirk Pritchard,FALSE,FALSE,FALSE,FALSE,duv:1440853
 2021,KC06523,Kayla Redshaw,F,finished,111,30,28116,standard,,,Waitahuna West,NZL,,301,both,exact,Kayla Redshaw,FALSE,FALSE,FALSE,FALSE,duv:1730775
-2021,KC05029,Kent Andrews,M,finished,112,82,28169,standard,1985,37,Jacks Point,NZL,,7,both,exact,Kent Andrews,FALSE,FALSE,FALSE,FALSE,duv:752821
+2021,KC05029,Kent Andrews,M,finished,112,82,28169,standard,1985,36,Jacks Point,NZL,,7,both,exact,Kent Andrews,FALSE,FALSE,FALSE,FALSE,duv:752821
 2021,KC05746,Michael Rountree,M,finished,113,83,28186,standard,,,Wanaka,NZL,,323,both,exact,Michael Rountree,FALSE,FALSE,FALSE,FALSE,duv:1221080
-2021,KC05491,Wayne Campbell,M,finished,114,84,28196,standard,1962,60,Christchurch,NZL,,55,both,exact,Wayne Campbell,FALSE,FALSE,FALSE,FALSE,duv:1039872
+2021,KC05491,Wayne Campbell,M,finished,114,84,28196,standard,1962,59,Christchurch,NZL,,55,both,exact,Wayne Campbell,FALSE,FALSE,FALSE,FALSE,duv:1039872
 2021,KC06296,Scott Patterson,M,finished,115,85,28251,standard,,,Waihopai,NZL,,284,both,exact,Scott Patterson,FALSE,FALSE,FALSE,FALSE,duv:1536539
 2021,KC06279,Lucia Vincent,F,finished,116,31,28284,standard,,,Dunedin,NZL,,394,both,exact,Lucia Vincent,FALSE,FALSE,FALSE,FALSE,duv:1536529
-2021,KC06238,Laura Crossan,F,finished,117,32,28308,standard,1990,32,Te Puke,NZL,,83,both,exact,Laura Crossan,FALSE,FALSE,FALSE,FALSE,duv:1536512
+2021,KC06238,Laura Crossan,F,finished,117,32,28308,standard,1990,31,Te Puke,NZL,,83,both,exact,Laura Crossan,FALSE,FALSE,FALSE,FALSE,duv:1536512
 2021,KC06524,Chris Warren,M,finished,118,86,28426,standard,,,Invercargill,NZL,,398,both,exact,Chris Warren,FALSE,FALSE,FALSE,FALSE,duv:1730776
 2021,KC06525,Mike Steenson,M,finished,119,87,28467,standard,,,Pukekohe,NZL,,356,both,exact,Mike Steenson,FALSE,FALSE,FALSE,FALSE,duv:1127500
 2021,KC06526,Anne Marie Guiney,F,finished,120,33,28529,standard,,,Hamilton,NZL,,144,both,exact,Anne Marie Guiney,FALSE,FALSE,FALSE,FALSE,duv:1730777
-2021,KC06527,Mark La Roche,M,finished,121,88,28551,standard,1968,54,Christchurch,NZL,,198,both,exact,Mark La Roche,FALSE,FALSE,FALSE,FALSE,duv:1730778
-2021,KC06049,James Lambie,M,finished,122,89,28557,standard,1977,45,Dunedin,NZL,,203,both,exact,James Lambie,FALSE,FALSE,FALSE,FALSE,duv:449077
+2021,KC06527,Mark La Roche,M,finished,121,88,28551,standard,1968,53,Christchurch,NZL,,198,both,exact,Mark La Roche,FALSE,FALSE,FALSE,FALSE,duv:1730778
+2021,KC06049,James Lambie,M,finished,122,89,28557,standard,1977,44,Dunedin,NZL,,203,both,exact,James Lambie,FALSE,FALSE,FALSE,FALSE,duv:449077
 2021,KC06528,Michael Stewart,M,finished,123,90,28602,standard,,,Leeston,NZL,,359,both,exact,Michael Stewart,FALSE,FALSE,FALSE,FALSE,duv:1730789
 2021,KC06529,Adam Whitelock,M,finished,124,91,28635,standard,,,Christchurch,NZL,,405,both,exact,Adam Whitelock,FALSE,FALSE,FALSE,FALSE,duv:1730779
 2021,KC05443,Ryan Higgs,M,finished,125,92,28648,standard,,,Christchurch,NZL,,167,both,exact,Ryan Higgs,FALSE,FALSE,FALSE,FALSE,duv:1039843
-2021,KC06530,Danny Brown,M,finished,126,93,28657,standard,1985,37,Auckland,NZL,,47,both,exact,Danny Brown,FALSE,FALSE,FALSE,FALSE,duv:1199136
-2021,KC06531,Kylie Brown,F,finished,126,34,28657,standard,1984,38,Auckland,NZL,,46,both,exact,Kylie Brown,FALSE,FALSE,FALSE,FALSE,duv:1199137
-2021,KC06532,Hayden Walls,M,finished,128,94,28678,standard,1983,39,Christchurch,NZL,,396,both,exact,Hayden Walls,FALSE,FALSE,FALSE,FALSE,duv:1558631
+2021,KC06530,Danny Brown,M,finished,126,93,28657,standard,1985,36,Auckland,NZL,,47,both,exact,Danny Brown,FALSE,FALSE,FALSE,FALSE,duv:1199136
+2021,KC06531,Kylie Brown,F,finished,126,34,28657,standard,1984,37,Auckland,NZL,,46,both,exact,Kylie Brown,FALSE,FALSE,FALSE,FALSE,duv:1199137
+2021,KC06532,Hayden Walls,M,finished,128,94,28678,standard,1983,38,Christchurch,NZL,,396,both,exact,Hayden Walls,FALSE,FALSE,FALSE,FALSE,duv:1558631
 2021,KC06533,Allyse Moffat,F,finished,129,35,28706,standard,,,Invercargill,NZL,,256,both,exact,Allyse Moffat,FALSE,FALSE,FALSE,FALSE,duv:1730780
 2021,KC06534,Alex Adriaens,M,finished,130,95,28711,standard,,,Christchurch,NZL,,2,both,exact,Alex Adriaens,FALSE,FALSE,FALSE,FALSE,duv:1528078
 2021,KC06535,Jesica Lawson,F,finished,131,36,28733,standard,,,Tauranga,NZL,,208,both,exact,Jesica Lawson,FALSE,FALSE,FALSE,FALSE,duv:1730781
-2021,KC06536,Matt Tongue,M,finished,132,96,28754,standard,1977,45,Christchurch,NZL,,381,both,exact,Matt Tongue,FALSE,FALSE,FALSE,FALSE,duv:1544832
-2021,KC06537,Holly Weston,F,finished,133,37,28790,standard,1992,30,Christchurch,GBR,,401,both,exact,Holly Weston,FALSE,FALSE,FALSE,FALSE,duv:1730782
-2021,KC06538,Josie Norris,F,finished,134,38,28797,standard,1989,33,Christchurch,NZL,,274,both,exact,Josie Norris,FALSE,FALSE,FALSE,FALSE,duv:1730783
+2021,KC06536,Matt Tongue,M,finished,132,96,28754,standard,1977,44,Christchurch,NZL,,381,both,exact,Matt Tongue,FALSE,FALSE,FALSE,FALSE,duv:1544832
+2021,KC06537,Holly Weston,F,finished,133,37,28790,standard,1992,29,Christchurch,GBR,,401,both,exact,Holly Weston,FALSE,FALSE,FALSE,FALSE,duv:1730782
+2021,KC06538,Josie Norris,F,finished,134,38,28797,standard,1989,32,Christchurch,NZL,,274,both,exact,Josie Norris,FALSE,FALSE,FALSE,FALSE,duv:1730783
 2021,KC06539,Braden Anderson,M,finished,135,97,28863,standard,,,Te Anau,NZL,,5,both,exact,Braden Anderson,FALSE,FALSE,FALSE,FALSE,duv:1730784
 2021,KC06540,Nicola Chisholm,F,finished,136,39,28872,standard,,,Clyde,NZL,,71,both,exact,Nicola Chisholm,FALSE,FALSE,FALSE,FALSE,duv:1730785
 2021,KC06541,Grace Mitchell,F,finished,137,40,28921,standard,,,Queenstown,NZL,,255,both,exact,Grace Mitchell,FALSE,FALSE,FALSE,FALSE,duv:1552601
-2021,KC06542,Kyle Beachy,M,finished,138,98,28925,standard,1985,37,Wanaka,USA,,21,both,exact,Kyle Beachy,FALSE,FALSE,FALSE,FALSE,duv:1730786
+2021,KC06542,Kyle Beachy,M,finished,138,98,28925,standard,1985,36,Wanaka,USA,,21,both,exact,Kyle Beachy,FALSE,FALSE,FALSE,FALSE,duv:1730786
 2021,KC06543,Felix Valentin,M,finished,139,99,28984,standard,,,Cromwell,NZL,,387,both,exact,Felix Valentin,FALSE,FALSE,FALSE,FALSE,duv:1730787
 2021,KC06544,Michaela Jones,F,finished,140,41,29063,standard,,,Dunedin,NZL,,423,both,exact,Michaela Jones,FALSE,FALSE,FALSE,FALSE,duv:1730788
 2021,KC06545,Hayden Scorringe,M,finished,141,100,29079,standard,,,Dunedin,NZL,,337,both,exact,Hayden Scorringe,FALSE,FALSE,FALSE,FALSE,duv:1706714
-2021,KC06546,Conrad Langridge,M,finished,142,101,29084,standard,1974,48,Auckland,NZL,,205,both,exact,Conrad Langridge,FALSE,FALSE,FALSE,FALSE,duv:1392577
+2021,KC06546,Conrad Langridge,M,finished,142,101,29084,standard,1974,47,Auckland,NZL,,205,both,exact,Conrad Langridge,FALSE,FALSE,FALSE,FALSE,duv:1392577
 2021,KC06547,Toni Sherlock,F,finished,143,42,29131,standard,,,Hamilton,NZL,,342,both,exact,Toni Sherlock,FALSE,FALSE,FALSE,FALSE,duv:1730790
 2021,KC06548,Ryan Monastra,M,finished,144,102,29164,standard,,,Carterton,NZL,,258,both,exact,Ryan Monastra,FALSE,FALSE,FALSE,FALSE,duv:1730791
-2021,KC05191,Glenn Thompson,M,finished,145,103,29221,standard,1983,39,Dunedin,NZL,,376,both,exact,Glenn Thompson,FALSE,FALSE,FALSE,FALSE,duv:910700
-2021,KC06549,Esther O'Sullivan,F,finished,146,43,29260,standard,1979,43,Rotorua,IRL,,275,both,exact,Esther O'Sullivan,FALSE,FALSE,FALSE,FALSE,duv:1419325
-2021,KC06070,Luke Henderson,M,finished,147,104,29270,standard,1992,30,Dunedin,NZL,,163,both,exact,Luke Henderson,FALSE,FALSE,FALSE,FALSE,duv:1440871
+2021,KC05191,Glenn Thompson,M,finished,145,103,29221,standard,1983,38,Dunedin,NZL,,376,both,exact,Glenn Thompson,FALSE,FALSE,FALSE,FALSE,duv:910700
+2021,KC06549,Esther O'Sullivan,F,finished,146,43,29260,standard,1979,42,Rotorua,IRL,,275,both,exact,Esther O'Sullivan,FALSE,FALSE,FALSE,FALSE,duv:1419325
+2021,KC06070,Luke Henderson,M,finished,147,104,29270,standard,1992,29,Dunedin,NZL,,163,both,exact,Luke Henderson,FALSE,FALSE,FALSE,FALSE,duv:1440871
 2021,KC06550,Meg Gibbon,F,finished,148,44,29300,standard,,,Wanaka,NZL,,133,both,exact,Meg Gibbon,FALSE,FALSE,FALSE,FALSE,duv:1730792
-2021,KC06551,Lucas Hill,M,finished,149,105,29335,standard,1992,30,Christchurch,NZL,,169,both,exact,Lucas Hill,FALSE,FALSE,FALSE,FALSE,duv:1730793
-2021,KC00108,Murray Thomas,M,finished,150,106,29348,standard,1962,60,Rolleston,NZL,,375,both,exact,Murray Thomas,FALSE,FALSE,FALSE,FALSE,duv:254401
-2021,KC06552,James Smith,M,finished,151,107,29404,standard,1985,37,Tauranga,NZL,,346,both,exact,James Smith,FALSE,FALSE,FALSE,FALSE,duv:1127504
+2021,KC06551,Lucas Hill,M,finished,149,105,29335,standard,1992,29,Christchurch,NZL,,169,both,exact,Lucas Hill,FALSE,FALSE,FALSE,FALSE,duv:1730793
+2021,KC00108,Murray Thomas,M,finished,150,106,29348,standard,1962,59,Rolleston,NZL,,375,both,exact,Murray Thomas,FALSE,FALSE,FALSE,FALSE,duv:254401
+2021,KC06552,James Smith,M,finished,151,107,29404,standard,1985,36,Tauranga,NZL,,346,both,exact,James Smith,FALSE,FALSE,FALSE,FALSE,duv:1127504
 2021,KC06553,Esther Fogarty,F,finished,152,45,29436,standard,,,Dunedin,NZL,,123,both,exact,Esther Fogarty,FALSE,FALSE,FALSE,FALSE,duv:1730794
 2021,KC06186,Ina Chalmers,F,finished,153,46,29459,standard,,,Lake Hayes,NZL,,66,both,exact,Ina Chalmers,FALSE,FALSE,FALSE,FALSE,duv:1440943
 2021,KC04485,Robert Chadwick,M,finished,154,108,29551,standard,,,Dunedin,NZL,,65,both,exact,Robert Chadwick,FALSE,FALSE,FALSE,FALSE,duv:480674
-2021,KC06554,Micalla (Mikki) Williden,F,finished,155,47,29582,standard,1977,45,Auckland,NZL,,412,both,same_time_part_name,Mikki Williden,FALSE,TRUE,FALSE,FALSE,duv:390485
+2021,KC06554,Micalla (Mikki) Williden,F,finished,155,47,29582,standard,1977,44,Auckland,NZL,,412,both,same_time_part_name,Mikki Williden,FALSE,TRUE,FALSE,FALSE,duv:390485
 2021,KC06555,Simon Earl,M,finished,156,109,29590,standard,,,Canterbury,NZL,,108,both,exact,Simon Earl,FALSE,FALSE,FALSE,FALSE,duv:1730795
-2021,KC05316,Natasha Hamilton,F,finished,157,48,29661,standard,1978,44,Winton,NZL,,148,both,exact,Natasha Hamilton,FALSE,FALSE,FALSE,FALSE,duv:910801
+2021,KC05316,Natasha Hamilton,F,finished,157,48,29661,standard,1978,43,Winton,NZL,,148,both,exact,Natasha Hamilton,FALSE,FALSE,FALSE,FALSE,duv:910801
 2021,KC06383,Nick Boyens,M,finished,158,110,29730,standard,,,Queenstown,NZL,,39,both,exact,Nick Boyens,FALSE,FALSE,FALSE,FALSE,duv:1536593
-2021,KC04405,Croydon Paton,M,finished,159,111,29766,standard,1970,52,Dunedin,NZL,,283,both,exact,Croydon Paton,FALSE,FALSE,FALSE,FALSE,duv:341569
+2021,KC04405,Croydon Paton,M,finished,159,111,29766,standard,1970,51,Dunedin,NZL,,283,both,exact,Croydon Paton,FALSE,FALSE,FALSE,FALSE,duv:341569
 2021,KC06556,Ryan Spinks,M,finished,159,111,29766,standard,,,Waihi,NZL,,350,both,exact,Ryan Spinks,FALSE,FALSE,FALSE,FALSE,duv:1469067
-2021,KC06557,Bryn Sanson,M,finished,161,113,29778,standard,1990,32,Puketaha,NZL,,332,both,exact,Bryn Sanson,FALSE,FALSE,FALSE,FALSE,duv:1730796
-2021,KC02610,John Molloy,M,finished,162,114,29785,standard,1982,40,Christchurch,NZL,,257,both,exact,John Molloy,FALSE,FALSE,FALSE,FALSE,duv:119802
-2021,KC05246,Craig Monkman,M,finished,163,115,29792,standard,1976,46,Christchurch,NZL,,259,both,exact,Craig Monkman,FALSE,FALSE,FALSE,FALSE,duv:910751
-2021,KC05962,Karl Beeby,M,finished,164,116,29833,standard,1986,36,Timaru,NZL,,22,both,exact,Karl Beeby,FALSE,FALSE,FALSE,FALSE,duv:1536510
-2021,KC00323,Roland Meyer,M,finished,165,117,29842,standard,1962,60,Queenstown,NZL,,252,both,exact,Roland Meyer,FALSE,FALSE,FALSE,FALSE,duv:167450
-2021,KC04980,Sam James,M,finished,166,118,29857,standard,1979,43,Christchurch,NZL,,187,both,exact,Sam James,FALSE,FALSE,FALSE,FALSE,duv:752787
+2021,KC06557,Bryn Sanson,M,finished,161,113,29778,standard,1990,31,Puketaha,NZL,,332,both,exact,Bryn Sanson,FALSE,FALSE,FALSE,FALSE,duv:1730796
+2021,KC02610,John Molloy,M,finished,162,114,29785,standard,1982,39,Christchurch,NZL,,257,both,exact,John Molloy,FALSE,FALSE,FALSE,FALSE,duv:119802
+2021,KC05246,Craig Monkman,M,finished,163,115,29792,standard,1976,45,Christchurch,NZL,,259,both,exact,Craig Monkman,FALSE,FALSE,FALSE,FALSE,duv:910751
+2021,KC05962,Karl Beeby,M,finished,164,116,29833,standard,1986,35,Timaru,NZL,,22,both,exact,Karl Beeby,FALSE,FALSE,FALSE,FALSE,duv:1536510
+2021,KC00323,Roland Meyer,M,finished,165,117,29842,standard,1962,59,Queenstown,NZL,,252,both,exact,Roland Meyer,FALSE,FALSE,FALSE,FALSE,duv:167450
+2021,KC04980,Sam James,M,finished,166,118,29857,standard,1979,42,Christchurch,NZL,,187,both,exact,Sam James,FALSE,FALSE,FALSE,FALSE,duv:752787
 2021,KC06354,Rodney Poulgrain,M,finished,167,119,29880,standard,,,Thames,NZL,,290,both,exact,Rodney Poulgrain,FALSE,FALSE,FALSE,FALSE,duv:1536575
-2021,KC02364,Tyrone Lake,M,finished,168,120,29896,standard,1971,51,Invercargill,NZL,,201,both,exact,Tyrone Lake,FALSE,FALSE,FALSE,FALSE,duv:167460
-2021,KC04958,Kieran Philip,M,finished,169,121,29969,standard,1982,40,Cromwell,NZL,,286,both,exact,Kieran Philip,FALSE,FALSE,FALSE,FALSE,duv:752775
+2021,KC02364,Tyrone Lake,M,finished,168,120,29896,standard,1971,50,Invercargill,NZL,,201,both,exact,Tyrone Lake,FALSE,FALSE,FALSE,FALSE,duv:167460
+2021,KC04958,Kieran Philip,M,finished,169,121,29969,standard,1982,39,Cromwell,NZL,,286,both,exact,Kieran Philip,FALSE,FALSE,FALSE,FALSE,duv:752775
 2021,KC06022,Murray Inwood,M,finished,170,122,30022,standard,,,Christchurch,NZL,,185,both,exact,Murray Inwood,FALSE,FALSE,FALSE,FALSE,duv:1440849
-2021,KC05998,Nigel Riley,M,finished,170,122,30022,standard,1959,63,Wellington,RSA,,313,both,exact,Nigel Riley,FALSE,FALSE,FALSE,FALSE,duv:1121658
-2021,KC03997,Nigel Richardson,M,finished,172,124,30067,standard,1974,48,Auckland,NZL,,309,both,exact,Nigel Richardson,FALSE,FALSE,FALSE,FALSE,duv:250226
-2021,KC05966,Daragh Reynolds,M,finished,173,125,30076,standard,1993,29,Queenstown,NZL,,307,both,exact,Daragh Reynolds,FALSE,FALSE,FALSE,FALSE,duv:1440827
-2021,KC06558,Christo Saggers,M,finished,174,126,30111,standard,1975,47,Blenheim,NZL,,331,both,exact,Christo Saggers,FALSE,FALSE,FALSE,FALSE,duv:1527816
+2021,KC05998,Nigel Riley,M,finished,170,122,30022,standard,1959,62,Wellington,RSA,,313,both,exact,Nigel Riley,FALSE,FALSE,FALSE,FALSE,duv:1121658
+2021,KC03997,Nigel Richardson,M,finished,172,124,30067,standard,1974,47,Auckland,NZL,,309,both,exact,Nigel Richardson,FALSE,FALSE,FALSE,FALSE,duv:250226
+2021,KC05966,Daragh Reynolds,M,finished,173,125,30076,standard,1993,28,Queenstown,NZL,,307,both,exact,Daragh Reynolds,FALSE,FALSE,FALSE,FALSE,duv:1440827
+2021,KC06558,Christo Saggers,M,finished,174,126,30111,standard,1975,46,Blenheim,NZL,,331,both,exact,Christo Saggers,FALSE,FALSE,FALSE,FALSE,duv:1527816
 2021,KC06559,Louise Winchester,F,finished,175,49,30118,standard,,,Queenstown,NZL,,415,both,exact,Louise Winchester,FALSE,FALSE,FALSE,FALSE,duv:1730797
-2021,KC06560,Benjamin Eitelberg,M,finished,176,127,30149,standard,1977,45,Auckland,NZL,,110,both,exact,Benjamin Eitelberg,FALSE,FALSE,FALSE,FALSE,duv:1199059
+2021,KC06560,Benjamin Eitelberg,M,finished,176,127,30149,standard,1977,44,Auckland,NZL,,110,both,exact,Benjamin Eitelberg,FALSE,FALSE,FALSE,FALSE,duv:1199059
 2021,KC06561,Anna Frampton,F,finished,177,50,30172,standard,,,Winton,NZL,,126,both,exact,Anna Frampton,FALSE,FALSE,FALSE,FALSE,duv:1730798
-2021,KC04853,Cameron Toomey,M,finished,178,128,30192,standard,1979,43,Auckland,AUS,,421,both,exact,Cameron Toomey,FALSE,FALSE,FALSE,FALSE,duv:538679
-2021,KC06562,Magnus Hammarsal,M,finished,179,129,30204,standard,1965,57,Auckland,NZL,,149,both,exact,Magnus Hammarsal,FALSE,FALSE,FALSE,FALSE,duv:1455634
+2021,KC04853,Cameron Toomey,M,finished,178,128,30192,standard,1979,42,Auckland,AUS,,421,both,exact,Cameron Toomey,FALSE,FALSE,FALSE,FALSE,duv:538679
+2021,KC06562,Magnus Hammarsal,M,finished,179,129,30204,standard,1965,56,Auckland,NZL,,149,both,exact,Magnus Hammarsal,FALSE,FALSE,FALSE,FALSE,duv:1455634
 2021,KC06300,Kim Whitman,F,finished,180,51,30237,standard,,,Geraldine,NZL,,407,both,exact,Kim Whitman,FALSE,FALSE,FALSE,FALSE,duv:1536541
 2021,KC06563,James Borlase,M,finished,181,130,30419,standard,,,Auckland,NZL,,34,both,exact,James Borlase,FALSE,FALSE,FALSE,FALSE,duv:1552586
 2021,KC06564,Toby Schrama,M,finished,182,131,30488,standard,,,Auckland,NZL,,335,both,exact,Toby Schrama,FALSE,FALSE,FALSE,FALSE,duv:1730799
 2021,KC06565,Aaron Douglas,M,finished,183,132,30489,standard,,,Auckland,NZL,,103,both,exact,Aaron Douglas,FALSE,FALSE,FALSE,FALSE,duv:1730800
-2021,KC06374,Hamish McKay,M,finished,184,133,30617,standard,1990,32,Invercargill,NZL,,241,both,exact,Hamish Mckay,FALSE,FALSE,FALSE,FALSE,duv:1536588
-2021,KC06069,Signe Stanbridge,F,finished,185,52,30639,standard,1981,41,Dunedin,AUS,,353,both,exact,Signe Stanbridge,FALSE,FALSE,FALSE,FALSE,duv:362568
-2021,KC03334,Brendan Meffan,M,finished,186,134,30667,standard,1983,39,Te Anau,NZL,,249,both,exact,Brendan Meffan,FALSE,FALSE,FALSE,FALSE,duv:368058
-2021,KC01945,Craig Sutherland,M,finished,187,135,30670,standard,1981,41,Bluff,NZL,,365,both,exact,Craig Sutherland,FALSE,FALSE,FALSE,FALSE,duv:250359
-2021,KC05759,Tony Robertson,M,finished,188,136,30711,standard,1965,57,Invercargill,NZL,,315,both,exact,Tony Robertson,FALSE,FALSE,FALSE,FALSE,duv:1127480
+2021,KC06374,Hamish McKay,M,finished,184,133,30617,standard,1990,31,Invercargill,NZL,,241,both,exact,Hamish Mckay,FALSE,FALSE,FALSE,FALSE,duv:1536588
+2021,KC06069,Signe Stanbridge,F,finished,185,52,30639,standard,1981,40,Dunedin,AUS,,353,both,exact,Signe Stanbridge,FALSE,FALSE,FALSE,FALSE,duv:362568
+2021,KC03334,Brendan Meffan,M,finished,186,134,30667,standard,1983,38,Te Anau,NZL,,249,both,exact,Brendan Meffan,FALSE,FALSE,FALSE,FALSE,duv:368058
+2021,KC01945,Craig Sutherland,M,finished,187,135,30670,standard,1981,40,Bluff,NZL,,365,both,exact,Craig Sutherland,FALSE,FALSE,FALSE,FALSE,duv:250359
+2021,KC05759,Tony Robertson,M,finished,188,136,30711,standard,1965,56,Invercargill,NZL,,315,both,exact,Tony Robertson,FALSE,FALSE,FALSE,FALSE,duv:1127480
 2021,KC06566,Taylor Koens,M,finished,189,137,30769,standard,,,Christchurch,NZL,,196,both,exact,Taylor Koens,FALSE,FALSE,FALSE,FALSE,duv:1730801
-2021,KC06567,Daniel Nicholas,M,finished,190,138,30860,standard,1990,32,Queenstown,NZL,,269,both,exact,Daniel Nicholas,FALSE,FALSE,FALSE,FALSE,duv:1730802
+2021,KC06567,Daniel Nicholas,M,finished,190,138,30860,standard,1990,31,Queenstown,NZL,,269,both,exact,Daniel Nicholas,FALSE,FALSE,FALSE,FALSE,duv:1730802
 2021,KC06568,Josh Chapman,M,finished,191,139,30864,standard,,,Upper Hutt,NZL,,68,both,exact,Josh Chapman,FALSE,FALSE,FALSE,FALSE,duv:1730803
 2021,KC06569,Luke Hammington,M,finished,192,140,30865,standard,,,Upper Hutt,NZL,,150,both,exact,Luke Hammington,FALSE,FALSE,FALSE,FALSE,duv:1730804
-2021,KC03411,Chrissy Schreiber,F,finished,193,53,30904,standard,1979,43,Jacks Point,NZL,,336,both,exact,Chrissy Schreiber,FALSE,FALSE,FALSE,FALSE,duv:254277
+2021,KC03411,Chrissy Schreiber,F,finished,193,53,30904,standard,1979,42,Jacks Point,NZL,,336,both,exact,Chrissy Schreiber,FALSE,FALSE,FALSE,FALSE,duv:254277
 2021,KC03044,Matthew Reid,M,finished,194,141,30951,standard,,,Ashburton,NZL,,306,both,same_time_similar_name,Matt Reid,FALSE,FALSE,FALSE,FALSE,duv:643488
 2021,KC06077,Carl Redpath,M,finished,195,142,30958,standard,,,Frankton,NZL,,300,both,exact,Carl Redpath,FALSE,FALSE,FALSE,FALSE,duv:1440874
 2021,KC05898,Allie Cunninghame,F,finished,196,54,30961,standard,,,Dunedin,NZL,,85,both,exact,Allie Cunninghame,FALSE,FALSE,FALSE,FALSE,duv:1221166
-2021,KC06570,Adam Blackie,M,finished,197,143,31017,standard,1978,44,Auckland,NZL,,29,both,exact,Adam Blackie,FALSE,FALSE,FALSE,FALSE,duv:1730805
-2021,KC06571,Claire Whittle,F,finished,198,55,31032,standard,1983,39,Auckland,NZL,,408,both,exact,Claire Whittle,FALSE,FALSE,FALSE,FALSE,duv:1365461
+2021,KC06570,Adam Blackie,M,finished,197,143,31017,standard,1978,43,Auckland,NZL,,29,both,exact,Adam Blackie,FALSE,FALSE,FALSE,FALSE,duv:1730805
+2021,KC06571,Claire Whittle,F,finished,198,55,31032,standard,1983,38,Auckland,NZL,,408,both,exact,Claire Whittle,FALSE,FALSE,FALSE,FALSE,duv:1365461
 2021,KC03776,Chris Hankin,M,finished,199,144,31141,standard,,,Invercargill,NZL,,151,both,exact,Chris Hankin,FALSE,FALSE,FALSE,FALSE,duv:254224
 2021,KC06572,Amanda Linklater,F,finished,200,56,31157,standard,,,Queenstown,NZL,,219,both,exact,Amanda Linklater,FALSE,FALSE,FALSE,FALSE,duv:1730806
 2021,KC06573,William Allen,M,finished,201,145,31227,standard,,,Liverpool,NZL,,422,both,exact,William Allen,FALSE,FALSE,FALSE,FALSE,duv:1730807
-2021,KC03999,Toby Nielsen,M,finished,202,146,31238,standard,1954,68,Christchurch,NZL,,272,both,exact,Toby Nielsen,FALSE,FALSE,FALSE,FALSE,duv:250228
-2021,KC02507,David Brinson,M,finished,203,147,31240,standard,1966,56,Christchurch,NZL,,43,both,exact,David Brinson,FALSE,FALSE,FALSE,FALSE,duv:14769
+2021,KC03999,Toby Nielsen,M,finished,202,146,31238,standard,1954,67,Christchurch,NZL,,272,both,exact,Toby Nielsen,FALSE,FALSE,FALSE,FALSE,duv:250228
+2021,KC02507,David Brinson,M,finished,203,147,31240,standard,1966,55,Christchurch,NZL,,43,both,exact,David Brinson,FALSE,FALSE,FALSE,FALSE,duv:14769
 2021,KC06574,Mark Hotton,M,finished,204,148,31241,standard,,,Otatara,NZL,,175,both,exact,Mark Hotton,FALSE,FALSE,FALSE,FALSE,duv:1730808
-2021,KC06172,Ricky Hull,F,finished,205,57,31245,standard,1987,35,Geraldine,NZL,,179,both,exact,Ricky Hull,FALSE,FALSE,FALSE,FALSE,duv:1127485
-2021,KC06575,Blair Robertson,M,finished,206,149,31261,standard,1977,45,Paek?k?riki,NZL,,316,both,exact,Blair Robertson,FALSE,FALSE,FALSE,FALSE,duv:1250360
-2021,KC06262,Paul Whitman,M,finished,207,150,31306,standard,1976,46,Geraldine,NZL,,406,both,exact,Paul Whitman,FALSE,FALSE,FALSE,FALSE,duv:1536521
+2021,KC06172,Ricky Hull,F,finished,205,57,31245,standard,1987,34,Geraldine,NZL,,179,both,exact,Ricky Hull,FALSE,FALSE,FALSE,FALSE,duv:1127485
+2021,KC06575,Blair Robertson,M,finished,206,149,31261,standard,1977,44,Paek?k?riki,NZL,,316,both,exact,Blair Robertson,FALSE,FALSE,FALSE,FALSE,duv:1250360
+2021,KC06262,Paul Whitman,M,finished,207,150,31306,standard,1976,45,Geraldine,NZL,,406,both,exact,Paul Whitman,FALSE,FALSE,FALSE,FALSE,duv:1536521
 2021,KC04077,Holly Howes,F,finished,208,58,31384,standard,,,Blenheim,NZL,,176,both,exact,Holly Howes,FALSE,FALSE,FALSE,FALSE,duv:250327
-2021,KC06157,Jeannie Galavazi,F,finished,209,59,31464,standard,1979,43,Arthurs Point,NZL,,131,both,exact,Jeannie Galavazi,FALSE,FALSE,FALSE,FALSE,duv:1440920
-2021,KC02450,Alison van Polanen,F,finished,210,60,31501,standard,1982,40,Ashburton,NZL,,391,both,exact,Alison Van Polanen,FALSE,FALSE,FALSE,FALSE,duv:167544
+2021,KC06157,Jeannie Galavazi,F,finished,209,59,31464,standard,1979,42,Arthurs Point,NZL,,131,both,exact,Jeannie Galavazi,FALSE,FALSE,FALSE,FALSE,duv:1440920
+2021,KC02450,Alison van Polanen,F,finished,210,60,31501,standard,1982,39,Ashburton,NZL,,391,both,exact,Alison Van Polanen,FALSE,FALSE,FALSE,FALSE,duv:167544
 2021,KC06576,Alun Davies,M,finished,211,151,31513,standard,,,Christchurch,NZL,,93,both,exact,Alun Davies,FALSE,FALSE,FALSE,FALSE,duv:1730809
-2021,KC00804,Paul Helm,M,finished,212,152,31538,standard,1962,60,Wellington,NZL,,162,both,exact,Paul Helm,FALSE,FALSE,FALSE,FALSE,duv:99316
-2021,KC06050,Claudia Kelly,F,finished,213,61,31662,standard,1987,35,Auckland,NZL,,192,both,exact,Claudia Kelly,FALSE,FALSE,FALSE,FALSE,duv:1440866
-2021,KC06577,Jon Bowen,M,finished,214,153,31687,standard,1994,28,Frankton,NZL,,38,both,exact,Jon Bowen,FALSE,FALSE,FALSE,FALSE,duv:1730810
-2021,KC06445,Gordon Ricketts,M,finished,215,154,31730,standard,1961,61,Westport,NZL,,310,both,exact,Gordon Ricketts,FALSE,FALSE,FALSE,FALSE,duv:924741
+2021,KC00804,Paul Helm,M,finished,212,152,31538,standard,1962,59,Wellington,NZL,,162,both,exact,Paul Helm,FALSE,FALSE,FALSE,FALSE,duv:99316
+2021,KC06050,Claudia Kelly,F,finished,213,61,31662,standard,1987,34,Auckland,NZL,,192,both,exact,Claudia Kelly,FALSE,FALSE,FALSE,FALSE,duv:1440866
+2021,KC06577,Jon Bowen,M,finished,214,153,31687,standard,1994,27,Frankton,NZL,,38,both,exact,Jon Bowen,FALSE,FALSE,FALSE,FALSE,duv:1730810
+2021,KC06445,Gordon Ricketts,M,finished,215,154,31730,standard,1961,60,Westport,NZL,,310,both,exact,Gordon Ricketts,FALSE,FALSE,FALSE,FALSE,duv:924741
 2021,KC06578,Mitchell Snowden,M,finished,216,155,31782,standard,,,New Plymouth,NZL,,348,both,exact,Mitchell Snowden,FALSE,FALSE,FALSE,FALSE,duv:1730811
 2021,KC06237,Sagar Khemani,M,finished,217,156,31816,standard,,,Te Anau,NZL,,195,both,exact,Sagar Khemani,FALSE,FALSE,FALSE,FALSE,duv:1536511
-2021,KC06579,Harriet Lambert,F,finished,218,62,31820,standard,1994,28,Auckland,NZL,,202,both,exact,Harriet Lambert,FALSE,FALSE,FALSE,FALSE,duv:1730812
+2021,KC06579,Harriet Lambert,F,finished,218,62,31820,standard,1994,27,Auckland,NZL,,202,both,exact,Harriet Lambert,FALSE,FALSE,FALSE,FALSE,duv:1730812
 2021,KC06580,Phoebe Williams,F,finished,219,63,31827,standard,,,Kawakawa Bay,NZL,,410,both,exact,Phoebe Williams,FALSE,FALSE,FALSE,FALSE,duv:1254644
-2021,KC06035,Andrew McManus,M,finished,220,157,31897,standard,1990,32,Glen Eden,NZL,,246,both,exact,Andrew Mcmanus,FALSE,FALSE,FALSE,FALSE,duv:239023
+2021,KC06035,Andrew McManus,M,finished,220,157,31897,standard,1990,31,Glen Eden,NZL,,246,both,exact,Andrew Mcmanus,FALSE,FALSE,FALSE,FALSE,duv:239023
 2021,KC06581,David Waldron,M,finished,221,158,31936,standard,,,Christchurch,NZL,,395,both,exact,David Waldron,FALSE,FALSE,FALSE,FALSE,duv:1730813
-2021,KC06582,Misha Taylor,M,finished,222,159,31965,standard,1977,45,Hastings,NZL,,372,both,exact,Misha Taylor,FALSE,FALSE,FALSE,FALSE,duv:1730814
-2021,KC06583,Natasha Pritchard,F,finished,223,64,31992,standard,1983,39,Alexandra,NZL,,293,both,exact,Natasha Pritchard,FALSE,FALSE,FALSE,FALSE,duv:1250816
+2021,KC06582,Misha Taylor,M,finished,222,159,31965,standard,1977,44,Hastings,NZL,,372,both,exact,Misha Taylor,FALSE,FALSE,FALSE,FALSE,duv:1730814
+2021,KC06583,Natasha Pritchard,F,finished,223,64,31992,standard,1983,38,Alexandra,NZL,,293,both,exact,Natasha Pritchard,FALSE,FALSE,FALSE,FALSE,duv:1250816
 2021,KC06584,Millie Keown,F,finished,224,65,32071,standard,,,Dunedin,NZL,,194,both,exact,Millie Keown,FALSE,FALSE,FALSE,FALSE,duv:1730815
 2021,KC06332,Mark Pfeifer,M,finished,225,160,32084,standard,,,Christchurch,NZL,,285,both,exact,Mark Pfeifer,FALSE,FALSE,FALSE,FALSE,duv:1536560
 2021,KC06585,Nick Lawson,M,finished,226,161,32186,standard,,,Tauranga,NZL,,209,both,exact,Nick Lawson,FALSE,FALSE,FALSE,FALSE,duv:1730816
 2021,KC06586,Phil Blyth,M,finished,227,162,32196,standard,,,Upper Waitati,NZL,,31,both,exact,Phil Blyth,FALSE,FALSE,FALSE,FALSE,duv:1730817
-2021,KC06587,Jared Bowden,M,finished,228,163,32199,standard,1985,37,Auckland,NZL,,36,both,exact,Jared Bowden,FALSE,FALSE,FALSE,FALSE,duv:1730819
-2021,KC06588,Jo Bowden,F,finished,228,66,32199,standard,1981,41,Auckland,NZL,,37,both,exact,Jo Bowden,FALSE,FALSE,FALSE,FALSE,duv:1730818
+2021,KC06587,Jared Bowden,M,finished,228,163,32199,standard,1985,36,Auckland,NZL,,36,both,exact,Jared Bowden,FALSE,FALSE,FALSE,FALSE,duv:1730819
+2021,KC06588,Jo Bowden,F,finished,228,66,32199,standard,1981,40,Auckland,NZL,,37,both,exact,Jo Bowden,FALSE,FALSE,FALSE,FALSE,duv:1730818
 2021,KC06589,Michelle Campbell,F,finished,230,67,32248,standard,,,Wellington,NZL,,58,both,exact,Michelle Campbell,FALSE,FALSE,FALSE,FALSE,duv:1730820
-2021,KC06358,John Lill,M,finished,231,164,32339,standard,1983,39,Dunedin,NZL,,215,both,exact,John Lill,FALSE,FALSE,FALSE,FALSE,duv:1536578
+2021,KC06358,John Lill,M,finished,231,164,32339,standard,1983,38,Dunedin,NZL,,215,both,exact,John Lill,FALSE,FALSE,FALSE,FALSE,duv:1536578
 2021,KC06590,John Gray,M,finished,232,165,32392,standard,,,Wellington,NZL,,141,both,exact,John Gray,FALSE,FALSE,FALSE,FALSE,duv:1730821
 2021,KC03222,Georgie McLean,F,finished,233,68,32431,standard,,,Letts Gully,NZL,,244,both,exact,Georgie Mclean,FALSE,FALSE,FALSE,FALSE,duv:641764
-2021,KC03600,Rachael Buttar,F,finished,233,68,32431,standard,1978,44,Alexandra,NZL,,51,both,exact,Rachael Buttar,FALSE,FALSE,FALSE,FALSE,duv:254415
-2021,KC03785,James Montgomery,M,finished,235,166,32468,standard,1972,50,Dunedin,NZL,,260,both,exact,James Montgomery,FALSE,FALSE,FALSE,FALSE,duv:254232
+2021,KC03600,Rachael Buttar,F,finished,233,68,32431,standard,1978,43,Alexandra,NZL,,51,both,exact,Rachael Buttar,FALSE,FALSE,FALSE,FALSE,duv:254415
+2021,KC03785,James Montgomery,M,finished,235,166,32468,standard,1972,49,Dunedin,NZL,,260,both,exact,James Montgomery,FALSE,FALSE,FALSE,FALSE,duv:254232
 2021,KC06591,Chloe Hawker,F,finished,236,70,32508,standard,,,Queenstown,NZL,,159,both,exact,Chloe Hawker,FALSE,FALSE,FALSE,FALSE,duv:1730822
-2021,KC06592,Graeme Wilson,M,finished,237,167,32590,standard,1982,40,Auckland,NZL,,413,both,exact,Graeme Wilson,FALSE,FALSE,FALSE,FALSE,duv:1730823
+2021,KC06592,Graeme Wilson,M,finished,237,167,32590,standard,1982,39,Auckland,NZL,,413,both,exact,Graeme Wilson,FALSE,FALSE,FALSE,FALSE,duv:1730823
 2021,KC06593,Kayleigh Simons-Smith,F,finished,238,71,32596,standard,,,Arrow Junction,NZL,,344,both,exact,Kayleigh Simons-Smith,FALSE,FALSE,FALSE,FALSE,duv:1730824
-2021,KC06361,Dan Te Au,M,finished,239,168,32597,standard,1989,33,Dunedin,NZL,,374,both,exact,Dan Te Au,FALSE,FALSE,FALSE,FALSE,duv:1536580
+2021,KC06361,Dan Te Au,M,finished,239,168,32597,standard,1989,32,Dunedin,NZL,,374,both,exact,Dan Te Au,FALSE,FALSE,FALSE,FALSE,duv:1536580
 2021,KC06594,Peter Culham,M,finished,240,169,32611,standard,,,Havelock North,NZL,,84,both,exact,Peter Culham,FALSE,FALSE,FALSE,FALSE,duv:1730825
-2021,KC06120,Jana Dobosova,F,finished,241,72,32631,standard,1972,50,Christchurch,NZL,,100,both,exact,Jana Dobosova,FALSE,FALSE,FALSE,FALSE,duv:1388098
-2021,KC06595,Matthew Freese,M,finished,242,170,32647,standard,1981,41,Invercargill,NZL,,127,both,exact,Matthew Freese,FALSE,FALSE,FALSE,FALSE,duv:1455737
-2021,KC06349,Jonathan Kay,M,finished,243,171,32664,standard,1967,55,Auckland,NZL,,191,both,exact,Jonathan Kay,FALSE,FALSE,FALSE,FALSE,duv:786731
-2021,KC05200,Andrew Glennie,M,finished,244,172,32729,standard,1979,43,Dunedin,NZL,,137,both,exact,Andrew Glennie,FALSE,FALSE,FALSE,FALSE,duv:827456
+2021,KC06120,Jana Dobosova,F,finished,241,72,32631,standard,1972,49,Christchurch,NZL,,100,both,exact,Jana Dobosova,FALSE,FALSE,FALSE,FALSE,duv:1388098
+2021,KC06595,Matthew Freese,M,finished,242,170,32647,standard,1981,40,Invercargill,NZL,,127,both,exact,Matthew Freese,FALSE,FALSE,FALSE,FALSE,duv:1455737
+2021,KC06349,Jonathan Kay,M,finished,243,171,32664,standard,1967,54,Auckland,NZL,,191,both,exact,Jonathan Kay,FALSE,FALSE,FALSE,FALSE,duv:786731
+2021,KC05200,Andrew Glennie,M,finished,244,172,32729,standard,1979,42,Dunedin,NZL,,137,both,exact,Andrew Glennie,FALSE,FALSE,FALSE,FALSE,duv:827456
 2021,KC06322,Jade Bishop,F,finished,245,73,32817,standard,,,Auckland,NZL,,25,both,exact,Jade Bishop,FALSE,FALSE,FALSE,FALSE,duv:1536554
 2021,KC06596,Dominic Tola,M,finished,246,173,32914,standard,,,Christchurch,NZL,,380,both,exact,Dominic Tola,FALSE,FALSE,FALSE,FALSE,duv:1730826
-2021,KC06335,Aaron Campbell,M,finished,247,174,32945,standard,1980,42,Christchurch,NZL,,57,both,exact,Aaron Campbell,FALSE,FALSE,FALSE,FALSE,duv:1536562
+2021,KC06335,Aaron Campbell,M,finished,247,174,32945,standard,1980,41,Christchurch,NZL,,57,both,exact,Aaron Campbell,FALSE,FALSE,FALSE,FALSE,duv:1536562
 2021,KC05818,Lutz Hartge,M,finished,248,175,32970,standard,,,Whangaparaoa,NZL,,153,both,exact,Lutz Hartge,FALSE,FALSE,FALSE,FALSE,duv:1073418
 2021,KC06078,Mason Pratt,M,finished,249,176,33066,standard,,,Dunedin,NZL,,292,both,exact,Mason Pratt,FALSE,FALSE,FALSE,FALSE,duv:1440875
-2021,KC06597,Richard York,M,finished,250,177,33071,standard,1972,50,Beckenham,NZL,,419,both,exact,Richard York,FALSE,FALSE,FALSE,FALSE,duv:1730827
-2021,KC06598,Benjamin Braid,M,finished,251,178,33088,standard,1993,29,Ohoka,NZL,,40,both,exact,Benjamin Braid,FALSE,FALSE,FALSE,FALSE,duv:1730828
+2021,KC06597,Richard York,M,finished,250,177,33071,standard,1972,49,Beckenham,NZL,,419,both,exact,Richard York,FALSE,FALSE,FALSE,FALSE,duv:1730827
+2021,KC06598,Benjamin Braid,M,finished,251,178,33088,standard,1993,28,Ohoka,NZL,,40,both,exact,Benjamin Braid,FALSE,FALSE,FALSE,FALSE,duv:1730828
 2021,KC06331,Tristan Dean,M,finished,252,179,33100,standard,,,Auckland,NZL,,96,both,exact,Tristan Dean,FALSE,FALSE,FALSE,FALSE,duv:1536559
-2021,KC06599,Jeremy Wheeler,M,finished,253,180,33170,standard,1979,43,Christchurch,NZL,,402,both,exact,Jeremy Wheeler,FALSE,FALSE,FALSE,FALSE,duv:643334
+2021,KC06599,Jeremy Wheeler,M,finished,253,180,33170,standard,1979,42,Christchurch,NZL,,402,both,exact,Jeremy Wheeler,FALSE,FALSE,FALSE,FALSE,duv:643334
 2021,KC06340,Katrina Mcara,F,finished,254,74,33178,standard,,,Waikouaiti,NZL,,236,both,exact,Katrina Mcara,FALSE,FALSE,FALSE,FALSE,duv:1536566
 2021,KC06600,Adam Clifford,M,finished,255,181,33332,standard,,,Wanaka,NZL,,75,both,exact,Adam Clifford,FALSE,FALSE,FALSE,FALSE,duv:1730829
 2021,KC04582,Micaela Riley,F,finished,256,75,33350,standard,,,Invercargill,NZL,,312,both,exact,Micaela Riley,FALSE,FALSE,FALSE,FALSE,duv:480753
-2021,KC04849,Gina Rutledge,F,finished,257,76,33352,standard,1980,42,Invercargill,NZL,,329,both,exact,Gina Rutledge,FALSE,FALSE,FALSE,FALSE,duv:640677
+2021,KC04849,Gina Rutledge,F,finished,257,76,33352,standard,1980,41,Invercargill,NZL,,329,both,exact,Gina Rutledge,FALSE,FALSE,FALSE,FALSE,duv:640677
 2021,KC06601,Patrick Costelloe,M,finished,258,182,33388,standard,,,Oakura,NZL,,79,both,exact,Patrick Costelloe,FALSE,FALSE,FALSE,FALSE,duv:1730830
 2021,KC06602,Malcolm Hunter,M,finished,259,183,33400,standard,,,Wellington,NZL,,182,both,exact,Malcolm Hunter,FALSE,FALSE,FALSE,FALSE,duv:1730831
 2021,KC06603,Paul Bishop,M,finished,260,184,33451,standard,,,Auckland,NZL,,26,both,exact,Paul Bishop,FALSE,FALSE,FALSE,FALSE,duv:1730832
 2021,KC03337,Simon Richardson,M,finished,261,185,33458,standard,,,Invercargill,NZL,,308,both,exact,Simon Richardson,FALSE,FALSE,FALSE,FALSE,duv:641538
 2021,KC06344,Josh Dondertman,M,finished,262,186,33465,standard,,,Coldstream,NZL,,101,both,exact,Josh Dondertman,FALSE,FALSE,FALSE,FALSE,duv:1536568
-2021,KC05346,Amanda Gibson,F,finished,263,77,33499,standard,1975,47,Queenstown,NZL,,134,both,exact,Amanda Gibson,FALSE,FALSE,FALSE,FALSE,duv:910824
+2021,KC05346,Amanda Gibson,F,finished,263,77,33499,standard,1975,46,Queenstown,NZL,,134,both,exact,Amanda Gibson,FALSE,FALSE,FALSE,FALSE,duv:910824
 2021,KC05743,Paula Shortall,F,finished,264,78,33562,standard,,,Queensberry,NZL,,343,both,exact,Paula Shortall,FALSE,FALSE,FALSE,FALSE,duv:1221078
-2021,KC05557,Derek Martin,M,finished,265,187,33563,standard,1946,76,Christchurch,IRL,,228,both,exact,Derek Martin,FALSE,FALSE,FALSE,FALSE,duv:1221175
-2021,KC04987,Jason Scott,M,finished,266,188,33594,standard,1974,48,Lincoln,NZL,,338,both,exact,Jason Scott,FALSE,FALSE,FALSE,FALSE,duv:752790
+2021,KC05557,Derek Martin,M,finished,265,187,33563,standard,1946,75,Christchurch,IRL,,228,both,exact,Derek Martin,FALSE,FALSE,FALSE,FALSE,duv:1221175
+2021,KC04987,Jason Scott,M,finished,266,188,33594,standard,1974,47,Lincoln,NZL,,338,both,exact,Jason Scott,FALSE,FALSE,FALSE,FALSE,duv:752790
 2021,KC06604,Jordyn Fogarty,F,finished,267,79,33611,standard,,,Dunedin,NZL,,125,both,exact,Jordyn Fogarty,FALSE,FALSE,FALSE,FALSE,duv:1730833
-2021,KC00862,Richard Fogarty,M,finished,268,189,33612,standard,1965,57,Dunedin,NZL,,124,both,exact,Richard Fogarty,FALSE,FALSE,FALSE,FALSE,duv:1440836
-2021,KC06605,Lucy Cookson,F,finished,269,80,33679,standard,1976,46,Canterbury,NZL,,77,both,exact,Lucy Cookson,FALSE,FALSE,FALSE,FALSE,duv:1730834
-2021,KC06606,Emily Sterk,F,finished,270,81,33848,standard,1978,44,Waikouaiti,NZL,,357,both,exact,Emily Sterk,FALSE,FALSE,FALSE,FALSE,duv:1246097
-2021,KC06153,Brent Oldham,M,finished,271,190,33880,standard,1965,57,Westport,NZL,,277,both,exact,Brent Oldham,FALSE,FALSE,FALSE,FALSE,duv:924747
+2021,KC00862,Richard Fogarty,M,finished,268,189,33612,standard,1965,56,Dunedin,NZL,,124,both,exact,Richard Fogarty,FALSE,FALSE,FALSE,FALSE,duv:1440836
+2021,KC06605,Lucy Cookson,F,finished,269,80,33679,standard,1976,45,Canterbury,NZL,,77,both,exact,Lucy Cookson,FALSE,FALSE,FALSE,FALSE,duv:1730834
+2021,KC06606,Emily Sterk,F,finished,270,81,33848,standard,1978,43,Waikouaiti,NZL,,357,both,exact,Emily Sterk,FALSE,FALSE,FALSE,FALSE,duv:1246097
+2021,KC06153,Brent Oldham,M,finished,271,190,33880,standard,1965,56,Westport,NZL,,277,both,exact,Brent Oldham,FALSE,FALSE,FALSE,FALSE,duv:924747
 2021,KC06607,Hugh Tutton,M,finished,272,191,33897,standard,,,Christchurch,NZL,,385,both,exact,Hugh Tutton,FALSE,FALSE,FALSE,FALSE,duv:1730835
 2021,KC06608,Natalie Lindsay,F,finished,273,82,33928,standard,,,Timaru,NZL,,218,both,exact,Natalie Lindsay,FALSE,FALSE,FALSE,FALSE,duv:1730836
-2021,KC06015,Andrew Anglemyer,M,finished,274,192,34018,standard,1979,43,Dunedin,USA,,8,both,exact,Andrew Anglemyer,FALSE,FALSE,FALSE,FALSE,duv:77327
-2021,KC03136,Tom Frentz,M,finished,275,193,34060,standard,1960,62,Nelson,NZL,,128,both,exact,Tom Frentz,FALSE,FALSE,FALSE,FALSE,duv:183793
-2021,KC06609,Diane Page,F,finished,276,83,34090,standard,1966,56,Christchurch,AUS,,280,both,exact,Diane Page,FALSE,FALSE,FALSE,FALSE,duv:1730837
+2021,KC06015,Andrew Anglemyer,M,finished,274,192,34018,standard,1979,42,Dunedin,USA,,8,both,exact,Andrew Anglemyer,FALSE,FALSE,FALSE,FALSE,duv:77327
+2021,KC03136,Tom Frentz,M,finished,275,193,34060,standard,1960,61,Nelson,NZL,,128,both,exact,Tom Frentz,FALSE,FALSE,FALSE,FALSE,duv:183793
+2021,KC06609,Diane Page,F,finished,276,83,34090,standard,1966,55,Christchurch,AUS,,280,both,exact,Diane Page,FALSE,FALSE,FALSE,FALSE,duv:1730837
 2021,KC06610,Mac Smith,M,finished,277,194,34141,standard,,,Whangamata,NZL,,347,both,exact,Mac Smith,FALSE,FALSE,FALSE,FALSE,duv:1730838
 2021,KC06611,Alex Boock,M,finished,278,195,34229,standard,,,Dunedin,NZL,,32,both,exact,Alex Boock,FALSE,FALSE,FALSE,FALSE,duv:1684240
-2021,KC06612,Craig Endres,M,finished,279,196,34351,standard,1967,55,Hamilton,NZL,,112,both,exact,Craig Endres,FALSE,FALSE,FALSE,FALSE,duv:913029
+2021,KC06612,Craig Endres,M,finished,279,196,34351,standard,1967,54,Hamilton,NZL,,112,both,exact,Craig Endres,FALSE,FALSE,FALSE,FALSE,duv:913029
 2021,KC06613,Adam Letts,M,finished,280,197,34390,standard,,,East Taieri,NZL,,214,both,exact,Adam Letts,FALSE,FALSE,FALSE,FALSE,duv:1730839
-2021,KC06614,Sarina Anderson,F,finished,281,84,34421,standard,1986,36,Dunedin,NZL,,6,both,exact,Sarina Anderson,FALSE,FALSE,FALSE,FALSE,duv:1730840
-2021,KC06071,Leigh Austin,F,finished,282,85,34440,standard,1963,59,Taupo,NZL,,15,both,exact,Leigh Austin,FALSE,FALSE,FALSE,FALSE,duv:269527
+2021,KC06614,Sarina Anderson,F,finished,281,84,34421,standard,1986,35,Dunedin,NZL,,6,both,exact,Sarina Anderson,FALSE,FALSE,FALSE,FALSE,duv:1730840
+2021,KC06071,Leigh Austin,F,finished,282,85,34440,standard,1963,58,Taupo,NZL,,15,both,exact,Leigh Austin,FALSE,FALSE,FALSE,FALSE,duv:269527
 2021,KC06615,Kurt Robinson,M,finished,283,198,34505,standard,,,Cromwell,NZL,,317,both,exact,Kurt Robinson,FALSE,FALSE,FALSE,FALSE,duv:1730841
-2021,KC04395,Malcolm Webb,M,finished,284,199,34566,standard,1961,61,Auckland,NZL,,399,both,exact,Malcolm Webb,FALSE,FALSE,FALSE,FALSE,duv:368202
-2021,KC04111,Sally Law,F,finished,285,86,34573,standard,1964,58,Wanaka,NZL,,206,both,exact,Sally Law,FALSE,FALSE,FALSE,FALSE,duv:250377
+2021,KC04395,Malcolm Webb,M,finished,284,199,34566,standard,1961,60,Auckland,NZL,,399,both,exact,Malcolm Webb,FALSE,FALSE,FALSE,FALSE,duv:368202
+2021,KC04111,Sally Law,F,finished,285,86,34573,standard,1964,57,Wanaka,NZL,,206,both,exact,Sally Law,FALSE,FALSE,FALSE,FALSE,duv:250377
 2021,KC06616,Robert Whelan,M,finished,286,200,34638,standard,,,Invercargill,NZL,,403,both,exact,Robert Whelan,FALSE,FALSE,FALSE,FALSE,duv:1730842
 2021,KC06617,Aaron Berghoffer,M,finished,287,201,34657,standard,,,Christchurch,NZL,,24,both,exact,Aaron Berghoffer,FALSE,FALSE,FALSE,FALSE,duv:1730843
 2021,KC06618,Carlene Field,F,finished,287,87,34657,standard,,,Christchurch,NZL,,119,both,exact,Carlene Field,FALSE,FALSE,FALSE,FALSE,duv:1730844
 2021,KC06081,Scott McRodden,M,finished,289,202,34678,standard,,,Dunedin,NZL,,248,both,exact,Scott Mcrodden,FALSE,FALSE,FALSE,FALSE,duv:998604
 2021,KC06619,Heather Rawcliffe,F,finished,290,88,34762,standard,,,New Plymouth,NZL,,298,both,exact,Heather Rawcliffe,FALSE,FALSE,FALSE,FALSE,duv:1730845
 2021,KC06620,Hamish Barclay,M,finished,291,203,34796,standard,,,Auckland,NZL,,16,both,exact,Hamish Barclay,FALSE,FALSE,FALSE,FALSE,duv:1730846
-2021,KC06621,Tim Morton,M,finished,292,204,34817,standard,1978,44,Invercargill,NZL,,264,both,exact,Tim Morton,FALSE,FALSE,FALSE,FALSE,duv:1706668
+2021,KC06621,Tim Morton,M,finished,292,204,34817,standard,1978,43,Invercargill,NZL,,264,both,exact,Tim Morton,FALSE,FALSE,FALSE,FALSE,duv:1706668
 2021,KC06622,Rosie Hill,F,finished,293,89,34821,standard,,,Queenstown,NZL,,429,both,exact,Rosie Hill,FALSE,FALSE,FALSE,FALSE,duv:1730847
-2021,KC01354,Mark Fletcher,M,finished,294,205,34946,standard,1964,58,Te Anau,NZL,,121,both,exact,Mark Fletcher,FALSE,FALSE,FALSE,FALSE,duv:254380
-2021,KC06623,Dana Young,F,finished,295,90,34967,standard,1984,38,Mount Pisa,NZL,,420,both,exact,Dana Young,FALSE,FALSE,FALSE,FALSE,duv:1552791
-2021,KC06624,Lea Melrose,F,finished,296,91,34975,standard,1984,38,Invercargill,NZL,,250,both,exact,Lea Melrose,FALSE,FALSE,FALSE,FALSE,duv:1730848
-2021,KC04601,Christopher Tait,M,finished,297,206,34979,standard,1972,50,Timaru,NZL,,371,both,exact,Christopher Tait,FALSE,FALSE,FALSE,FALSE,duv:480769
+2021,KC01354,Mark Fletcher,M,finished,294,205,34946,standard,1964,57,Te Anau,NZL,,121,both,exact,Mark Fletcher,FALSE,FALSE,FALSE,FALSE,duv:254380
+2021,KC06623,Dana Young,F,finished,295,90,34967,standard,1984,37,Mount Pisa,NZL,,420,both,exact,Dana Young,FALSE,FALSE,FALSE,FALSE,duv:1552791
+2021,KC06624,Lea Melrose,F,finished,296,91,34975,standard,1984,37,Invercargill,NZL,,250,both,exact,Lea Melrose,FALSE,FALSE,FALSE,FALSE,duv:1730848
+2021,KC04601,Christopher Tait,M,finished,297,206,34979,standard,1972,49,Timaru,NZL,,371,both,exact,Christopher Tait,FALSE,FALSE,FALSE,FALSE,duv:480769
 2021,KC06625,Jill Spooner,F,finished,298,92,34999,standard,,,Hawkesbury,NZL,,351,both,exact,Jill Spooner,FALSE,FALSE,FALSE,FALSE,duv:1730849
 2021,KC06626,Toby Nicholls,M,finished,299,207,35031,standard,,,Christchurch,NZL,,270,both,exact,Toby Nicholls,FALSE,FALSE,FALSE,FALSE,duv:1527845
-2021,KC06627,Henry Dunne,M,finished,300,208,35032,standard,1981,41,Bank Peninsula,NZL,,107,both,exact,Henry Dunne,FALSE,FALSE,FALSE,FALSE,duv:1730850
-2021,KC05322,Dominique Papoutsou,F,finished,301,93,35126,standard,1975,47,Timaru,NZL,,282,both,exact,Dominique Papoutsou,FALSE,FALSE,FALSE,FALSE,duv:862644
-2021,KC05083,Naoki Matsumura,M,finished,302,209,35151,standard,1979,43,Queenstown,NZL,,231,both,exact,Naoki Matsumura,FALSE,FALSE,FALSE,FALSE,duv:752862
+2021,KC06627,Henry Dunne,M,finished,300,208,35032,standard,1981,40,Bank Peninsula,NZL,,107,both,exact,Henry Dunne,FALSE,FALSE,FALSE,FALSE,duv:1730850
+2021,KC05322,Dominique Papoutsou,F,finished,301,93,35126,standard,1975,46,Timaru,NZL,,282,both,exact,Dominique Papoutsou,FALSE,FALSE,FALSE,FALSE,duv:862644
+2021,KC05083,Naoki Matsumura,M,finished,302,209,35151,standard,1979,42,Queenstown,NZL,,231,both,exact,Naoki Matsumura,FALSE,FALSE,FALSE,FALSE,duv:752862
 2021,KC06628,Amy Whitehead,F,finished,303,94,35173,standard,,,Christchurch,NZL,,404,both,exact,Amy Whitehead,FALSE,FALSE,FALSE,FALSE,duv:1666055
-2021,KC06414,Lynda Pitcaithly,F,finished,304,95,35212,standard,1970,52,Auckland,GBR,,289,both,exact,Lynda Pitcaithly,FALSE,FALSE,FALSE,FALSE,duv:913078
-2021,KC05196,Ian Bayliss,M,finished,305,210,35228,standard,1973,49,Queenstown,NZL,,19,both,exact,Ian Bayliss,FALSE,FALSE,FALSE,FALSE,duv:910705
+2021,KC06414,Lynda Pitcaithly,F,finished,304,95,35212,standard,1970,51,Auckland,GBR,,289,both,exact,Lynda Pitcaithly,FALSE,FALSE,FALSE,FALSE,duv:913078
+2021,KC05196,Ian Bayliss,M,finished,305,210,35228,standard,1973,48,Queenstown,NZL,,19,both,exact,Ian Bayliss,FALSE,FALSE,FALSE,FALSE,duv:910705
 2021,KC06629,Rebecca Davey,F,finished,306,96,35235,standard,,,Lower Shotover,NZL,,91,both,exact,Rebecca Davey,FALSE,FALSE,FALSE,FALSE,duv:1730851
-2021,KC06630,Daniel Hiley,M,finished,307,211,35238,standard,1993,29,Christchurch,NZL,,168,both,same_time_similar_name,Dan Hiley,FALSE,FALSE,FALSE,FALSE,duv:1730853
+2021,KC06630,Daniel Hiley,M,finished,307,211,35238,standard,1993,28,Christchurch,NZL,,168,both,same_time_similar_name,Dan Hiley,FALSE,FALSE,FALSE,FALSE,duv:1730853
 2021,KC06631,Joe Stringer,M,finished,307,211,35238,standard,,,Christchurch,NZL,,361,both,exact,Joe Stringer,FALSE,FALSE,FALSE,FALSE,duv:1730852
-2021,KC06632,Cynthia Sutcliffe,F,finished,309,97,35484,standard,1968,54,Auckland,NZL,,364,both,exact,Cynthia Sutcliffe,FALSE,FALSE,FALSE,FALSE,duv:1250546
-2021,KC03398,Sonia Harvey,F,finished,310,98,35508,standard,1962,60,Auckland,NZL,,156,both,exact,Sonia Harvey,FALSE,FALSE,FALSE,FALSE,duv:250385
+2021,KC06632,Cynthia Sutcliffe,F,finished,309,97,35484,standard,1968,53,Auckland,NZL,,364,both,exact,Cynthia Sutcliffe,FALSE,FALSE,FALSE,FALSE,duv:1250546
+2021,KC03398,Sonia Harvey,F,finished,310,98,35508,standard,1962,59,Auckland,NZL,,156,both,exact,Sonia Harvey,FALSE,FALSE,FALSE,FALSE,duv:250385
 2021,KC06633,Paul Matthews,M,finished,311,213,35656,standard,,,Auckland,NZL,,232,both,exact,Paul Matthews,FALSE,FALSE,FALSE,FALSE,duv:746150
-2021,KC06634,Ludovic Evrard,M,finished,312,214,35657,standard,1971,51,Auckland,FRA,,115,both,exact,Ludovic Evrard,FALSE,FALSE,FALSE,FALSE,duv:1455627
+2021,KC06634,Ludovic Evrard,M,finished,312,214,35657,standard,1971,50,Auckland,FRA,,115,both,exact,Ludovic Evrard,FALSE,FALSE,FALSE,FALSE,duv:1455627
 2021,KC06635,Rachel Vermeir,F,finished,313,99,35685,standard,,,Queenstown,NZL,,393,both,exact,Rachel Vermeir,FALSE,FALSE,FALSE,FALSE,duv:1730854
 2021,KC06636,Martin Grant,M,finished,314,215,35702,standard,,,Clevedon,NZL,,140,both,exact,Martin Grant,FALSE,FALSE,FALSE,FALSE,duv:1552786
-2021,KC02479,Morgan Edwards,M,finished,315,216,35709,standard,1973,49,Auckland,NZL,,109,both,exact,Morgan Edwards,FALSE,FALSE,FALSE,FALSE,duv:250394
+2021,KC02479,Morgan Edwards,M,finished,315,216,35709,standard,1973,48,Auckland,NZL,,109,both,exact,Morgan Edwards,FALSE,FALSE,FALSE,FALSE,duv:250394
 2021,KC06637,Patrick Reedy,M,finished,316,217,35714,standard,,,Dunedin,NZL,,302,both,exact,Patrick Reedy,FALSE,FALSE,FALSE,FALSE,duv:1730855
-2021,KC06113,Sarah Dempster,F,finished,317,100,35879,standard,1982,40,Flag Swamp,NZL,,97,both,exact,Sarah Dempster,FALSE,FALSE,FALSE,FALSE,duv:1440894
+2021,KC06113,Sarah Dempster,F,finished,317,100,35879,standard,1982,39,Flag Swamp,NZL,,97,both,exact,Sarah Dempster,FALSE,FALSE,FALSE,FALSE,duv:1440894
 2021,KC06409,Jessica Lach,F,finished,318,101,35896,standard,,,Dunedin,NZL,,199,both,exact,Jessica Lach,FALSE,FALSE,FALSE,FALSE,duv:1536607
 2021,KC06408,Ben Duckett,M,finished,319,218,35897,standard,,,Dunedin,NZL,,105,both,exact,Ben Duckett,FALSE,FALSE,FALSE,FALSE,duv:1536606
-2021,KC06638,Bethany Rogers,F,finished,320,102,36075,standard,1990,32,Queenstown,NZL,,320,both,exact,Bethany Rogers,FALSE,FALSE,FALSE,FALSE,duv:1730856
-2021,KC04141,Jan McFadzien,F,finished,321,103,36083,standard,1975,47,Lumsden,NZL,,237,both,exact,Jan Mcfadzien,FALSE,FALSE,FALSE,FALSE,duv:250420
-2021,KC05364,Karinne Gillies,F,finished,321,103,36083,standard,1980,42,Auckland,NZL,,135,both,exact,Karinne Gillies,FALSE,FALSE,FALSE,FALSE,duv:910834
-2021,KC05078,Sarah Hillary,F,finished,323,105,36130,standard,1956,66,Auckland,NZL,,170,both,exact,Sarah Hillary,FALSE,FALSE,FALSE,FALSE,duv:746312
-2021,KC05825,Jo Hicks-Beach,F,finished,324,106,36177,standard,1983,39,Queenstown,GBR,,166,both,exact,Jo Hicks-Beach,FALSE,FALSE,FALSE,FALSE,duv:1221119
-2021,KC06639,Stephen Roberts,M,finished,325,219,36563,standard,1971,51,Christchurch,NZL,,314,both,exact,Stephen Roberts,FALSE,FALSE,FALSE,FALSE,duv:1388085
-2021,KC06640,Karen Sanderson,F,finished,326,107,36621,standard,1977,45,Christchurch,IRL,,425,both,exact,Karen Sanderson,FALSE,FALSE,FALSE,FALSE,duv:810771
-2021,KC04053,Gabrielle (Gabbie) Ernst,F,finished,327,108,36916,standard,1985,37,Queenstown,NZL,,113,both,same_time_similar_name,Gabbie Ernst,FALSE,TRUE,FALSE,FALSE,duv:250287
+2021,KC06638,Bethany Rogers,F,finished,320,102,36075,standard,1990,31,Queenstown,NZL,,320,both,exact,Bethany Rogers,FALSE,FALSE,FALSE,FALSE,duv:1730856
+2021,KC04141,Jan McFadzien,F,finished,321,103,36083,standard,1975,46,Lumsden,NZL,,237,both,exact,Jan Mcfadzien,FALSE,FALSE,FALSE,FALSE,duv:250420
+2021,KC05364,Karinne Gillies,F,finished,321,103,36083,standard,1980,41,Auckland,NZL,,135,both,exact,Karinne Gillies,FALSE,FALSE,FALSE,FALSE,duv:910834
+2021,KC05078,Sarah Hillary,F,finished,323,105,36130,standard,1956,65,Auckland,NZL,,170,both,exact,Sarah Hillary,FALSE,FALSE,FALSE,FALSE,duv:746312
+2021,KC05825,Jo Hicks-Beach,F,finished,324,106,36177,standard,1983,38,Queenstown,GBR,,166,both,exact,Jo Hicks-Beach,FALSE,FALSE,FALSE,FALSE,duv:1221119
+2021,KC06639,Stephen Roberts,M,finished,325,219,36563,standard,1971,50,Christchurch,NZL,,314,both,exact,Stephen Roberts,FALSE,FALSE,FALSE,FALSE,duv:1388085
+2021,KC06640,Karen Sanderson,F,finished,326,107,36621,standard,1977,44,Christchurch,IRL,,425,both,exact,Karen Sanderson,FALSE,FALSE,FALSE,FALSE,duv:810771
+2021,KC04053,Gabrielle (Gabbie) Ernst,F,finished,327,108,36916,standard,1985,36,Queenstown,NZL,,113,both,same_time_similar_name,Gabbie Ernst,FALSE,TRUE,FALSE,FALSE,duv:250287
 2021,KC06641,Hemi Tahuparae,M,finished,328,220,36999,standard,,,Auckland,NZL,,370,both,exact,Hemi Tahuparae,FALSE,FALSE,FALSE,FALSE,duv:1730857
 2021,KC06642,Tracey Tahuparae,F,finished,328,109,36999,standard,,,Auckland,NZL,,369,both,exact,Tracey Tahuparae,FALSE,FALSE,FALSE,FALSE,duv:1730858
 2021,KC06119,Duncan Woods,M,finished,330,221,37019,standard,,,Christchurch,NZL,,418,both,exact,Duncan Woods,FALSE,FALSE,FALSE,FALSE,duv:1440899
-2021,KC05497,Andrew Calverley,M,finished,331,222,37020,standard,1965,57,Christchurch,GBR,,53,both,exact,Andrew Calverley,FALSE,FALSE,FALSE,FALSE,duv:1039876
+2021,KC05497,Andrew Calverley,M,finished,331,222,37020,standard,1965,56,Christchurch,GBR,,53,both,exact,Andrew Calverley,FALSE,FALSE,FALSE,FALSE,duv:1039876
 2021,KC06380,Aaron Hosking,M,finished,332,223,37036,standard,,,Lake Hawea,NZL,,174,both,exact,Aaron Hosking,FALSE,FALSE,FALSE,FALSE,duv:1536591
-2021,KC03022,Gerard Cleary,M,finished,333,224,37229,standard,1964,58,Christchurch,NZL,,74,both,exact,Gerard Cleary,FALSE,FALSE,FALSE,FALSE,duv:250430
+2021,KC03022,Gerard Cleary,M,finished,333,224,37229,standard,1964,57,Christchurch,NZL,,74,both,exact,Gerard Cleary,FALSE,FALSE,FALSE,FALSE,duv:250430
 2021,KC06643,Hannah Marshall,F,finished,334,110,37254,standard,,,Lake Hayes,NZL,,227,both,exact,Hannah Marshall,FALSE,FALSE,FALSE,FALSE,duv:1730859
-2021,KC02090,Keith Saulsbury,M,finished,335,225,37335,standard,1952,70,Christchurch,NZL,,333,both,exact,Keith Saulsbury,FALSE,FALSE,FALSE,FALSE,duv:74288
-2021,KC06644,Danielle Flatman,F,finished,336,111,37430,standard,1995,27,Auckland,NZL,,120,both,exact,Danielle Flatman,FALSE,FALSE,FALSE,FALSE,duv:1730860
+2021,KC02090,Keith Saulsbury,M,finished,335,225,37335,standard,1952,69,Christchurch,NZL,,333,both,exact,Keith Saulsbury,FALSE,FALSE,FALSE,FALSE,duv:74288
+2021,KC06644,Danielle Flatman,F,finished,336,111,37430,standard,1995,26,Auckland,NZL,,120,both,exact,Danielle Flatman,FALSE,FALSE,FALSE,FALSE,duv:1730860
 2021,KC06645,Shaun Blackie,M,finished,337,226,37471,standard,,,Invercargill,NZL,,28,both,exact,Shaun Blackie,FALSE,FALSE,FALSE,FALSE,duv:1730861
 2021,KC06646,Hayden Schmidt,M,finished,338,227,37770,standard,,,Riverton,NZL,,427,both,exact,Hayden Schmidt,FALSE,FALSE,FALSE,FALSE,duv:1730862
-2021,KC06366,Michael Cop,M,finished,339,228,37810,standard,1971,51,Portobello,NZL,,78,both,exact,Michael Cop,FALSE,FALSE,FALSE,FALSE,duv:1536583
-2021,KC06647,Karen Aulelio,F,finished,340,112,37861,standard,1972,50,Whitianga,NZL,,14,both,exact,Karen Aulelio,FALSE,FALSE,FALSE,FALSE,duv:1528137
-2021,KC06648,David O'Sullivan,M,finished,341,229,37929,standard,1979,43,Luggate,NZL,,276,both,exact,David O'Sullivan,FALSE,FALSE,FALSE,FALSE,duv:673112
-2021,KC06649,Neena Kalsi,F,finished,342,113,38199,standard,1984,38,Rotorua,GBR,,190,both,exact,Neena Kalsi,FALSE,FALSE,FALSE,FALSE,duv:1552744
+2021,KC06366,Michael Cop,M,finished,339,228,37810,standard,1971,50,Portobello,NZL,,78,both,exact,Michael Cop,FALSE,FALSE,FALSE,FALSE,duv:1536583
+2021,KC06647,Karen Aulelio,F,finished,340,112,37861,standard,1972,49,Whitianga,NZL,,14,both,exact,Karen Aulelio,FALSE,FALSE,FALSE,FALSE,duv:1528137
+2021,KC06648,David O'Sullivan,M,finished,341,229,37929,standard,1979,42,Luggate,NZL,,276,both,exact,David O'Sullivan,FALSE,FALSE,FALSE,FALSE,duv:673112
+2021,KC06649,Neena Kalsi,F,finished,342,113,38199,standard,1984,37,Rotorua,GBR,,190,both,exact,Neena Kalsi,FALSE,FALSE,FALSE,FALSE,duv:1552744
 2021,KC06650,Hunter Jackson,M,finished,343,230,38383,standard,,,Auckland,NZL,,186,both,exact,Hunter Jackson,FALSE,FALSE,FALSE,FALSE,duv:1730863
 2021,KC06651,Tom Sweeney,M,finished,344,231,38437,standard,,,Dunedin,NZL,,368,both,exact,Tom Sweeney,FALSE,FALSE,FALSE,FALSE,duv:1570213
-2021,KC06652,Zarah Willemsen,F,finished,345,114,38589,standard,1986,36,Whangamata,NZL,,409,both,exact,Zarah Willemsen,FALSE,FALSE,FALSE,FALSE,duv:1528278
+2021,KC06652,Zarah Willemsen,F,finished,345,114,38589,standard,1986,35,Whangamata,NZL,,409,both,exact,Zarah Willemsen,FALSE,FALSE,FALSE,FALSE,duv:1528278
 2021,KC06653,Rachel Currie,F,finished,346,115,38602,standard,,,Wellington,NZL,,86,both,exact,Rachel Currie,FALSE,FALSE,FALSE,FALSE,duv:1730864
 2021,KC06654,Natalie Dilley,F,finished,347,116,38645,standard,,,Queenstown,NZL,,98,both,exact,Natalie Dilley,FALSE,FALSE,FALSE,FALSE,duv:1730865
 2021,KC06655,Amy Vaughan,F,finished,348,117,38647,standard,,,Christchurch,NZL,,392,both,exact,Amy Vaughan,FALSE,FALSE,FALSE,FALSE,duv:1570220
-2021,KC06656,Debs Rolls,F,finished,349,118,38764,standard,1978,44,Tauranga,NZL,,322,both,same_time_similar_name,Deb Rolls,FALSE,FALSE,FALSE,FALSE,duv:1552839
-2021,KC06657,Aaron Rolls,M,finished,350,232,38765,standard,1973,49,Taupo,NZL,,321,both,exact,Aaron Rolls,FALSE,FALSE,FALSE,FALSE,duv:1392603
+2021,KC06656,Debs Rolls,F,finished,349,118,38764,standard,1978,43,Tauranga,NZL,,322,both,same_time_similar_name,Deb Rolls,FALSE,FALSE,FALSE,FALSE,duv:1552839
+2021,KC06657,Aaron Rolls,M,finished,350,232,38765,standard,1973,48,Taupo,NZL,,321,both,exact,Aaron Rolls,FALSE,FALSE,FALSE,FALSE,duv:1392603
 2021,KC06658,Victoria Twigden,F,finished,351,119,38974,standard,,,Auckland,NZL,,386,both,exact,Victoria Twigden,FALSE,FALSE,FALSE,FALSE,duv:1730866
-2021,KC04907,Min Lo,F,finished,352,120,39096,standard,1971,51,Auckland,NZL,,221,both,exact,Min Lo,FALSE,FALSE,FALSE,FALSE,duv:637751
+2021,KC04907,Min Lo,F,finished,352,120,39096,standard,1971,50,Auckland,NZL,,221,both,exact,Min Lo,FALSE,FALSE,FALSE,FALSE,duv:637751
 2021,KC05816,Anton Ridley,M,finished,353,233,39126,standard,,,Riverton,NZL,,311,both,exact,Anton Ridley,FALSE,FALSE,FALSE,FALSE,duv:1221115
 2021,KC06659,Ian Brewster,M,finished,354,234,39321,standard,,,Eyrewell Forest,NZL,,42,both,exact,Ian Brewster,FALSE,FALSE,FALSE,FALSE,duv:1730867
 2021,KC06422,Steve Holdoway,M,finished,354,234,39321,standard,,,Diamond Harbour,NZL,,172,both,exact,Steve Holdoway,FALSE,FALSE,FALSE,FALSE,duv:1528114
-2021,KC06046,Mike Fair,M,finished,356,236,39366,standard,1978,44,Auckland,NZL,,117,both,exact,Mike Fair,FALSE,FALSE,FALSE,FALSE,duv:1440864
+2021,KC06046,Mike Fair,M,finished,356,236,39366,standard,1978,43,Auckland,NZL,,117,both,exact,Mike Fair,FALSE,FALSE,FALSE,FALSE,duv:1440864
 2021,KC06432,Matt Welson,M,finished,357,237,39401,standard,,,Invercargill,NZL,,400,both,exact,Matt Welson,FALSE,FALSE,FALSE,FALSE,duv:1536619
-2021,KC02678,Melanie Henderson,F,finished,358,121,39531,standard,1976,46,Lake Hayes,NZL,,164,both,exact,Melanie Henderson,FALSE,FALSE,FALSE,FALSE,duv:642636
-2021,KC06381,Jakob Lindehammer Sørensen,M,finished,359,238,39588,standard,1981,41,Auckland,DEN,,216,both,same_time_similar_name,Jakob Lindehammer S°Rensen,FALSE,FALSE,FALSE,FALSE,duv:1455745
-2021,KC05362,Estrella Supas-Milne,F,finished,360,122,39731,standard,1976,46,Dunedin,NZL,,363,both,same_time_similar_name,Estrella Supasmilne,FALSE,FALSE,FALSE,FALSE,duv:910833
+2021,KC02678,Melanie Henderson,F,finished,358,121,39531,standard,1976,45,Lake Hayes,NZL,,164,both,exact,Melanie Henderson,FALSE,FALSE,FALSE,FALSE,duv:642636
+2021,KC06381,Jakob Lindehammer Sørensen,M,finished,359,238,39588,standard,1981,40,Auckland,DEN,,216,both,same_time_similar_name,Jakob Lindehammer S°Rensen,FALSE,FALSE,FALSE,FALSE,duv:1455745
+2021,KC05362,Estrella Supas-Milne,F,finished,360,122,39731,standard,1976,45,Dunedin,NZL,,363,both,same_time_similar_name,Estrella Supasmilne,FALSE,FALSE,FALSE,FALSE,duv:910833
 2021,KC06188,Lynette Child,F,finished,361,123,40002,standard,,,Manapouri,NZL,,70,both,exact,Lynette Child,FALSE,FALSE,FALSE,FALSE,duv:1440945
-2021,KC05879,Chris Wilson,M,finished,362,239,40265,standard,1980,42,Auckland,NZL,,414,both,exact,Chris Wilson,FALSE,FALSE,FALSE,FALSE,duv:1199180
+2021,KC05879,Chris Wilson,M,finished,362,239,40265,standard,1980,41,Auckland,NZL,,414,both,exact,Chris Wilson,FALSE,FALSE,FALSE,FALSE,duv:1199180
 2021,KC06660,Sue Parcell,F,finished,363,124,40343,standard,,,Auckland,NZL,,426,both,exact,Sue Parcell,FALSE,FALSE,FALSE,FALSE,duv:1730868
 2021,KC06661,Beverly Thorne,F,finished,364,125,40554,standard,,,Fiordland,NZL,,378,both,exact,Beverly Thorne,FALSE,FALSE,FALSE,FALSE,duv:1730869
 2021,KC06662,Jose van der Poel,F,finished,365,126,40615,standard,,,Winton,NZL,,389,both,exact,Jose Van Der Poel,FALSE,FALSE,FALSE,FALSE,duv:1730870
 2021,KC06663,Adam Rowe,M,finished,366,240,40633,standard,,,Auckland,NZL,,325,both,exact,Adam Rowe,FALSE,FALSE,FALSE,FALSE,duv:1552935
-2021,KC06664,Sue Meltzer,F,finished,367,127,40659,standard,1954,68,Auckland,NZL,,251,both,exact,Sue Meltzer,FALSE,FALSE,FALSE,FALSE,duv:1457292
-2021,KC02386,Debra Arnold,F,finished,368,128,40787,standard,1961,61,Palmerston North,NZL,,10,both,exact,Debra Arnold,FALSE,FALSE,FALSE,FALSE,duv:250275
+2021,KC06664,Sue Meltzer,F,finished,367,127,40659,standard,1954,67,Auckland,NZL,,251,both,exact,Sue Meltzer,FALSE,FALSE,FALSE,FALSE,duv:1457292
+2021,KC02386,Debra Arnold,F,finished,368,128,40787,standard,1961,60,Palmerston North,NZL,,10,both,exact,Debra Arnold,FALSE,FALSE,FALSE,FALSE,duv:250275
 2021,KC06665,Jennifer Davis,F,finished,369,129,40920,standard,,,Auckland,NZL,,428,both,exact,Jennifer Davis,FALSE,FALSE,FALSE,FALSE,duv:1730871
 2021,KC06666,Liene Krastina,F,finished,370,130,40966,standard,,,Queenstown,NZL,,197,both,exact,Liene Krastina,FALSE,FALSE,FALSE,FALSE,duv:1730872
 2021,KC06667,Tracey Marvin,F,finished,371,131,41183,standard,,,Nelson,NZL,,229,both,exact,Tracey Marvin,FALSE,FALSE,FALSE,FALSE,duv:1730873
 2021,KC06668,Rachel Little,F,finished,372,132,41331,standard,,,Lake Hayes,NZL,,220,both,exact,Rachel Little,FALSE,FALSE,FALSE,FALSE,duv:1730874
 2021,KC06669,Zoe Hollander,F,finished,373,133,41708,standard,,,New Plymouth,NZL,,173,both,exact,Zoe Hollander,FALSE,FALSE,FALSE,FALSE,duv:1730875
-2021,KC04677,Darrell Thomson,M,finished,374,241,41986,standard,1966,56,Dunedin,NZL,,377,both,exact,Darrell Thomson,FALSE,FALSE,FALSE,FALSE,duv:640737
+2021,KC04677,Darrell Thomson,M,finished,374,241,41986,standard,1966,55,Dunedin,NZL,,377,both,exact,Darrell Thomson,FALSE,FALSE,FALSE,FALSE,duv:640737
 2021,KC06670,Steve Carrie,M,finished,375,242,42021,standard,,,New Plymouth,NZL,,61,both,exact,Steve Carrie,FALSE,FALSE,FALSE,FALSE,duv:1730876
 2021,KC06671,Abigail Nimmo,F,DNF,,,,standard,,,Christchurch,,,273,official,,Abigail Nimmo,FALSE,FALSE,FALSE,FALSE,name:abigail nimmo|F
-2021,KC00056,Alan Reid,M,DNF,,,,standard,1952,70,Invercargill,,,305,official,,Alan Reid,FALSE,FALSE,FALSE,FALSE,name:alan reid|M
+2021,KC00056,Alan Reid,M,DNF,,,,standard,1952,69,Invercargill,,,305,official,,Alan Reid,FALSE,FALSE,FALSE,FALSE,name:alan reid|M
 2021,KC06672,Andrea Lebreton,F,DNF,,,,standard,,,Invercargill,,,211,official,,Andrea Lebreton,FALSE,FALSE,FALSE,FALSE,name:andrea lebreton|F
-2021,KC06135,Ben Kenny,M,DNF,,,,standard,1986,36,Hamilton,,,193,official,,Ben Kenny,FALSE,FALSE,FALSE,FALSE,name:ben kenny|M
+2021,KC06135,Ben Kenny,M,DNF,,,,standard,1986,35,Hamilton,,,193,official,,Ben Kenny,FALSE,FALSE,FALSE,FALSE,name:ben kenny|M
 2021,KC06675,Chanelle Brock,F,DNF,,,,standard,,,Pukekohe,,,44,official,,Chanelle Brock,FALSE,FALSE,FALSE,FALSE,name:chanelle brock|F
 2021,KC06676,Clementine Mcgregor,F,DNF,,,,standard,,,Cromwell,,,240,official,,Clementine Mcgregor,FALSE,FALSE,FALSE,FALSE,name:clementine mcgregor|F
-2021,KC04334,Deborah Blomfield,F,DNF,,,,standard,1961,61,Invercargill,,,30,official,,Deborah Blomfield,FALSE,FALSE,FALSE,FALSE,name:deborah blomfield|F
+2021,KC04334,Deborah Blomfield,F,DNF,,,,standard,1961,60,Invercargill,,,30,official,,Deborah Blomfield,FALSE,FALSE,FALSE,FALSE,name:deborah blomfield|F
 2021,KC06678,Kris Milne,M,DNF,,,,standard,,,Invercargill,,,254,official,,Kris Milne,FALSE,FALSE,FALSE,FALSE,name:kris milne|M
-2021,KC06436,Lo Hughes,F,DNF,,,,standard,1994,28,Karaka Bays,,,178,official,,Lo Hughes,FALSE,FALSE,FALSE,FALSE,name:lo hughes|F
+2021,KC06436,Lo Hughes,F,DNF,,,,standard,1994,27,Karaka Bays,,,178,official,,Lo Hughes,FALSE,FALSE,FALSE,FALSE,name:lo hughes|F
 2021,KC06680,Lotte Williams,F,DNF,,,,standard,,,Auckland,,,411,official,,Lotte Williams,FALSE,FALSE,FALSE,FALSE,name:lotte williams|F
-2021,KC05924,Michael Summerell,M,DNF,,,,standard,1965,57,Maraetai,,,362,official,,Michael Summerell,FALSE,FALSE,FALSE,FALSE,name:michael summerell|M
-2021,KC06684,Nicki Carter,F,DNF,,,,standard,1969,53,Christchurch,,,62,official,,Nicki Carter,FALSE,FALSE,FALSE,FALSE,name:nicki carter|F
+2021,KC05924,Michael Summerell,M,DNF,,,,standard,1965,56,Maraetai,,,362,official,,Michael Summerell,FALSE,FALSE,FALSE,FALSE,name:michael summerell|M
+2021,KC06684,Nicki Carter,F,DNF,,,,standard,1969,52,Christchurch,,,62,official,,Nicki Carter,FALSE,FALSE,FALSE,FALSE,name:nicki carter|F
 2021,KC06686,Patricia Carden,F,DNF,,,,standard,,,Taupo,,,59,official,,Patricia Carden,FALSE,FALSE,FALSE,FALSE,name:patricia carden|F
 2021,KC06687,Patrick Rousseau,M,DNF,,,,standard,,,Whangaparaoa,,,324,official,,Patrick Rousseau,FALSE,FALSE,FALSE,FALSE,name:patrick rousseau|M
 2021,KC06688,Paul Huxen,M,DNF,,,,standard,,,Auckland,,,184,official,,Paul Huxen,FALSE,FALSE,FALSE,FALSE,name:paul huxen|M
-2021,KC06440,Poh Turner,F,DNF,,,,standard,1964,58,Blenheim,,,384,official,,Poh Turner,FALSE,FALSE,FALSE,FALSE,name:poh turner|F
+2021,KC06440,Poh Turner,F,DNF,,,,standard,1964,57,Blenheim,,,384,official,,Poh Turner,FALSE,FALSE,FALSE,FALSE,name:poh turner|F
 2021,KC06689,Robyn Slade,F,DNF,,,,standard,,,Hamilton,,,345,official,,Robyn Slade,FALSE,FALSE,FALSE,FALSE,name:robyn slade|F
 2021,KC06176,Rosie Hoyt,F,DNF,,,,standard,,,Warrington,,,177,official,,Rosie Hoyt,FALSE,FALSE,FALSE,FALSE,name:rosie hoyt|F
 2021,KC06673,Antonio Stanley,M,DNS,,,,standard,,,Manukau,,,354,official,,Antonio Stanley,FALSE,FALSE,FALSE,FALSE,name:antonio stanley|M
@@ -12259,17 +12259,17 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,age,cit
 2021,KC06674,Brendon Thornley,M,DNS,,,,standard,,,Christchurch,,,379,official,,Brendon Thornley,FALSE,FALSE,FALSE,FALSE,name:brendon thornley|M
 2021,KC05913,Carlin Lawrence,M,DNS,,,,standard,,,Dunedin,,,207,official,,Carlin Lawrence,FALSE,FALSE,FALSE,FALSE,name:carlin lawrence|M
 2021,KC06677,James Rees,M,DNS,,,,standard,,,Auckland,,,303,official,,James Rees,FALSE,FALSE,FALSE,FALSE,name:james rees|M|2
-2021,KC01783,Kevin Mcaleer,M,DNS,,,,standard,1962,60,Timaru,,,235,official,,Kevin Mcaleer,FALSE,FALSE,FALSE,FALSE,name:kevin mcaleer|M
+2021,KC01783,Kevin Mcaleer,M,DNS,,,,standard,1962,59,Timaru,,,235,official,,Kevin Mcaleer,FALSE,FALSE,FALSE,FALSE,name:kevin mcaleer|M
 2021,KC06679,Liam Mcnamara,M,DNS,,,,standard,,,Domett,,,247,official,,Liam Mcnamara,FALSE,FALSE,FALSE,FALSE,name:liam mcnamara|M
-2021,KC06681,Louisa Huse,F,DNS,,,,standard,1980,42,Queenstown,,,183,official,,Louisa Huse,FALSE,FALSE,FALSE,FALSE,name:louisa huse|F
+2021,KC06681,Louisa Huse,F,DNS,,,,standard,1980,41,Queenstown,,,183,official,,Louisa Huse,FALSE,FALSE,FALSE,FALSE,name:louisa huse|F
 2021,KC06682,Mal Winnie,M,DNS,,,,standard,,,Porirua,,,416,official,,Mal Winnie,FALSE,FALSE,FALSE,FALSE,name:mal winnie|M
-2021,KC04981,Mark Greig,M,DNS,,,,standard,1969,53,Wellington,,,143,official,,Mark Greig,FALSE,FALSE,FALSE,FALSE,name:mark greig|M
+2021,KC04981,Mark Greig,M,DNS,,,,standard,1969,52,Wellington,,,143,official,,Mark Greig,FALSE,FALSE,FALSE,FALSE,name:mark greig|M
 2021,KC06683,Mark Le Masurier,M,DNS,,,,standard,,,Wellington,,,210,official,,Mark Le Masurier,FALSE,FALSE,FALSE,FALSE,name:mark le masurier|M
 2021,KC06447,Matt Burgess,M,DNS,,,,standard,,,Woodville,,,49,official,,Matt Burgess,FALSE,FALSE,FALSE,FALSE,name:matt burgess|M
 2021,KC06685,Oscar Allen,M,DNS,,,,standard,,,Auckland,,,4,official,,Oscar Allen,FALSE,FALSE,FALSE,FALSE,name:oscar allen|M
 2021,KC05458,Riki Russell,M,DNS,,,,standard,,,Invercargill,,,327,official,,Riki Russell,FALSE,FALSE,FALSE,FALSE,name:riki russell|M
-2021,KC01600,Sally Nicoll,F,DNS,,,,standard,1958,64,Waitati,,,271,official,,Sally Nicoll,FALSE,FALSE,FALSE,FALSE,name:sally nicoll|F
-2021,KC01673,Terry Davis,M,DNS,,,,standard,1972,50,Cromwell,,,94,official,,Terry Davis,FALSE,FALSE,FALSE,FALSE,name:terry davis|M
+2021,KC01600,Sally Nicoll,F,DNS,,,,standard,1958,63,Waitati,,,271,official,,Sally Nicoll,FALSE,FALSE,FALSE,FALSE,name:sally nicoll|F
+2021,KC01673,Terry Davis,M,DNS,,,,standard,1972,49,Cromwell,,,94,official,,Terry Davis,FALSE,FALSE,FALSE,FALSE,name:terry davis|M
 2021,KC05490,Tim Wixon,M,DNS,,,,standard,,,Auckland,,,417,official,,Tim Wixon,FALSE,FALSE,FALSE,FALSE,name:tim wixon|M
 2022,KC05662,Daniel Jones,M,finished,1,1,16994,standard,1990,32,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:729630
 2022,KC04936,Sam McCutcheon,M,finished,2,2,18648,standard,1989,33,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:752766

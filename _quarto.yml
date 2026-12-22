@@ -17,6 +17,8 @@ website:
         text: Overview
       - href: explore.qmd
         text: Explore results
+      - href: veterans.qmd
+        text: Veterans
       - href: data.qmd
         text: Data and methods
   page-footer: "Unofficial. Results from the Kepler Challenge and DUV Ultra Marathon Statistics."

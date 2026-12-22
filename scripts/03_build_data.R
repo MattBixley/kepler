@@ -174,8 +174,10 @@ results <- records |>
   transmute(
     season, person_id, name, sex, status, position, position_sex, time_s, course,
     yob = person_yob,
-    # Only the year of birth is known, so the true age is this value or one less.
-    age = if_else(is.na(yob), NA, year(race_date) - yob),
+    # Only the year of birth is known. Races are in early December, so this is
+    # right unless the birthday falls later that month. Using the season, not the
+    # race date, also suits the 2021 race, which was run in January 2022.
+    age = season - yob,
     city, country, club, bib, source, source_match, name_official = na_if(name_official, ""),
     time_conflict, name_conflict, name_unreliable, sex_conflict, identity_key
   )

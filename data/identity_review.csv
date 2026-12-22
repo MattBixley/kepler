@@ -318,7 +318,6 @@ similar spelling,KC00013,Barry Anderson,1953,1988,mosgiel,KC03827,Garry Anderson
 "same name, conflicting year of birth or edition",KC03431,Clark Todd,,2008,auckland,KC03463,Clark Todd,,2008,auckland,duv:641614,name:clark todd|M|2,,,
 "same surname, short form of first name",KC02914,Dan Jones,,2006,auckland,KC05662,Daniel Jones,1990,2018 2019 2020 2021 2022 2023,wellington,duv:643414,duv:729630,0.877,FALSE,FALSE
 "same surname, short form of first name",KC01790,Daniel Barger,,1999,usa,KC03477,Dan Barger,1965,2009,san jose,name:daniel barger|M,duv:48728,0.876,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC05662,Daniel Jones,1990,2018 2019 2020 2021 2022 2023,wellington,KC07445,Daniel Jones,1996,2025,,duv:729630,duv:2346158,,,
 "same name, conflicting year of birth or edition",KC01677,Daniel Wallace,,1998,christchurch,KC04839,Daniel Wallace,1987,2014 2015,christchurch,name:daniel wallace|M,duv:640669,,,
 "same surname, short form of first name",KC01677,Daniel Wallace,,1998,christchurch,KC02321,Daniel Allan,1971,2003,dunedin,name:daniel wallace|M,duv:642818,0.94,FALSE,FALSE
 "same surname, short form of first name",KC06530,Danny Brown,1985,2021,auckland,KC07288,Dan Brown,,2024,,duv:1199136,duv:746117,0.958,FALSE,FALSE

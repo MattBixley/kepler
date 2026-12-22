@@ -44,3 +44,10 @@ test_that("first names are varied enough to be real", {
   expect_true(all(variety$distinct > 0.25))
   expect_equal(unique(results$season[results$name_unreliable]), 1994)
 })
+
+test_that("manual merges are applied", {
+  manual <- read_table("manual_links.csv") |> filter(action == "merge")
+  id_of <- \(k) registry$person_id[match(k, registry$identity_key)]
+  expect_false(anyNA(id_of(c(manual$key_a, manual$key_b))))
+  expect_equal(id_of(manual$key_a), id_of(manual$key_b))
+})

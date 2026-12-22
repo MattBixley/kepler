@@ -39,7 +39,7 @@ results |>
 ## Things to know
 
 - **Year** is the race year. The 2021 race was postponed to 15 January 2022 and is still counted as 2021.
-- **Course changes.** The 2004, 2019, 2020 and 2026 races used the alternate course, to Luxmore and back and then Moturau and back. The 1997 race went to Iris Burn and back. Records and best times on this site leave those years out.
+- **Course changes.** The 2004, 2019, 2020 and 2026 races used the alternate course, to Luxmore and back and then Moturau and back, which is probably about 58 km. The course was flooded in 2019, and most people who also ran in 2020 were slower in 2019. The 1997 race went to Iris Burn and back. Records and best times on this site leave those years out.
 - **Age is approximate.** Only the year of birth is known, so `age` is race year minus birth year and can be one year too high. A birth year found in one result is applied to all of that runner's results. Some birth years were added by hand and are listed in `birth_years.csv`; `yob_source` shows where each one came from, and `estimated` means worked out from an age in a news report. Age is known for `r pct(mean(!is.na(finished$age)))` of finishes.
 - **2026 is not included yet.** Those results are only on SportSplits, which blocks automated downloads. Naomi Lang won in 4:40:32 and Timothy Jorgensen in 4:03:43, the fastest known times on the alternate course. The race's list of champions shows a different time for Naomi Lang (4:03:28), which is a mistake.
 - **1990 names.** The race's 1990 spreadsheet has the wrong first name for many runners, although surnames and times agree with DUV. This site uses the DUV name, and `name_conflict` marks those rows.

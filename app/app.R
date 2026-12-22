@@ -84,7 +84,7 @@ ui <- page_navbar(
       )),
       checkboxInput("best_only", "One result per runner", TRUE)
     ),
-    p("The alternate course goes to Luxmore and back, then Moturau and back. It was used in 2004, 2019, 2020 and 2026, but the 2026 results are not included yet. The 2026 winners, Naomi Lang (4:40:32) and Timothy Jorgensen (4:03:43), were both faster than anyone listed here. The 1997 race went to Iris Burn and back, so it is in neither list."),
+    p("The alternate course goes to Luxmore and back, then Moturau and back, about 58 km. It was used in 2004, 2019, 2020 and 2026, but the 2026 results are not included yet. The 2026 winners, Naomi Lang (4:40:32) and Timothy Jorgensen (4:03:43), were the fastest woman and man on this course. The course was flooded in 2019, so times that year were slower. The 1997 race went to Iris Burn and back, so it is in neither list."),
     DTOutput("fast_table")
   )
 )
@@ -96,6 +96,7 @@ server <- function(input, output, session) {
       class = "mt-4",
       sprintf("%s: %d finishers%s.", format(e$race_date, "%d %B %Y"), e$finishers,
         if (e$dnf > 0) sprintf(" from %d known starters", e$starters) else ""),
+      if (!is.na(e$conditions)) strong(paste0(e$conditions, ".")),
       if (e$course == "adjusted") strong(sprintf(
         "Adjusted course%s: compare times only with years on the same course.",
         if (is.na(e$course_note)) "" else paste0(" (", e$course_note, ")")

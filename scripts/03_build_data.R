@@ -16,6 +16,8 @@ walk(c("R/names.R", "R/parse.R", "R/identity.R"), source)
 # fits the race's records, which leave out the faster 1997 women's time.
 adjusted_seasons <- c(1997, 2004, 2019, 2020, 2026)
 alternate_route <- "Luxmore and back, then Moturau and back"
+# Conditions that make a year slower than others on the same course.
+conditions <- c("2019" = "Course flooded")
 course_notes <- c(
   "1997" = "Iris Burn and back", "2004" = alternate_route, "2019" = alternate_route,
   "2020" = alternate_route, "2026" = alternate_route
@@ -182,9 +184,12 @@ editions <- full_join(
   transmute(
     season, edition = season - 1987, race_date = coalesce(date_official, date_duv),
     date_conflict = coalesce(date_official != date_duv, FALSE),
-    distance_km = coalesce(distance_km_duv, 60),
     course = if_else(season %in% adjusted_seasons, "adjusted", "standard"),
     course_note = unname(course_notes[as.character(season)]),
+    # DUV lists the alternate course as 54 or 60 km; Matt Bixley puts it at about
+    # 58 km. The length of the 1997 course is not known.
+    distance_km = case_when(course == "standard" ~ 60, course_note == alternate_route ~ 58),
+    conditions = unname(conditions[as.character(season)]),
     starters = finished + DNF, finishers = finished, dnf = DNF, dns = DNS, duv_event_id
   )
 

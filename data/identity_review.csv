@@ -1,11 +1,8 @@
 reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,town_b,key_a,key_b,same_yob,same_town
 "same surname, short form of first name",KC02373,Joseph Harrison,1973,2003,wellington,KC05524,Joe Harrison,1973,2017,fairlie,duv:642857,duv:1039893,TRUE,FALSE
-"same surname, similar first name",KC00383,Alistair Murray,1962,1990 1991,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,duv:1542176,name:alastair murray|M,FALSE,TRUE
 "first name unknown, same surname and town",KC01195,Bath,,1994,invercargill,KC01244,Dave Bath,,1995 1996,invercargill,name:1994_bath|M,name:dave bath|M,,TRUE
 "first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00521,Peter Bowers,1947,1991,christchurch,name:1994_bowers|M,duv:1542881,,TRUE
 "first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00864,Leon Bowers,,1993,christchurch,name:1994_bowers|M,name:leon bowers|M,,TRUE
-"same first name, similar surname",KC02178,Brad Williamson,1966,2002,christchurch,KC04943,Brad Williams,,2015,christchurch,duv:643016,duv:241271,FALSE,TRUE
-"same surname, short form of first name",KC01490,Dan Batchelor,,1996,dunedin,KC05336,Daniel Batchelor,1976,2016,dunedin,name:dan batchelor|M,duv:910816,FALSE,TRUE
 "first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00296,Ian Dawson,1931,1989 1990 1991,invercargill,name:1994_dawson|M,duv:1541366,,TRUE
 "first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00840,Paul Dawson,,1993 1995 1997 1998,invercargill,name:1994_dawson|M,name:paul dawson|M,,TRUE
 "first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC01366,Stephen Dawson,,1995 1996 1997 1998 1999,invercargill,name:1994_dawson|M,name:stephen dawson|M,,TRUE
@@ -26,34 +23,22 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00148,Ross Green,1943,1988 1989 1990 1991,invercargill,name:1994_green|M|2,duv:1540745,,TRUE
 "first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,name:1994_green|M|2,duv:643165,,TRUE
 "first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,name:1994_green|M|2,name:wayne green|M,,TRUE
-"same first name, similar surname",KC00343,Guy de Lacey,1955,1990,christchurch,KC01541,Guy De Lacy,,1997,christchurch,duv:791165,name:guy de lacy|M,FALSE,TRUE
 "first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,name:1994_henstock|M,duv:642657,,TRUE
 "first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00516,Michael Henstock,1968,1991,invercargill,name:1994_henstock|M,duv:1542877,,TRUE
 "first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,name:1994_henstock|M,name:william henstock|M,,TRUE
 "first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC00658,Jeff Hill,,1992 1999,christchurch,name:1994_hill|M,name:jeff hill|M,,TRUE
 "first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC01371,Stewart Hill,,1995 1996 1997 1998 1999,christchurch,name:1994_hill|M,name:stewart hill|M,,TRUE
-"same surname, short form of first name",KC03196,Jim Langley,,2007,christchurch,KC03316,James Langley,1957,2008,christchurch,duv:641740,duv:33847,FALSE,TRUE
 "first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC00760,Chris Jones,,1992,christchurch,name:1994_jones|M,name:chris jones|M,,TRUE
 "first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC01392,Wayne Jones,,1995 1996,christchurch,name:1994_jones|M,name:wayne jones|M|2,,TRUE
-"same surname, similar first name",KC00696,Kynan Bazley,,1992 1993 1995 1997 1999,christchurch,KC02131,Kyan Bazley,1970,2002,christchurch,name:kynan bazley|M,duv:642972,FALSE,TRUE
 "first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00308,Anne McDonald,1936,1989 1991,invercargill,name:1994_mcdonald|F,duv:1538226,,TRUE
 "first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00773,Sharon McDonald,,1992 1993,invercargill,name:1994_mcdonald|F,name:sharon mcdonald|F,,TRUE
-"same first name, similar surname",KC03001,Michelle McMillan,,2006 2008,christchurch,KC03153,Michelle McMillam,,2007,christchurch,duv:641535,duv:641694,FALSE,TRUE
-"same first name, similar surname",KC00344,Miles de Lacey,1953,1990,dunedin,KC00660,Miles de Lacy,,1992 1995 1996,dunedin,duv:1542142,name:miles de lacy|M,FALSE,TRUE
 "first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC00515,Symon Mitchell,1958,1991,christchurch,name:1994_mitchell|M|2,duv:1542876,,TRUE
 "first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC01237,Greg Mitchell,,1995 1996 1997 1998,christchurch,name:1994_mitchell|M|2,name:greg mitchell|M,,TRUE
-"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00383,Alistair Murray,1962,1990 1991,auckland,name:1994_murray|M,duv:1542176,,TRUE
-"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,name:1994_murray|M,name:alastair murray|M,,TRUE
-"same surname, short form of first name",KC03459,Nikki Reid,,2008,invercargill,KC03918,Nicola Reid,,2010 2011 2012 2013 2014,invercargill/perth,duv:641642,duv:250477,FALSE,TRUE
-"same surname, short form of first name",KC00006,Peter Hughes,,2016,dunedin,KC02723,Pete Hughes,,2005,dunedin,name:peter hughes|M,duv:642328,FALSE,TRUE
-"same first name, similar surname",KC00232,Peter MacKinnon,1959,1989 1990 1991 2001,christchurch,KC03451,Peter McKinnon,,2008,christchurch,duv:643578,duv:641633,FALSE,TRUE
-"same surname, short form of first name",KC01424,Phillip Stedman,,1996 1998,christchurch,KC05592,Phil Stedman,,2017,christchurch,name:phillip stedman|M,duv:1039929,FALSE,TRUE
 "first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M,name:donald ramsay|M,,TRUE
 "first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M,name:craig ramsay|M,,TRUE
 "first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M|2,name:donald ramsay|M,,TRUE
 "first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M|2,name:craig ramsay|M,,TRUE
 "first name unknown, same surname and town",KC01170,Rice,,1994,auckland,KC01794,Jed Rice,,1999,auckland,name:1994_rice|M,name:jed rice|M,,TRUE
-"same first name, similar surname",KC03714,Sarah Coglan,,2010,queenstown,KC03950,Sarah Coghlan,,2011,queenstown,duv:167453,duv:250183,FALSE,TRUE
 "first name unknown, same surname and town",KC00974,Scott,,1994,mangawai heads,KC00733,Robert Scott,,1992 1993 1995 1996 1997 1998 1999,mangawai heads,name:1994_scott|M,name:robert scott|M,,TRUE
 "first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00104,Tom Smith,1940,1988 1989 1990,christchurch,name:1994_smith|M|2,duv:1533527,,TRUE
 "first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00389,Frank Smith,1946,1990,christchurch,name:1994_smith|M|2,duv:1542181,,TRUE
@@ -65,7 +50,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00002,Elon Smith,1960,1990,invercargill,name:1994_smith|M|3,duv:1542129,,TRUE
 "first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00918,Lindsay Smith,,1993,invercargill,name:1994_smith|M|3,name:lindsay smith|M,,TRUE
 "first name unknown, same surname and town",KC01220,Toole,,1994,invercargill,KC00614,David Toole,1956,1991,invercargill,name:1994_toole|M,duv:1542958,,TRUE
-"same surname, similar first name",KC02970,Warrick Smith,,2006 2007,auckland,KC03392,Warwick Smith,,2008,auckland,duv:641710,duv:641586,FALSE,TRUE
 "same surname, similar first name",KC01822,Alistair Campbell,,1999,dunedin,KC02937,Alastair Campbell,,2006,wellington,name:alistair campbell|M,duv:643427,FALSE,FALSE
 "same name, 17 seasons apart",KC00707,Alistair Cross,,1992,dunedin,KC03483,Alistair Cross,,2009,lower hutt,name:alistair cross|M,duv:99315,,
 "same name, conflicting year of birth or edition",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC01669,Andrea Murray,,1998,christchurch,name:andrea murray|F,name:andrea murray|F|2,,

@@ -127,6 +127,7 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town, similar time",KC00459,Mitchell,,1994,nelson,KC00459,Jeff Mitchell,1962,1991,nelson,name:1994_mitchell|M,duv:1542829,,TRUE
 "first name unknown, same surname and town, similar time",KC01364,Mooij,,1994,invercargill,KC01364,John Mooij,,1995,invercargill,name:1994_mooij|M,name:john mooij|M,,TRUE
 "first name unknown, same surname and town, similar time",KC01283,Murray,,1994,invercargill,KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,name:1994_murray|F,name:andrea murray|F,,TRUE
+"first name unknown, same surname and town, similar time",KC00383,Murray,,1994,auckland,KC00383,Alistair Murray,1962,1990 1991,auckland,name:1994_murray|M,duv:1542176,,TRUE
 "first name unknown, same surname and town, similar time",KC00401,Murray,,1994,mosgiel,KC00401,John Murray,1966,1990 1991,mosgiel,name:1994_murray|M|2,duv:1542191,,TRUE
 "first name unknown, same surname and town, similar time",KC00892,Murray,,1994,twizel,KC00892,Dave Murray,,1993 1995 1996 1997 1998,twizel,name:1994_murray|M|3,name:dave murray|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00593,Nelmes,,1994,gore,KC00593,Mike Nelmes,1960,1991,gore,name:1994_nelmes|M,duv:1542945,,TRUE
@@ -207,7 +208,7 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town, similar time",KC00407,Wylie,,1994,invercargill,KC00407,Ken Wylie,1950,1990 1991,invercargill,name:1994_wylie|M,duv:1542197,,TRUE
 "first name unknown, same surname and town, similar time",KC00364,Yeoman,,1994,mosgiel,KC00364,Selwyn Yeoman,1951,1990 1991 2000 2001,mosgiel,name:1994_yeoman|M,duv:643161,,TRUE
 "first name unknown, same surname and town, similar time",KC01293,Yusaf,,1994,christchurch,KC01293,Omar Yusaf,,1995,christchurch,name:1994_yusaf|M,name:omar yusaf|M,,TRUE
-"first name unknown, same surname and town, similar time",KC00660,de Lacy,,1994,dunedin,KC00660,Miles de Lacy,,1992 1995 1996,dunedin,name:1994_de_lacy|M,name:miles de lacy|M,,TRUE
+"first name unknown, same surname and town, similar time",KC00344,de Lacy,,1994,dunedin,KC00344,Miles de Lacy,,1992 1995 1996,dunedin,name:1994_de_lacy|M,name:miles de lacy|M,,TRUE
 "same name, same town",KC01858,Adrienne Mcnatty,,1999,queenstown,KC01858,Adrienne McNatty,1951,2000 2002 2007,queenstown,name:adrienne mcnatty|F,duv:641751,,
 "same name, same town",KC01858,Adrienne Mcnatty,,1999,queenstown,KC01858,Adrienne McAtty,,2001,queenstown,name:adrienne mcnatty|F,duv:643563,,
 "same name, same town",KC04621,Alan Crowe,1978,2013 2015,wellington,KC04621,Alan Crowe,,2014,wellington,duv:480785,name:alan crowe|M,,

@@ -1,3 +1,17 @@
 action,key_a,key_b,note
 merge,duv:729630,duv:2346158,"Same runner, born 1990. DUV has 1996 for the 2025 result. Confirmed by Matt Bixley 2026-12-23"
 split,duv:643414,duv:729630,"Dan Jones (2006, Auckland) is a different runner. Confirmed by Matt Bixley 2026-12-23"
+merge,duv:1542176,name:alastair murray|M,Alistair / Alastair Murray. Confirmed by Matt Bixley 2026-12-23
+merge,duv:791165,name:guy de lacy|M,Guy de Lacey / De Lacy. Confirmed by Matt Bixley 2026-12-23
+merge,duv:1542142,name:miles de lacy|M,Miles de Lacey / de Lacy. Confirmed by Matt Bixley 2026-12-23
+merge,name:kynan bazley|M,duv:642972,Kynan / Kyan Bazley. Confirmed by Matt Bixley 2026-12-23
+merge,duv:641535,duv:641694,Michelle McMillan / McMillam. Confirmed by Matt Bixley 2026-12-23
+merge,duv:641642,duv:250477,Nikki / Nicola Reid. Confirmed by Matt Bixley 2026-12-23
+merge,duv:167453,duv:250183,Sarah Coglan / Coghlan. Confirmed by Matt Bixley 2026-12-23
+merge,duv:641710,duv:641586,Warrick / Warwick Smith. Confirmed by Matt Bixley 2026-12-23
+merge,duv:641740,duv:33847,Jim / James Langley. Confirmed by Matt Bixley 2026-12-23
+merge,name:peter hughes|M,duv:642328,Peter / Pete Hughes. Confirmed by Matt Bixley 2026-12-23
+merge,duv:643578,duv:641633,Peter MacKinnon / McKinnon. Confirmed by Matt Bixley 2026-12-23
+merge,name:phillip stedman|M,duv:1039929,Phillip / Phil Stedman. Confirmed by Matt Bixley 2026-12-23
+merge,name:dan batchelor|M,duv:910816,Dan / Daniel Batchelor. Confirmed by Matt Bixley 2026-12-23
+split,duv:643016,duv:241271,Brad Williamson and Brad Williams are different runners. Confirmed by Matt Bixley 2026-12-23

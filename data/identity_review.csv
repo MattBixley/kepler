@@ -8,94 +8,45 @@ similar spelling,KC00362,Hamlsh McFarlane,1960,1990,invercargill,KC00478,Hamish 
 "same surname, short form of first name",KC05128,James Stewart,1981,2015 2016 2017,christchurch,KC06334,Jamie Stewart,1981,2020,,duv:752895,duv:1536561,0.945,TRUE,FALSE
 "same surname, short form of first name",KC00043,John Whiteheed,1949,1988,,KC00221,John Whitehead,1949,1989,te anau,duv:1540636,duv:1541302,0.971,TRUE,FALSE
 "same surname, short form of first name",KC02373,Joseph Harrison,1973,2003,wellington,KC05524,Joe Harrison,1973,2017,fairlie,duv:642857,duv:1039893,0.924,TRUE,FALSE
-"first name unknown, same surname and town",KC01000,Adamski,,1994,taranaki,KC00810,Peter Adamski,,1993 1995 1996 1997 1998,taranaki,name:1994_adamski|M,name:peter adamski|M,,,TRUE
 similar spelling,KC00383,Alistair Murray,1962,1990 1991,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,duv:1542176,name:alastair murray|M,0.945,FALSE,TRUE
-"first name unknown, same surname and town",KC01106,Alloway,,1994,christchurch,KC01298,Jane Alloway,,1995 1996 1997 1998,christchurch,name:1994_alloway|F,name:jane alloway|F,,,TRUE
-"first name unknown, same surname and town",KC01071,Archer,,1994,invercargill,KC01267,John Archer,,1995 1996 1997 1998,invercargill,name:1994_archer|M,name:john archer|M,,,TRUE
-"first name unknown, same surname and town",KC00976,Baker,,1994,invercargill,KC01259,Grant Baker,,1995 1996,invercargill,name:1994_baker|M,name:grant baker|M,,,TRUE
-"first name unknown, same surname and town",KC01073,Bashford,,1994,tokanui,KC00093,Michael Bashford,1960,1988 1989 1990 2007,tokanui,name:1994_bashford|M,duv:641706,,,TRUE
 "first name unknown, same surname and town",KC01195,Bath,,1994,invercargill,KC01244,Dave Bath,,1995 1996,invercargill,name:1994_bath|M,name:dave bath|M,,,TRUE
-"first name unknown, same surname and town",KC01206,Bayne,,1994,invercargill,KC00920,Andrew Bayne,,1993 1995 1996 1998,invercargill,name:1994_bayne|M|2,name:andrew bayne|M,,,TRUE
-"first name unknown, same surname and town",KC00942,Bentley,,1994,dunedin,KC00639,Steve Bentley,,1992 1993 1995 1996 1999,dunedin,name:1994_bentley|M,name:steve bentley|M,,,TRUE
-"first name unknown, same surname and town",KC01122,Bettridge,,1994,christchurch,KC01346,Robert Bettridge,,1995 1996,christchurch,name:1994_bettridge|M,name:robert bettridge|M,,,TRUE
-"first name unknown, same surname and town",KC01138,Bloomfield,,1994,te anau,KC01359,Bryan Bloomfield,,1995 1996 1997,te anau,name:1994_bloomfield|M,name:bryan bloomfield|M,,,TRUE
-"first name unknown, same surname and town",KC01007,Bodle,,1994,queenstown,KC00020,Robina Bodle,,1999,queenstown,name:1994_bodle|F,name:robina bodle|F,,,TRUE
-"first name unknown, same surname and town",KC01163,Bolton,,1994,twizel,KC01341,Neil Bolton,,1995 1996 1997 1998 1999,twizel,name:1994_bolton|M,name:neil bolton|M,,,TRUE
-"first name unknown, same surname and town",KC00945,Boyes,,1994,christchurch,KC01234,Nick Boyes,,1995 1997,christchurch,name:1994_boyes|M,name:nick boyes|M,,,TRUE
+"first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00521,Peter Bowers,1947,1991,christchurch,name:1994_bowers|M,duv:1542881,,,TRUE
+"first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00864,Leon Bowers,,1993,christchurch,name:1994_bowers|M,name:leon bowers|M,,,TRUE
 "same surname, short form of first name",KC02178,Brad Williamson,1966,2002,christchurch,KC04943,Brad Williams,,2015,christchurch,duv:643016,duv:241271,0.973,FALSE,TRUE
-"first name unknown, same surname and town",KC00977,Brown,,1994,invercargill,KC00670,Herbie Brown,,1992 1993 1995 1996 1997,invercargill,name:1994_brown|M,name:herbie brown|M,,,TRUE
-"first name unknown, same surname and town",KC00967,Bruce,,1994,winton,KC00687,Lincoln Bruce,,1992 1995,winton,name:1994_bruce|M,name:lincoln bruce|M,,,TRUE
-"first name unknown, same surname and town",KC01028,Burnett,,1994,invercargill,KC00710,David Burnett,,1992 1993 1995 1997 1998 1999,invercargill,name:1994_burnett|M,name:david burnett|M,,,TRUE
-"first name unknown, same surname and town",KC00951,Burrow,,1994,dunedin,KC00785,Neil Burrow,,1993 1995 1996 1997 1998 1999,dunedin,name:1994_burrow|M,name:neil burrow|M,,,TRUE
-"first name unknown, same surname and town",KC01171,Butel,,1994,cromwell,KC00919,Joanne Butel,,1993 1995,cromwell,name:1994_butel|F,name:joanne butel|F,,,TRUE
-"first name unknown, same surname and town",KC01158,Callander,,1994,invercargill,KC00882,Andrew Callander,,1993 1995 1996 1997,invercargill,name:1994_callander|M,name:andrew callander|M,,,TRUE
-"first name unknown, same surname and town",KC00995,Carnahan,,1994,invercargill,KC00671,Susan Carnahan,,1992 1993,invercargill,name:1994_carnahan|F,name:susan carnahan|F,,,TRUE
-"first name unknown, same surname and town",KC01218,Carr,,1994,twizel,KC01358,Sue Carr,,1995 1996 1997 1998 1999,twizel,name:1994_carr|F,name:sue carr|F,,,TRUE
-"first name unknown, same surname and town",KC01054,Carrell,,1994,invercargill,KC00067,Tony Carrell,1938,1988 1990 1991,invercargill,name:1994_carrell|M,duv:1540663,,,TRUE
-"first name unknown, same surname and town",KC00955,Carter,,1994,lyttelton,KC01233,Nick Carter,,1995 1996,lyttelton,name:1994_carter|M,name:nick carter|M,,,TRUE
-"first name unknown, same surname and town",KC01142,Chambers,,1994,christchurch,KC01383,Dave Chambers,,1995,christchurch,name:1994_chambers|M,name:dave chambers|M,,,TRUE
-"first name unknown, same surname and town",KC01212,Chinnery,,1994,christchurch,KC00302,Raymond Chinnery,1940,1989 1991,christchurch,name:1994_chinnery|M,duv:1538267,,,TRUE
 "same surname, short form of first name",KC00420,Clark Poilitt,1944,1990,lyttelton,KC00741,Clark Pollitt,,1992,lyttelton,duv:1542209,name:clark pollitt|M,0.953,FALSE,TRUE
-"first name unknown, same surname and town",KC01116,Connor,,1994,dunedin,KC00868,Marie Connor,,1993 1995 1996 1997,dunedin,name:1994_connor|F,name:marie connor|F,,,TRUE
-"first name unknown, same surname and town",KC00986,Cook,,1994,tuatapere,KC00665,Micheal Cook,,1992 1993 1995 1996,tuatapere,name:1994_cook|M,name:micheal cook|M,,,TRUE
-"first name unknown, same surname and town",KC01120,Crean,,1994,invercargill,KC01347,Richard Crean,,1995 1996 1997 1998 1999,invercargill,name:1994_crean|M,name:richard crean|M,,,TRUE
-"first name unknown, same surname and town",KC01083,Cundall,,1994,christchurch,KC00867,Chris Cundall,,1993 1995,christchurch,name:1994_cundall|M,name:chris cundall|M,,,TRUE
-"first name unknown, same surname and town",KC01182,Cundall,,1994,christchurch,KC00893,Cheri Cundall,,1993 1995,christchurch,name:1994_cundall|F,name:cheri cundall|F,,,TRUE
-"first name unknown, same surname and town",KC01069,Daglish,,1994,wellington,KC00829,Chris Daglish,,1993 1995 1996 1997 1998,wellington,name:1994_daglish|M,name:chris daglish|M,,,TRUE
 "same surname, short form of first name",KC01490,Dan Batchelor,,1996,dunedin,KC05336,Daniel Batchelor,1976,2016,dunedin,name:dan batchelor|M,duv:910816,0.884,FALSE,TRUE
 "same surname, short form of first name",KC00182,Dave Mclean,,1992 1993,dunedin,KC06098,David McLean,1963,2019,dunedin,name:dave mclean|M,duv:348794,0.94,FALSE,TRUE
-"first name unknown, same surname and town",KC01081,Davies,,1994,christchurch,KC00530,Brent Davies,1954,1991,christchurch,name:1994_davies|M,duv:1542888,,,TRUE
-"first name unknown, same surname and town",KC01208,Deane,,1994,te anau,KC01390,Nicholas Deane,,1995 1998,te anau,name:1994_deane|M,name:nicholas deane|M,,,TRUE
-"first name unknown, same surname and town",KC01004,Devine,,1994,christchurch,KC00782,Andrea Devine,,1993,christchurch,name:1994_devine|F,name:andrea devine|F,,,TRUE
-"first name unknown, same surname and town",KC01051,Dilks,,1994,christchurch,KC01324,Peter Dilks,,1995 1996 1997 1998 1999,christchurch,name:1994_dilks|M,name:peter dilks|M,,,TRUE
-"first name unknown, same surname and town",KC01099,Dixon-Grant,,1994,outram,KC00723,Barbara Dixon-Grant,,1992,outram,name:1994_dixon_grant|F,name:barbara dixon grant|F,,,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00296,Ian Dawson,1931,1989 1990 1991,invercargill,name:1994_dawson|M,duv:1541366,,,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00840,Paul Dawson,,1993 1995 1997 1998,invercargill,name:1994_dawson|M,name:paul dawson|M,,,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC01366,Stephen Dawson,,1995 1996 1997 1998 1999,invercargill,name:1994_dawson|M,name:stephen dawson|M,,,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC01876,Jim Dawson,,1999,invercargill,name:1994_dawson|M,name:jim dawson|M,,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC00296,Ian Dawson,1931,1989 1990 1991,invercargill,name:1994_dawson|M|2,duv:1541366,,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC00840,Paul Dawson,,1993 1995 1997 1998,invercargill,name:1994_dawson|M|2,name:paul dawson|M,,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC01366,Stephen Dawson,,1995 1996 1997 1998 1999,invercargill,name:1994_dawson|M|2,name:stephen dawson|M,,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC01876,Jim Dawson,,1999,invercargill,name:1994_dawson|M|2,name:jim dawson|M,,,TRUE
+"first name unknown, same surname and town",KC01121,Doak,,1994,invercargill,KC00876,Neil Doak,,1993 1995 1996,invercargill,name:1994_doak|M,name:neil doak|M,,,TRUE
+"first name unknown, same surname and town",KC01121,Doak,,1994,invercargill,KC01308,Anthony Doak,,1995 1996,invercargill,name:1994_doak|M,name:anthony doak|M,,,TRUE
 "same surname, short form of first name",KC00030,Donald White,1953,1988 1990,fairlie,KC01468,Don White,,1996,fairlie,duv:1540616,name:don white|M,0.942,FALSE,TRUE
-"first name unknown, same surname and town",KC00966,Doogue,,1994,dunedin,KC00800,Matthew Doogue,,1993 1995,dunedin,name:1994_doogue|M,name:matthew doogue|M,,,TRUE
-"first name unknown, same surname and town",KC01110,Douglas,,1994,queenstown,KC01309,Mark Douglas,,1995 1996 1997 1998 1999,queenstown,name:1994_douglas|M,name:mark douglas|M,,,TRUE
-"first name unknown, same surname and town",KC01149,Duncan,,1994,wellington,KC01448,Craig Duncan,,1996,wellington,name:1994_duncan|M|3,name:craig duncan|M,,,TRUE
-"first name unknown, same surname and town",KC01100,Dunne,,1994,invercargill,KC00100,Peter Dunne,1955,1988 1989 1990 1991 2000 2001 2002 2003 2004 2006 2007,invercargill/porirua,name:1994_dunne|M,duv:641794,,,TRUE
-"first name unknown, same surname and town",KC01090,Dutton,,1994,mosgiel,KC00724,Dick Dutton,,1992 1993 1995,mosgiel,name:1994_dutton|M,name:dick dutton|M,,,TRUE
-"first name unknown, same surname and town",KC00998,Dyer,,1994,otautau,KC01264,Stephen Dyer,,1995 1996 1997 1998,otautau,name:1994_dyer|M,name:stephen dyer|M,,,TRUE
-"first name unknown, same surname and town",KC01205,Edmondson,,1994,invercargill,KC00901,Grant Edmondson,,1993 1995,invercargill,name:1994_edmondson|M|2,name:grant edmondson|M,,,TRUE
-"first name unknown, same surname and town",KC01143,Edyvean,,1994,christchurch,KC01367,Rosemarie Edyvean,,1995 1998,christchurch,name:1994_edyvean|F,name:rosemarie edyvean|F,,,TRUE
-"first name unknown, same surname and town",KC01161,Ellis,,1994,dunedin,KC01385,Barry Ellis,,1995,dunedin,name:1994_ellis|M,name:barry ellis|M,,,TRUE
+"first name unknown, same surname and town",KC01148,Duncan,,1994,dunedin,KC00850,Warwick Duncan,,1993 1998,dunedin,name:1994_duncan|M|2,name:warwick duncan|M,,,TRUE
+"first name unknown, same surname and town",KC01148,Duncan,,1994,dunedin,KC00926,Ian Duncan,,1993,dunedin,name:1994_duncan|M|2,name:ian duncan|M,,,TRUE
 similar spelling,KC00329,Elon Smith,1960,1990,invercargill,KC00002,Eion Smith,,1992,invercargill,duv:1542129,name:eion smith|M,0.94,FALSE,TRUE
-"first name unknown, same surname and town",KC01210,Eunson,,1994,invercargill,KC00590,Lindsay Eunson,1961,1991,invercargill,name:1994_eunson|M,duv:1542942,,,TRUE
-"first name unknown, same surname and town",KC01010,Fairbairn,,1994,invercargill,KC00805,Garth Fairbairn,,1993 1995 1996 1997,invercargill,name:1994_fairbairn|M,name:garth fairbairn|M,,,TRUE
-"first name unknown, same surname and town",KC00993,Ferguson,,1994,balclutha,KC00507,Graham Ferguson,1953,1991,balclutha,name:1994_ferguson|M,duv:1542870,,,TRUE
-"first name unknown, same surname and town",KC00957,Ferris,,1994,cromwell,KC00474,Phil Ferris,1948,1991 2000 2001,cromwell,name:1994_ferris|M,duv:643121,,,TRUE
-"first name unknown, same surname and town",KC00968,Fettes,,1994,waiuku,KC01250,Katie Fettes,,1995,waiuku,name:1994_fettes|F,name:katie fettes|F,,,TRUE
-"first name unknown, same surname and town",KC01012,Foley,,1994,christchurch,KC00662,Patrick Foley,,1992,christchurch,name:1994_foley|M,name:patrick foley|M,,,TRUE
-"first name unknown, same surname and town",KC00997,Fraser,,1994,timaru,KC00685,Graeme Fraser,,1992 1993 1995 1996,timaru,name:1994_fraser|M,name:graeme fraser|M,,,TRUE
-"first name unknown, same surname and town",KC01001,Fraser,,1994,te anau,KC00203,Bruce Fraser,1956,1989 1991,te anau,name:1994_fraser|M|2,duv:1541291,,,TRUE
-"first name unknown, same surname and town",KC01196,Fraser,,1994,timaru,KC00768,Joanne Fraser,,1992 1995 1998,timaru,name:1994_fraser|F,name:joanne fraser|F,,,TRUE
-"first name unknown, same surname and town",KC01070,Fuller,,1994,queenstown,KC01850,Kim Fuller,,1999,queenstown,name:1994_fuller|M,name:kim fuller|M,,,TRUE
-"first name unknown, same surname and town",KC00936,Gardner,,1994,waimate,KC00005,David Gardner,1954,1988 1991,waimate,name:1994_gardner|M,duv:1540582,,,TRUE
-"first name unknown, same surname and town",KC01002,Gilbert,,1994,ashburton,KC00189,Mervyn Gilbert,1946,1989 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018,ashburton,name:1994_gilbert|M,duv:250341,,,TRUE
+"first name unknown, same surname and town",KC01117,Ford,,1994,dunedin,KC00683,Martin Ford,,1992,dunedin,name:1994_ford|M,name:martin ford|M,,,TRUE
+"first name unknown, same surname and town",KC01117,Ford,,1994,dunedin,KC01440,Peter Ford,,1996 1997 1999,dunedin,name:1994_ford|M,name:peter ford|M,,,TRUE
 "first name unknown, same surname and town",KC01211,Gorza,,1994,gisborne,KC00207,Walter Gorza,1937,1989,gisborne,name:1994_gorza|M,duv:1541294,,,TRUE
-"first name unknown, same surname and town",KC01025,Graham,,1994,dunedin,KC00351,Timothy Graham,1964,1990,dunedin,name:1994_graham|M,duv:1542149,,,TRUE
-"first name unknown, same surname and town",KC00937,Green,,1994,te anau,KC00645,Mark Green,,1992 1993 1995 1997 1998 1999,te anau,name:1994_green|M,name:mark green|M,,,TRUE
-"first name unknown, same surname and town",KC01140,Greenslade,,1994,christchurch,KC00610,Pamela Greenslade,1945,1991,christchurch,name:1994_greenslade|F,duv:1542371,,,TRUE
-"first name unknown, same surname and town",KC01129,Gullick,,1994,invercargill,KC00584,John Gullick,1958,1991,invercargill,name:1994_gullick|M,duv:1542936,,,TRUE
+"first name unknown, same surname and town",KC01172,Gray,,1994,dunedin,KC01377,Stephen Gray,,1995 1996 1997 1998,dunedin,name:1994_gray|M,name:stephen gray|M,,,TRUE
+"first name unknown, same surname and town",KC01172,Gray,,1994,dunedin,KC01680,Murray Gray,,1998,dunedin,name:1994_gray|M,name:murray gray|M,,,TRUE
+"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00148,Ross Green,1943,1988 1989 1990 1991,invercargill,name:1994_green|M|2,duv:1540745,,,TRUE
+"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,name:1994_green|M|2,duv:643165,,,TRUE
+"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,name:1994_green|M|2,name:wayne green|M,,,TRUE
 "same surname, short form of first name",KC00343,Guy de Lacey,1955,1990,christchurch,KC01541,Guy De Lacy,,1997,christchurch,duv:791165,name:guy de lacy|M,0.983,FALSE,TRUE
 similar spelling,KC00362,Hamlsh McFarlane,1960,1990,invercargill,KC00478,Hamish McFarlane,,1992 1993,invercargill,duv:1542160,name:hamish mcfarlane|M,0.971,FALSE,TRUE
-"first name unknown, same surname and town",KC01075,Hand,,1994,christchurch,KC00571,Charlie Hand,1962,1991 2003 2004 2005 2006 2009,christchurch,name:1994_hand|M,duv:254405,,,TRUE
-"first name unknown, same surname and town",KC01021,Hargest,,1994,invercargill,KC00789,Jim Hargest,,1993 1995 1996 1997,invercargill,name:1994_hargest|M,name:jim hargest|M,,,TRUE
-"first name unknown, same surname and town",KC01225,Harris,,1994,auckland,KC01630,Jenny Harris,,1997,auckland,name:1994_harris|F,name:jenny harris|F,,,TRUE
-"first name unknown, same surname and town",KC01038,Haszard,,1994,christchurch,KC00373,Glenn Haszard,1946,1990 2000,christchurch,name:1994_haszard|M,duv:643158,,,TRUE
-"first name unknown, same surname and town",KC01126,Hayes,,1994,christchurch,KC00388,John Hayes,1961,1990 1991,christchurch,name:1994_hayes|M,duv:1542180,,,TRUE
-"first name unknown, same surname and town",KC01132,Healing,,1994,christchurch,KC00377,Claire Healing,1967,1990,christchurch,name:1994_healing|F,duv:1542170,,,TRUE
-"first name unknown, same surname and town",KC01031,Henry,,1994,masterton,KC00341,Tony Henry,1960,1990 1991 2002,masterton,name:1994_henry|M,duv:643042,,,TRUE
-"first name unknown, same surname and town",KC01139,Hikawai,,1994,invercargill,KC00599,Manu Hikawai,1964,1991,invercargill,name:1994_hikawai|M,duv:1542948,,,TRUE
-"first name unknown, same surname and town",KC01074,Hoffman,,1994,invercargill,KC00286,Jerry Hoffman,1950,1989 1990 2003,invercargill,name:1994_hoffman|M,duv:642886,,,TRUE
-"first name unknown, same surname and town",KC01043,Howard,,1994,dunedin,KC00260,Mark Howard,1969,1989 1990 1991 2000 2001 2003 2004,dunedin/mosgiel,name:1994_howard|M,duv:642538,,,TRUE
-"first name unknown, same surname and town",KC01157,Hulston,,1994,christchurch,KC00750,David Hulston,,1992 1993,christchurch,name:1994_hulston|M,name:david hulston|M,,,TRUE
-"first name unknown, same surname and town",KC00996,Hunt,,1994,queenstown,KC00818,Geoff Hunt,,1993,queenstown,name:1994_hunt|M,name:geoff hunt|M,,,TRUE
+"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,name:1994_henstock|M,duv:642657,,,TRUE
+"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00516,Michael Henstock,1968,1991,invercargill,name:1994_henstock|M,duv:1542877,,,TRUE
+"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,name:1994_henstock|M,name:william henstock|M,,,TRUE
+"first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC00658,Jeff Hill,,1992 1999,christchurch,name:1994_hill|M,name:jeff hill|M,,,TRUE
+"first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC01371,Stewart Hill,,1995 1996 1997 1998 1999,christchurch,name:1994_hill|M,name:stewart hill|M,,,TRUE
 similar spelling,KC00054,Ian Thorne,1949,1988 1989 1990 1991 2000 2002,te anau,KC04024,Brian Thorne,,2011,te anau,duv:642993,duv:250255,0.944,FALSE,TRUE
 similar spelling,KC00054,Ian Thorne,,1992 1993 1995 1996 1997 1998 1999,te anau,KC04024,Brian Thorne,,2011,te anau,name:ian thorne|M,duv:250255,0.944,FALSE,TRUE
-"first name unknown, same surname and town",KC01193,Jackson,,1994,invercargill,KC00547,Alec Jackson,1947,1991,invercargill,name:1994_jackson|M,duv:1542904,,,TRUE
-"first name unknown, same surname and town",KC01011,Jagers,,1994,christchurch,KC00542,Martin Jagers,1956,1991 2000 2001 2007 2008,christchurch,name:1994_jagers|M,duv:33851,,,TRUE
-"first name unknown, same surname and town",KC01016,James,,1994,te anau,KC01248,Richard James,,1995,te anau,name:1994_james|M,name:richard james|M,,,TRUE
 "same surname, short form of first name",KC04347,James McIlraith,1973,2012 2014 2015 2016,westport,KC04527,James McIlrath,,2013,westport,duv:368157,duv:480704,0.987,FALSE,TRUE
 "same surname, short form of first name",KC04071,James Thomsom,,2011,wanaka,KC05255,James Thompson,1977,2016 2018,greytown/wanaka,duv:250318,duv:910757,0.956,FALSE,TRUE
 "same surname, short form of first name",KC03364,James Thomson,1984,2008 2009 2010 2012 2013,wanaka,KC04071,James Thomsom,,2011,wanaka,duv:254234,duv:250318,0.969,FALSE,TRUE
@@ -107,151 +58,51 @@ similar spelling,KC00054,Ian Thorne,,1992 1993 1995 1996 1997 1998 1999,te anau,
 "same surname, short form of first name",KC00158,John Brownie,1942,1990,christchurch,KC01404,John Bowen,,2001,christchurch,duv:1542125,duv:643516,0.947,FALSE,TRUE
 "same surname, short form of first name",KC00158,John Brownle,1942,1989,christchurch,KC01404,John Bowen,,1996,christchurch,duv:1541254,name:john bowen|M,0.947,FALSE,TRUE
 "same surname, short form of first name",KC00158,John Brownle,1942,1989,christchurch,KC01404,John Bowen,,2001,christchurch,duv:1541254,duv:643516,0.947,FALSE,TRUE
-"first name unknown, same surname and town",KC01146,Kagan,,1994,cromwell,KC00763,Jude Kagan,,1992 1993 1995 1996 1998,cromwell,name:1994_kagan|F,name:jude kagan|F,,,TRUE
+"first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC00760,Chris Jones,,1992,christchurch,name:1994_jones|M,name:chris jones|M,,,TRUE
+"first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC01392,Wayne Jones,,1995 1996,christchurch,name:1994_jones|M,name:wayne jones|M|2,,,TRUE
 "same surname, short form of first name",KC02827,Karinne Gillespie,,2005 2006 2008 2009 2011,auckland,KC05364,Karinne Gillies,1980,2016 2019 2020 2021 2022 2023 2024 2025,auckland,duv:250451,duv:910834,0.956,FALSE,TRUE
 "same surname, short form of first name",KC03467,Karinne Gillespie,,2008,auckland,KC05364,Karinne Gillies,1980,2016 2019 2020 2021 2022 2023 2024 2025,auckland,name:karinne gillespie|F|2,duv:910834,0.956,FALSE,TRUE
-"first name unknown, same surname and town",KC00980,Kelliher,,1994,pleasant point,KC00695,Paul Kelliher,,1992 1993 1995 1996 1997 1998 1999,pleasant point,name:1994_kelliher|M,name:paul kelliher|M,,,TRUE
-"first name unknown, same surname and town",KC01077,Kerr,,1994,dunedin,KC00399,Alan Kerr,1942,1990 1991 2001,dunedin,name:1994_kerr|M,duv:643593,,,TRUE
-"first name unknown, same surname and town",KC01166,Kerse,,1994,dunedin,KC00248,Jim Kerse,1948,1989 2004 2005 2007 2008 2009 2011 2012,dunedin,name:1994_kerse|M,duv:40873,,,TRUE
-"first name unknown, same surname and town",KC00963,Key,,1994,queenstown,KC01240,Hadyn Key,,1995,queenstown,name:1994_key|M,name:hadyn key|M,,,TRUE
-"first name unknown, same surname and town",KC01079,Kilner,,1994,dunedin,KC00730,Tony Kilner,,1992 1993,dunedin,name:1994_kilner|M,name:tony kilner|M,,,TRUE
-"first name unknown, same surname and town",KC01062,King,,1994,wellington,KC01550,David King,,1997 1998,wellington,name:1994_king|M,name:david king|M,,,TRUE
-"first name unknown, same surname and town",KC01103,Kirk-Anderson,,1994,christchurch,KC00394,John Kirk-Anderson,1964,1990 1991 2001 2002 2003,christchurch,name:1994_kirk_anderson|M,duv:642920,,,TRUE
-"first name unknown, same surname and town",KC00933,Knight,,1994,dunedin,KC00631,John Knight,,1992 1996,dunedin,name:1994_knight|M,name:john knight|M,,,TRUE
-"first name unknown, same surname and town",KC00965,Knight,,1994,christchurch,KC00788,Judy Knight,,1993 1996 1997,christchurch,name:1994_knight|F,name:judy knight|F,,,TRUE
-"first name unknown, same surname and town",KC00940,Knowler,,1994,invercargill,KC00646,Lawerence Knowler,,1992 1993 1995 1996,invercargill,name:1994_knowler|M,name:lawerence knowler|M,,,TRUE
 similar spelling,KC00696,Kynan Bazley,,1992 1993 1995 1997 1999,christchurch,KC02131,Kyan Bazley,1970,2002,christchurch,name:kynan bazley|M,duv:642972,0.954,FALSE,TRUE
-"first name unknown, same surname and town",KC01023,Laidlaw,,1994,nightcaps,KC00873,Paul Laidlaw,,1993,nightcaps,name:1994_laidlaw|M,name:paul laidlaw|M,,,TRUE
-"first name unknown, same surname and town",KC01125,Lane,,1994,dunedin,KC00881,Theresa Lane,,1993 1995,dunedin,name:1994_lane|F,name:theresa lane|F,,,TRUE
-"first name unknown, same surname and town",KC01053,Langmuir,,1994,invercargill,KC00409,John Langmuir,1956,1990 1991,invercargill,name:1994_langmuir|M,duv:1542199,,,TRUE
-"first name unknown, same surname and town",KC01191,Larsen,,1994,invercargill,KC00899,Monique Larsen,,1993,invercargill,name:1994_larsen|F,name:monique larsen|F,,,TRUE
-"first name unknown, same surname and town",KC01183,Leckie,,1994,christchurch,KC00752,Jim Leckie,,1992 1993,christchurch,name:1994_leckie|M,name:jim leckie|M,,,TRUE
-"first name unknown, same surname and town",KC01061,Lee,,1994,invercargill,KC00496,Benjamin Lee,1962,1991,invercargill,name:1994_lee|M,duv:1542859,,,TRUE
-"first name unknown, same surname and town",KC01152,Leith,,1994,invercargill,KC00128,Peter Leith,1958,1988 1989,invercargill,name:1994_leith|M,duv:1540728,,,TRUE
-"first name unknown, same surname and town",KC01155,Lewsley,,1994,te anau,KC00533,Cathy Lewsley,1963,1991 2008,te anau,name:1994_lewsley|F,duv:641588,,,TRUE
-"first name unknown, same surname and town",KC00938,Lienert,,1994,waiamte,KC00004,Geoff Lienert,1948,1988 1989 1991 2006,waimate/waiamte,name:1994_lienert|M,duv:643419,,,TRUE
-"first name unknown, same surname and town",KC00960,Lomax,,1994,christchurch,KC00155,Doug Lomax,1950,1989,christchurch,name:1994_lomax|M,duv:96931,,,TRUE
-"first name unknown, same surname and town",KC00982,Lunt,,1994,christchurch,KC00357,Nick Lunt,1954,1990 1991,christchurch,name:1994_lunt|M,duv:1542155,,,TRUE
-"first name unknown, same surname and town",KC00987,MCKenna,,1994,dunedin,KC00664,Conal MCKenna,,1992,dunedin,name:1994_mckenna|M,name:conal mckenna|M,,,TRUE
-"first name unknown, same surname and town",KC01184,MacKenzie,,1994,dunedin,KC01374,Dene MacKenzie,,1995 1996 1997 1998,dunedin,name:1994_mackenzie|M,name:dene mackenzie|M,,,TRUE
-"first name unknown, same surname and town",KC01039,MacKinnon,,1994,christchurch,KC00232,Peter MacKinnon,1959,1989 1990 1991 2001,christchurch,name:1994_mackinnon|M,duv:643578,,,TRUE
-"first name unknown, same surname and town",KC00932,Macky,,1994,christchurch,KC00454,Graham Macky,1954,1991,christchurch,name:1994_macky|M,duv:1542826,,,TRUE
-"first name unknown, same surname and town",KC00931,Maginn,,1994,winton,KC00224,Mark Maginn,1963,1989 1990 1991,winton,name:1994_maginn|M,duv:1541304,,,TRUE
-"first name unknown, same surname and town",KC01040,Maluschnig,,1994,wanaka,KC01824,Ernie Maluschnig,,1999,wanaka,name:1994_maluschnig|M,name:ernie maluschnig|M,,,TRUE
 "same surname, short form of first name",KC00260,Mark D Howard,,1992 1993 1995 1996 1997 1998 1999,dunedin,KC05953,Mark Howard,1960,2019,dunedin,name:mark d howard|M,duv:746386,0.915,FALSE,TRUE
-"first name unknown, same surname and town",KC01078,McCallum,,1994,invercargill,KC01280,Craig McCallum,,1995,invercargill,name:1994_mccallum|M|2,name:craig mccallum|M,,,TRUE
-"first name unknown, same surname and town",KC01115,McDermott,,1994,dunedin,KC00856,Cushla McDermott,,1993 1995,dunedin,name:1994_mcdermott|F,name:cushla mcdermott|F,,,TRUE
-"first name unknown, same surname and town",KC01222,McGarry,,1994,te anau,KC00911,Bob McGarry,,1993 1995,te anau,name:1994_mcgarry|M,name:bob mcgarry|M,,,TRUE
-"first name unknown, same surname and town",KC01187,McKenzie,,1994,riverton,KC00877,Ross McKenzie,,1993,riverton,name:1994_mckenzie|M,name:ross mckenzie|M,,,TRUE
-"first name unknown, same surname and town",KC00943,McMecking,,1994,queenstown,KC00460,Brent McMecking,1966,1991,queenstown,name:1994_mcmecking|M,duv:1542830,,,TRUE
-"first name unknown, same surname and town",KC01141,McMillan,,1994,cromwell,KC00757,Margaret McMillan,,1992 1993 1995 1996,cromwell,name:1994_mcmillan|F,name:margaret mcmillan|F,,,TRUE
-"first name unknown, same surname and town",KC00994,Mclean,,1994,dunedin,KC00182,Dave McLean,1953,1989 1991 2004 2006 2007 2009 2011 2013 2017 2018 2023 2024 2025,dunedin,name:1994_mclean|M,duv:167522,,,TRUE
-"first name unknown, same surname and town",KC01227,Meade,,1994,dunedin,KC01654,Lesley Meade,,1997 1998,dunedin,name:1994_meade|F,name:lesley meade|F,,,TRUE
+"first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00308,Anne McDonald,1936,1989 1991,invercargill,name:1994_mcdonald|F,duv:1538226,,,TRUE
+"first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00773,Sharon McDonald,,1992 1993,invercargill,name:1994_mcdonald|F,name:sharon mcdonald|F,,,TRUE
 "same surname, short form of first name",KC03001,Michelle McMillan,,2006 2008,christchurch,KC03153,Michelle McMillam,,2007,christchurch,duv:641535,duv:641694,0.976,FALSE,TRUE
 "same surname, short form of first name",KC02993,Mike Grant,,2006,invercargill,KC03155,Mike Grantham,,2007 2008 2009 2010 2011 2013 2014,invercargill,duv:643459,duv:107963,0.954,FALSE,TRUE
 "same surname, short form of first name",KC02532,Mike Sheridan,1959,2004 2005,wellington,KC03594,Mike Sherwin,,2009,wellington,duv:642323,duv:254409,0.953,FALSE,TRUE
 "same surname, short form of first name",KC00344,Miles de Lacey,1953,1990,dunedin,KC00660,Miles de Lacy,,1992 1995 1996,dunedin,duv:1542142,name:miles de lacy|M,0.986,FALSE,TRUE
-"first name unknown, same surname and town",KC00970,Millar,,1994,christchurch,KC00796,Tony Millar,,1993,christchurch,name:1994_millar|M,name:tony millar|M,,,TRUE
-"first name unknown, same surname and town",KC01135,Miller,,1994,waikaia,KC00865,Horace Miller,,1993 1995 1996 1999,waikaia,name:1994_miller|M,name:horace miller|M,,,TRUE
-"first name unknown, same surname and town",KC00930,Mitchell,,1994,nelson,KC00459,Jeff Mitchell,1962,1991,nelson,name:1994_mitchell|M,duv:1542829,,,TRUE
-"first name unknown, same surname and town",KC01181,Mooij,,1994,invercargill,KC01364,John Mooij,,1995,invercargill,name:1994_mooij|M,name:john mooij|M,,,TRUE
-"first name unknown, same surname and town",KC01048,Murray,,1994,invercargill,KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,name:1994_murray|F,name:andrea murray|F,,,TRUE
-"first name unknown, same surname and town",KC01109,Murray,,1994,mosgiel,KC00401,John Murray,1966,1990 1991,mosgiel,name:1994_murray|M|2,duv:1542191,,,TRUE
-"first name unknown, same surname and town",KC01156,Murray,,1994,twizel,KC00892,Dave Murray,,1993 1995 1996 1997 1998,twizel,name:1994_murray|M|3,name:dave murray|M,,,TRUE
-"first name unknown, same surname and town",KC01042,Nelmes,,1994,gore,KC00593,Mike Nelmes,1960,1991,gore,name:1994_nelmes|M,duv:1542945,,,TRUE
+"first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC00515,Symon Mitchell,1958,1991,christchurch,name:1994_mitchell|M|2,duv:1542876,,,TRUE
+"first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC01237,Greg Mitchell,,1995 1996 1997 1998,christchurch,name:1994_mitchell|M|2,name:greg mitchell|M,,,TRUE
+"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00383,Alistair Murray,1962,1990 1991,auckland,name:1994_murray|M,duv:1542176,,,TRUE
+"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,name:1994_murray|M,name:alastair murray|M,,,TRUE
 "same surname, short form of first name",KC03459,Nikki Reid,,2008,invercargill,KC03918,Nicola Reid,,2010 2011 2012 2013 2014,invercargill/perth,duv:641642,duv:250477,0.823,FALSE,TRUE
-"first name unknown, same surname and town",KC00939,Norton,,1994,queenstown,KC00784,Robert Norton,,1993,queenstown,name:1994_norton|M,name:robert norton|M,,,TRUE
-"first name unknown, same surname and town",KC01005,Nowell,,1994,kurow,KC00342,Bruce Nowell,1951,1991,kurow,name:1994_nowell|M,duv:1542841,,,TRUE
-"first name unknown, same surname and town",KC01017,Ogilvie,,1994,christchurch,KC00556,Sally Ogilvie,,1992 1993 1995,christchurch,name:1994_ogilvie|F,name:sally ogilvie|F,,,TRUE
-"first name unknown, same surname and town",KC01065,Owers,,1994,christchurch,KC00835,Jane Owers,,1993,christchurch,name:1994_owers|F,name:jane owers|F,,,TRUE
-"first name unknown, same surname and town",KC00935,Page,,1994,christchurch,KC00463,Tony Page,1960,1991 2020,christchurch,name:1994_page|M,duv:1536509,,,TRUE
-"first name unknown, same surname and town",KC01150,Palmer,,1994,christchurch,KC01306,Alan Palmer,,1995,christchurch,name:1994_palmer|M,name:alan palmer|M,,,TRUE
-"first name unknown, same surname and town",KC01026,Park,,1994,mosgiel,KC00028,Robert Park,,1995 1996 1997,mosgiel,name:1994_park|M,name:robert park|M,,,TRUE
-"first name unknown, same surname and town",KC00972,Parr,,1994,christchurch,KC01242,Nigel Parr,,1995,christchurch,name:1994_parr|M,name:nigel parr|M,,,TRUE
-"first name unknown, same surname and town",KC00944,Pascoe,,1994,auckland,KC00456,Kerry Pascoe,1958,1991 2002 2003,auckland,name:1994_pascoe|M,duv:79065,,,TRUE
-"first name unknown, same surname and town",KC00962,Penniall,,1994,invercargill,KC00506,Peter Penniall,1949,1991,invercargill,name:1994_penniall|M,duv:1542869,,,TRUE
-"first name unknown, same surname and town",KC00929,Peskett,,1994,dunedin,KC00774,Andrew Peskett,,1993,dunedin,name:1994_peskett|M,name:andrew peskett|M,,,TRUE
 "same surname, short form of first name",KC02723,Pete Hughes,,2005,dunedin,KC00006,Peter Hughes,,2016,dunedin,duv:642328,name:peter hughes|M,0.983,FALSE,TRUE
 "same surname, short form of first name",KC01440,Peter Ford,,1996 1997 1999,dunedin,KC03147,Peter Basford,,2007,dunedin,name:peter ford|M,duv:641683,0.954,FALSE,TRUE
 "same surname, short form of first name",KC01440,Peter Ford,1950,2000 2001 2003 2004,dunedin,KC03147,Peter Basford,,2007,dunedin,duv:642537,duv:641683,0.954,FALSE,TRUE
 "same surname, short form of first name",KC00006,Peter Hughes,1959,1988 1989 2014 2015,dunedin,KC02723,Pete Hughes,,2005,dunedin,duv:368250,duv:642328,0.983,FALSE,TRUE
 "same surname, short form of first name",KC00232,Peter MacKinnon,1959,1989 1990 1991 2001,christchurch,KC03451,Peter McKinnon,,2008,christchurch,duv:643578,duv:641633,0.987,FALSE,TRUE
 "same surname, short form of first name",KC00232,Peter MacKinnon,,1992 1998,christchurch,KC03451,Peter McKinnon,,2008,christchurch,name:peter mackinnon|M,duv:641633,0.987,FALSE,TRUE
-"first name unknown, same surname and town",KC01020,Peters,,1994,timaru,KC01472,Mark Peters,,1996,timaru,name:1994_peters|M,name:mark peters|M,,,TRUE
-"first name unknown, same surname and town",KC01124,Petty,,1994,christchurch,KC00848,Stephen Petty,,1993 1995 1996 1997 1999,christchurch,name:1994_petty|M,name:stephen petty|M,,,TRUE
 "same surname, short form of first name",KC02468,Phillip Everest,1959,2003 2004 2005 2006 2007 2011 2012 2015,ashburton,KC05926,Phil Everest,,2018,ashburton,duv:250423,name:phil everest|M,0.96,FALSE,TRUE
 "same surname, short form of first name",KC01424,Phillip Stedman,,1996 1998,christchurch,KC05592,Phil Stedman,,2017,christchurch,name:phillip stedman|M,duv:1039929,0.96,FALSE,TRUE
-"first name unknown, same surname and town",KC00985,Plunket,,1994,dunedin,KC01261,Geoff Plunket,,1995 1997 1999,dunedin,name:1994_plunket|M,name:geoff plunket|M,,,TRUE
-"first name unknown, same surname and town",KC01223,Reaby/Read,,1994,christchurch,KC00134,Valerie Reaby/Read,,1992 1993 1995 1996 1997,christchurch,name:1994_reaby_read|F,name:valerie reaby read|F,,,TRUE
-"first name unknown, same surname and town",KC01215,Redpath,,1994,invercargill,KC00051,Peter Redpath,1959,1988 1989 1990 2000 2001 2002 2007,invercargill,name:1994_redpath|M,duv:641717,,,TRUE
-"first name unknown, same surname and town",KC01216,Redpath,,1994,invercargill,KC01634,Sarah Redpath,,1997,invercargill,name:1994_redpath|F,name:sarah redpath|F,,,TRUE
-"first name unknown, same surname and town",KC01080,Reid,,1994,dunedin,KC00792,Mike Reid,,1993,dunedin,name:1994_reid|M,name:mike reid|M,,,TRUE
-"first name unknown, same surname and town",KC01105,Reid,,1994,greymouth,KC00056,Alan Reid,1952,1988 1989 1990 1991 2000 2001 2002 2003 2004 2005 2007 2008 2009 2011 2012 2013 2014 2015 2016 2018 2019 2020,greymouth/invercargill/lumsden,name:1994_reid|M|2,duv:250500,,,TRUE
+"first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M,name:donald ramsay|M,,,TRUE
+"first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M,name:craig ramsay|M,,,TRUE
+"first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M|2,name:donald ramsay|M,,,TRUE
+"first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M|2,name:craig ramsay|M,,,TRUE
 "first name unknown, same surname and town",KC01170,Rice,,1994,auckland,KC01794,Jed Rice,,1999,auckland,name:1994_rice|M,name:jed rice|M,,,TRUE
 "same surname, short form of first name",KC01873,Richard Balm,,1999,auckland,KC05435,Richard Bayly,,2017,auckland,name:richard balm|M,duv:1039839,0.953,FALSE,TRUE
-"first name unknown, same surname and town",KC01154,Ritchie,,1994,queenstown,KC01454,Peter Ritchie,,1996,queenstown,name:1994_ritchie|M,name:peter ritchie|M,,,TRUE
-"first name unknown, same surname and town",KC00946,Robb,,1994,balclutha,KC00644,Bruce Robb,,1992 1993 1995 1996 1997 1998 1999,balclutha,name:1994_robb|M,name:bruce robb|M,,,TRUE
-"first name unknown, same surname and town",KC00952,Robertson,,1994,mosgiel,KC00166,Bruce Robertson,1959,1990,mosgiel,name:1994_robertson|M,duv:1542135,,,TRUE
-"first name unknown, same surname and town",KC01204,Robertson,,1994,dunedin,KC00451,Chris Robertson,1951,1990 1991 2000 2001 2002,dunedin,name:1994_robertson|M|2,duv:643112,,,TRUE
 similar spelling,KC02408,Robin Rush,1977,2003 2004 2005 2007 2008 2009 2010 2011,christchurch/st andrews timaru/timaru/te anau,KC04290,Rob Rush,,2012,te anau,duv:119826,duv:368106,0.953,FALSE,TRUE
-"first name unknown, same surname and town",KC00941,Ross,,1994,kurow,KC00462,Eric Ross,1952,1991,kurow,name:1994_ross|M,duv:1542832,,,TRUE
-"first name unknown, same surname and town",KC01046,Rossiter,,1994,rangiora,KC00801,Richard Rossiter,,1993,rangiora,name:1994_rossiter|M,name:richard rossiter|M,,,TRUE
-"first name unknown, same surname and town",KC01095,Roy,,1994,gore,KC00536,Sue Roy,1952,1991,gore,name:1994_roy|F,duv:1542893,,,TRUE
 "same surname, short form of first name",KC03714,Sarah Coglan,,2010,queenstown,KC03950,Sarah Coghlan,,2011,queenstown,duv:167453,duv:250183,0.985,FALSE,TRUE
-"first name unknown, same surname and town",KC00990,Scoones,,1994,dunedin,KC00653,John Scoones,,1992 1996 1998,dunedin,name:1994_scoones|M,name:john scoones|M,,,TRUE
 "first name unknown, same surname and town",KC00974,Scott,,1994,mangawai heads,KC00733,Robert Scott,,1992 1993 1995 1996 1997 1998 1999,mangawai heads,name:1994_scott|M,name:robert scott|M,,,TRUE
-"first name unknown, same surname and town",KC01177,Sharrock,,1994,wyndham,KC00311,Victor Sharrock,1953,1989 1990 1991,wyndham,name:1994_sharrock|M,duv:1541378,,,TRUE
-"first name unknown, same surname and town",KC01037,Sherriff,,1994,christchurch,KC00837,Andrew Sherriff,,1993 1995,christchurch,name:1994_sherriff|M,name:andrew sherriff|M,,,TRUE
-"first name unknown, same surname and town",KC00991,Shortus,,1994,christchurch,KC00648,Garry Shortus,,1992,christchurch,name:1994_shortus|M,name:garry shortus|M,,,TRUE
-"first name unknown, same surname and town",KC01127,Skelton,,1994,rotorua,KC01595,Robyn Skelton,,1997,rotorua,name:1994_skelton|F,name:robyn skelton|F,,,TRUE
-"first name unknown, same surname and town",KC01032,Smith,,1994,balclutha,KC01457,Evan Smith,,1996 1998 1999,balclutha,name:1994_smith|M,name:evan smith|M,,,TRUE
-"first name unknown, same surname and town",KC01194,Smith,,1994,christchurch,KC00751,Desiree Smith,,1992 1993 1995 1996,christchurch,name:1994_smith|F,name:desiree smith|F,,,TRUE
-"first name unknown, same surname and town",KC01013,Stevens,,1994,dunedin,KC00679,Ed Stevens,,1992 1993,dunedin,name:1994_stevens|M,name:ed stevens|M,,,TRUE
-"first name unknown, same surname and town",KC01041,Stevenson,,1994,christchurch,KC01294,Kim Stevenson,,1995,christchurch,name:1994_stevenson|M,name:kim stevenson|M,,,TRUE
-"first name unknown, same surname and town",KC01024,Stewart,,1994,invercargill,KC01268,Barry Stewart,,1995 1996 1997 1998 1999,invercargill,name:1994_stewart|M,name:barry stewart|M,,,TRUE
-"first name unknown, same surname and town",KC01087,Stow,,1994,christchurch,KC00199,Alan Stow,1954,1989 1990,christchurch,name:1994_stow|M,duv:1541287,,,TRUE
-"first name unknown, same surname and town",KC01019,Stowell,,1994,lower hutt,KC00502,Allan Stowell,1951,1991,lower hutt,name:1994_stowell|M,duv:1542865,,,TRUE
-"first name unknown, same surname and town",KC01088,Strachan,,1994,taranaki,KC00841,Ian Strachan,,1993 1995 1996 1997 1998,taranaki,name:1994_strachan|M,name:ian strachan|M,,,TRUE
-"first name unknown, same surname and town",KC01045,Strode-Penny,,1994,duendin,KC01269,Kristina Strode-Penny,,1995,duendin,name:1994_strode_penny|F,name:kristina strode penny|F,,,TRUE
-"first name unknown, same surname and town",KC01164,Stuart,,1994,auckland,KC00608,Graham Stuart,1957,1991 2003 2006 2007 2008 2009 2010 2011 2013 2015 2016 2017,auckland,name:1994_stuart|M,duv:250406,,,TRUE
-"first name unknown, same surname and town",KC01022,Sutherland,,1994,bluff,KC00690,Neil Sutherland,,1992 1993 1995 1996 1997 1998 1999,bluff,name:1994_sutherland|M,name:neil sutherland|M,,,TRUE
-"first name unknown, same surname and town",KC01091,Sutherland,,1994,dunedin,KC01291,Allan Sutherland,,1995 1996 1997 1998 1999,dunedin,name:1994_sutherland|M|2,name:allan sutherland|M,,,TRUE
-"first name unknown, same surname and town",KC01175,Sutherland,,1994,invercargill,KC00582,David Sutherland,1958,1991,invercargill,name:1994_sutherland|M|3,duv:1542934,,,TRUE
-"first name unknown, same surname and town",KC01224,Sutton,,1994,invercargill,KC00448,Margarette Sutton,1933,1990 1991 2003 2004 2005,invercargill,name:1994_sutton|F,duv:642514,,,TRUE
-"first name unknown, same surname and town",KC01217,Tattersfield,,1994,invercargill,KC01638,Kerrin Tattersfield,,1997,invercargill,name:1994_tattersfield|F,name:kerrin tattersfield|F,,,TRUE
-"first name unknown, same surname and town",KC00950,Telfer,,1994,invercargill,KC00563,Ross Telfer,1958,1991 2001,invercargill,name:1994_telfer|M,duv:643517,,,TRUE
-"first name unknown, same surname and town",KC00947,Thomas,,1994,alexandra,KC00108,Murray Thomas,1962,1988 1989 1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2009 2016 2017 2018 2019 2021 2025,alexandra/doha/rolleston,name:1994_thomas|M,duv:254401,,,TRUE
-"first name unknown, same surname and town",KC00988,Thorne,,1994,te anau,KC00054,Ian Thorne,1949,1988 1989 1990 1991 2000 2002,te anau,name:1994_thorne|M,duv:642993,,,TRUE
-"first name unknown, same surname and town",KC01057,Thorne,,1994,te anau,KC00077,Bev Thorne,1959,1988 1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2011 2012 2014 2015 2016 2018 2019 2020,te anau,name:1994_thorne|F,duv:250446,,,TRUE
-"first name unknown, same surname and town",KC01085,Tilby,,1994,nelson,KC01316,Steve Tilby,,1995 1996,nelson,name:1994_tilby|M,name:steve tilby|M,,,TRUE
-"first name unknown, same surname and town",KC01113,Tomlins,,1994,invercargill,KC00858,Neville Tomlins,,1993 1995 1996 1997 1998,invercargill,name:1994_tomlins|M,name:neville tomlins|M,,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00104,Tom Smith,1940,1988 1989 1990,christchurch,name:1994_smith|M|2,duv:1533527,,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00389,Frank Smith,1946,1990,christchurch,name:1994_smith|M|2,duv:1542181,,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00558,Mark Smith,1962,1991,christchurch,name:1994_smith|M|2,duv:1542914,,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00692,Neil Smith,,1992 1993 1995 1996,christchurch,name:1994_smith|M|2,name:neil smith|M,,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00700,Mark Smith,,1992 1993,christchurch,name:1994_smith|M|2,name:mark smith|M,,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC01399,Lloyd Smith,,1995,christchurch,name:1994_smith|M|2,name:lloyd smith|M,,,TRUE
+"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00002,Eion Smith,1960,1988 1989 1991,invercargill,name:1994_smith|M|3,duv:1540578,,,TRUE
+"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00329,Elon Smith,1960,1990,invercargill,name:1994_smith|M|3,duv:1542129,,,TRUE
+"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00918,Lindsay Smith,,1993,invercargill,name:1994_smith|M|3,name:lindsay smith|M,,,TRUE
 "first name unknown, same surname and town",KC01220,Toole,,1994,invercargill,KC00614,David Toole,1956,1991,invercargill,name:1994_toole|M,duv:1542958,,,TRUE
-"first name unknown, same surname and town",KC01009,Tout,,1994,auckland,KC00008,Richard Tout,1948,1988 1990 1991 2000,auckland,name:1994_tout|M,duv:96922,,,TRUE
-"first name unknown, same surname and town",KC01185,Turnbull,,1994,invercargill,KC00066,Derek Turnbull,1926,1988 1991 2001,invercargill,name:1994_turnbull|M,duv:643594,,,TRUE
-"first name unknown, same surname and town",KC00954,Tutty,,1994,dunedin,KC00647,Peter Tutty,,1992 1993 1995 1996 1997 1998 1999,dunedin,name:1994_tutty|M,name:peter tutty|M,,,TRUE
-"first name unknown, same surname and town",KC01018,Ure,,1994,wyndham,KC01670,James Ure,,1998,wyndham,name:1994_ure|M,name:james ure|M,,,TRUE
-"first name unknown, same surname and town",KC01130,Vliestra,,1994,cromwell,KC00874,Pauline Vliestra,,1993 1995 1996,cromwell,name:1994_vliestra|F,name:pauline vliestra|F,,,TRUE
-"first name unknown, same surname and town",KC01145,Wales,,1994,te anau,KC00906,Susan Wales,,1993 1997,te anau,name:1994_wales|F,name:susan wales|F,,,TRUE
-"first name unknown, same surname and town",KC01067,Wallace,,1994,queenstown,KC01332,Dardy Wallace,,1995 1996,queenstown,name:1994_wallace|M,name:dardy wallace|M,,,TRUE
-"first name unknown, same surname and town",KC01203,Wallace,,1994,port chalmers,KC00446,David Wallace,1945,1990 1991,port chalmers,name:1994_wallace|M|2,duv:1542232,,,TRUE
-"first name unknown, same surname and town",KC01034,Walsh,,1994,dunedin,KC00705,Dean Walsh,,1992,dunedin,name:1994_walsh|M,name:dean walsh|M,,,TRUE
-"first name unknown, same surname and town",KC01169,Walsh,,1994,christchurch,KC01816,Gaylene Walsh,,1999,christchurch,name:1994_walsh|F,name:gaylene walsh|F,,,TRUE
-"first name unknown, same surname and town",KC01228,Ward,,1994,dunedin,KC01655,Shirley Ward,,1997 1998 1999,dunedin,name:1994_ward|F,name:shirley ward|F,,,TRUE
-"first name unknown, same surname and town",KC01114,Warr,,1994,christchurch,KC00435,Trevor Warr,1951,1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2012 2013 2014,christchurch/australia/noosaville/noosa/sunshine coast,name:1994_warr|M,duv:115557,,,TRUE
 similar spelling,KC02970,Warrick Smith,,2006 2007,auckland,KC03392,Warwick Smith,,2008,auckland,duv:641710,duv:641586,0.964,FALSE,TRUE
-"first name unknown, same surname and town",KC01097,Watson,,1994,christchurch,KC00675,Murray Watson,,1992,christchurch,name:1994_watson|M,name:murray watson|M,,,TRUE
-"first name unknown, same surname and town",KC01056,Willett,,1994,te anau,KC00059,Ray Willett,1936,1988 1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011,te anau,name:1994_willett|M,duv:250495,,,TRUE
-"first name unknown, same surname and town",KC01144,Wilson,,1994,dunedin,KC00421,John Wilson,1948,1990 1991 2000 2001 2005,dunedin,name:1994_wilson|M,duv:642483,,,TRUE
-"first name unknown, same surname and town",KC01058,Winder,,1994,invercargill,KC01243,Nigel Winder,,1995 1996 1997,invercargill,name:1994_winder|M,name:nigel winder|M,,,TRUE
-"first name unknown, same surname and town",KC01173,Winder,,1994,christchurch,KC00565,Mark Winder,1953,1991,christchurch,name:1994_winder|M|2,duv:1542920,,,TRUE
-"first name unknown, same surname and town",KC01003,Winders,,1994,invercargill,KC00494,Benjamin Winders,1966,1991 2000,invercargill,name:1994_winders|M,duv:643136,,,TRUE
-"first name unknown, same surname and town",KC00979,Winter,,1994,invercargill,KC01281,Bruce Winter,,1995 1996 1997 1998 1999,invercargill,name:1994_winter|M,name:bruce winter|M,,,TRUE
-"first name unknown, same surname and town",KC01165,Wood,,1994,dunedin,KC01350,John Wood,,1995 1996 1997,dunedin,name:1994_wood|M,name:john wood|M,,,TRUE
-"first name unknown, same surname and town",KC01136,Wyeth,,1994,dunedin,KC00870,Fraser Wyeth,,1993,dunedin,name:1994_wyeth|M,name:fraser wyeth|M,,,TRUE
-"first name unknown, same surname and town",KC01035,Wylie,,1994,invercargill,KC00407,Ken Wylie,1950,1990 1991,invercargill,name:1994_wylie|M,duv:1542197,,,TRUE
-"first name unknown, same surname and town",KC00978,Yeoman,,1994,mosgiel,KC00364,Selwyn Yeoman,1951,1990 1991 2000 2001,mosgiel,name:1994_yeoman|M,duv:643161,,,TRUE
-"first name unknown, same surname and town",KC01014,Yusaf,,1994,christchurch,KC01293,Omar Yusaf,,1995,christchurch,name:1994_yusaf|M,name:omar yusaf|M,,,TRUE
-"first name unknown, same surname and town",KC00983,de Lacy,,1994,dunedin,KC00660,Miles de Lacy,,1992 1995 1996,dunedin,name:1994_de_lacy|M,name:miles de lacy|M,,,TRUE
 "same surname, short form of first name",KC03458,Aaron Winter,,2008,invercargill,KC03806,Aaron White,,2010,christchurch,duv:641641,duv:254249,0.948,FALSE,FALSE
 "same surname, short form of first name",KC01560,Alan Western,,1997 1998,new plymouth,KC02073,Alan West,1948,2001 2003 2004,ashburton,name:alan western|M,duv:642589,0.95,FALSE,FALSE
 "same surname, short form of first name",KC04802,Alastair Brown,1969,2014,christchurch,KC07601,Alastair Burns,,2025,,duv:640641,duv:2531010,0.943,FALSE,FALSE
@@ -316,7 +167,6 @@ similar spelling,KC00013,Barry Anderson,1953,1988,mosgiel,KC03827,Garry Anderson
 "same surname, short form of first name",KC01337,Christopher Johnstone,,1995,greytown,KC01611,Christopher Johnson,,1997,christchurch,name:christopher johnstone|M,name:christopher johnson|M,0.981,FALSE,FALSE
 "same surname, short form of first name",KC04967,Claire Corbett,,2015,auckland,KC07165,Claire Scott,1968,2023,,duv:752780,duv:2124868,0.94,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC03431,Clark Todd,,2008,auckland,KC03463,Clark Todd,,2008,auckland,duv:641614,name:clark todd|M|2,,,
-"same surname, short form of first name",KC02914,Dan Jones,,2006,auckland,KC05662,Daniel Jones,1990,2018 2019 2020 2021 2022 2023,wellington,duv:643414,duv:729630,0.877,FALSE,FALSE
 "same surname, short form of first name",KC01790,Daniel Barger,,1999,usa,KC03477,Dan Barger,1965,2009,san jose,name:daniel barger|M,duv:48728,0.876,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC01677,Daniel Wallace,,1998,christchurch,KC04839,Daniel Wallace,1987,2014 2015,christchurch,name:daniel wallace|M,duv:640669,,,
 "same surname, short form of first name",KC01677,Daniel Wallace,,1998,christchurch,KC02321,Daniel Allan,1971,2003,dunedin,name:daniel wallace|M,duv:642818,0.94,FALSE,FALSE

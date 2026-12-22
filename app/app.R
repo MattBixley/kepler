@@ -43,7 +43,7 @@ show_table <- function(data, time_col = NULL, order = list(), page = 25) {
 
 # Plain-English meaning of people$id_status.
 status_labels <- c(
-  ok = "No known duplicate", auto_merged = "Merged automatically: same name",
+  ok = "No known duplicate", auto_merged = "Merged automatically",
   manual_merge = "Merged by hand", surname_only = "First name unknown (1994)", needs_review = "May have a duplicate: under review"
 )
 

@@ -131,7 +131,7 @@ link_exact_names <- function(keys, blocked = character()) {
       gap <- season_gap(info[[a]]$seasons, info[[b]]$seasons)
       same_city <- length(intersect(info[[a]]$cities, info[[b]]$cities)) > 0
       same_yob <- length(info[[a]]$yob) > 0 && length(info[[b]]$yob) > 0
-      if (paste(sort(c(members[1], k)), collapse = "|") %in% blocked) next
+      if (pair_key(members[1], k) %in% blocked) next
       if (!clusters_compatible(info[[a]], info[[b]])) {
         note(members[1], k, "review", "same name, conflicts once other merges are applied")
       } else if (gap > max_merge_gap && !same_city && !same_yob) {
@@ -182,30 +182,45 @@ suggest_similar_names <- function(keys, group) {
   }) |> list_rbind()
 }
 
-#' For rows with an unreliable first name: the one runner with the same surname,
-#' sex and town who raced within five years. Suggestions only.
-suggest_by_surname_and_town <- function(records, group) {
+#' Link rows with an unreliable first name to a runner with the same surname,
+#' sex and town who raced within five years.
+#'
+#' Merged when the match is one-to-one and the finish times are within 20%.
+#' Hiding the first names in 1993 and 1995-1998 showed this picks the right
+#' runner 99.7% of the time (925 of 928). With several candidates the closest time
+#' was right under 90% of the time, so those are only suggested.
+link_by_surname_and_town <- function(records, group, blocked = character()) {
   rows <- records |>
-    transmute(identity_key, group = unname(group[identity_key]), season, name_unreliable, sex,
+    transmute(identity_key, group = unname(group[identity_key]), season, name_unreliable, sex, time_s,
       surname = normalise_name(last_name), town = str_to_lower(city)) |>
     filter(!is.na(town))
   inner_join(filter(rows, name_unreliable), filter(rows, !name_unreliable),
     by = c("sex", "surname", "town"), suffix = c("_a", "_b"), relationship = "many-to-many") |>
-    filter(!group_b %in% group_b[season_b == season_a], .by = identity_key_a) |>
     filter(abs(season_a - season_b) <= 5) |>
-    distinct(key_a = identity_key_a, group_b, .keep_all = TRUE) |>
-    filter(n() == 1, .by = key_a) |>
-    transmute(key_a, key_b = identity_key_b, same_town = TRUE, decision = "review",
-      reason = "first name unknown, same surname and town")
+    filter(!pair_key(identity_key_a, identity_key_b) %in% blocked) |>
+    anti_join(distinct(rows, season_a = season, group_b = group), by = c("season_a", "group_b")) |>
+    summarise(
+      key_b = first(identity_key_b), log_ratio = abs(mean(log(time_s_a / time_s_b), na.rm = TRUE)),
+      .by = c(identity_key_a, group_b)
+    ) |>
+    mutate(candidates = n(), .by = identity_key_a) |>
+    mutate(claims = n(), .by = group_b) |>
+    mutate(safe = candidates == 1 & claims == 1 & coalesce(log_ratio <= 0.2, FALSE)) |>
+    transmute(key_a = identity_key_a, key_b, same_town = TRUE, decision = if_else(safe, "merged", "review"),
+      reason = if_else(safe, "first name unknown, same surname and town, similar time",
+        "first name unknown, same surname and town"))
 }
+
+pair_key <- function(a, b) if_else(a < b, str_c(a, "|", b), str_c(b, "|", a))
 
 #' Apply data/manual_links.csv: "merge" joins two keys, "split" keeps them apart.
 apply_manual_merges <- function(group, manual) {
-  for (r in which(manual$action == "merge")) {
-    a <- group[[manual$key_a[r]]]
-    b <- group[[manual$key_b[r]]]
-    group[group == b] <- a
-  }
+  merges <- filter(manual, action == "merge")
+  join_groups(group, merges$key_a, merges$key_b)
+}
+
+join_groups <- function(group, key_a, key_b) {
+  for (r in seq_along(key_a)) group[group == group[[key_b[r]]]] <- group[[key_a[r]]]
   group
 }
 
@@ -213,7 +228,10 @@ apply_manual_merges <- function(group, manual) {
 assign_person_ids <- function(group, registry) {
   g <- tibble(identity_key = names(group), group = unname(group)) |>
     left_join(registry, by = "identity_key") |>
-    mutate(person_id = if (all(is.na(person_id))) NA_character_ else min(person_id, na.rm = TRUE), .by = group)
+    # Surname-only keys look like "name:1994_smith|M"; prefer an id from a full name.
+    arrange(str_detect(identity_key, "^name:\\d{4}_"), person_id) |>
+    mutate(person_id = first(person_id, na_rm = TRUE), .by = group) |>
+    arrange(match(identity_key, names(!!group)))
   # If a group was split, the first group keeps the old id and the rest get new ones.
   owners <- g |> filter(!is.na(person_id)) |> distinct(group, person_id) |> mutate(dup = duplicated(person_id))
   g <- g |> mutate(person_id = if_else(group %in% owners$group[owners$dup], NA, person_id))

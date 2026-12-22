@@ -62,3 +62,27 @@ test_that("a wrong first name does not count as a spelling variant", {
   expect_equal(m$source_match, "near_time_similar_surname")
   expect_equal(nrow(match_sources(runner("Charles Cooper", 28266), runner("Murray Coates", 28266))), 0)
 })
+
+test_that("surname-only rows merge only when the match is one-to-one with a similar time", {
+  rec <- tribble(
+    ~identity_key, ~season, ~name_unreliable, ~sex, ~time_s, ~last_name, ~city,
+    "name:1994_day|M", 1994, TRUE, "M", 30000, "Day", "Gore",
+    "a", 1995, FALSE, "M", 31000, "Day", "Gore",
+    "name:1994_fox|M", 1994, TRUE, "M", 30000, "Fox", "Gore",
+    "b", 1995, FALSE, "M", 30000, "Fox", "Gore",
+    "c", 1996, FALSE, "M", 30000, "Fox", "Gore",
+    "name:1994_hill|M", 1994, TRUE, "M", 20000, "Hill", "Gore",
+    "d", 1995, FALSE, "M", 40000, "Hill", "Gore"
+  )
+  group <- set_names(rec$identity_key)
+  links <- link_by_surname_and_town(rec, group)
+  expect_equal(links$key_b[links$decision == "merged"], "a")
+  expect_equal(sum(links$decision == "review"), 3)
+  expect_equal(nrow(link_by_surname_and_town(rec[1:2, ], group, blocked = pair_key("a", "name:1994_day|M"))), 0)
+})
+
+test_that("a runner keeps their id when a surname-only result joins them", {
+  reg <- tibble(identity_key = c("name:1994_day|M", "a"), person_id = c("KC00001", "KC00002"))
+  ids <- assign_person_ids(c("name:1994_day|M" = "a", a = "a"), reg)
+  expect_equal(ids$person_id, c("KC00002", "KC00002"))
+})

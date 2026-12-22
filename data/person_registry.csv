@@ -6,12 +6,15 @@ name:eion smith|M,KC00002
 duv:1540579,KC00003
 duv:1542122,KC00004
 duv:643419,KC00004
+name:1994_lienert|M,KC00004
 name:geoff lienert|M,KC00004
 duv:1540582,KC00005
+name:1994_gardner|M,KC00005
 duv:368250,KC00006
 name:peter hughes|M,KC00006
 duv:1540585,KC00007
 duv:96922,KC00008
+name:1994_tout|M,KC00008
 name:richard tout|M,KC00008
 duv:119809,KC00009
 duv:1540587,KC00010
@@ -28,6 +31,7 @@ duv:1540601,KC00018
 duv:1540602,KC00019
 duv:1541264,KC00020
 duv:642925,KC00020
+name:1994_bodle|F,KC00020
 name:robina bodle|F,KC00020
 duv:1540603,KC00021
 duv:1540605,KC00022
@@ -39,6 +43,7 @@ duv:1540611,KC00026
 duv:1540612,KC00027
 name:ian daniel|M,KC00027
 duv:1540613,KC00028
+name:1994_park|M,KC00028
 name:robert park|M,KC00028
 duv:1540615,KC00029
 duv:1540616,KC00030
@@ -66,18 +71,22 @@ duv:1540641,KC00048
 duv:1540642,KC00049
 duv:1540644,KC00050
 duv:641717,KC00051
+name:1994_redpath|M,KC00051
 name:peter redpath|M,KC00051
 duv:1540645,KC00052
 name:bob hopkins|M,KC00052
 duv:1540647,KC00053
 duv:642993,KC00054
+name:1994_thorne|M,KC00054
 name:ian thorne|M,KC00054
 duv:1540649,KC00055
 duv:250500,KC00056
+name:1994_reid|M|2,KC00056
 name:alan reid|M,KC00056
 duv:1540650,KC00057
 duv:1540653,KC00058
 duv:250495,KC00059
+name:1994_willett|M,KC00059
 name:ray willett|M,KC00059
 duv:1540657,KC00060
 name:ian bartley|M,KC00060
@@ -87,8 +96,10 @@ duv:1540659,KC00063
 duv:1540660,KC00064
 duv:1221128,KC00065
 duv:643594,KC00066
+name:1994_turnbull|M,KC00066
 name:derek turnbull|M,KC00066
 duv:1540663,KC00067
+name:1994_carrell|M,KC00067
 name:tony carrell|M,KC00067
 duv:1540665,KC00068
 duv:1540666,KC00069
@@ -101,6 +112,7 @@ duv:1540670,KC00074
 duv:1540673,KC00075
 duv:1540672,KC00076
 duv:250446,KC00077
+name:1994_thorne|F,KC00077
 name:bev thorne|F,KC00077
 duv:1539952,KC00078
 duv:1540676,KC00079
@@ -123,6 +135,7 @@ duv:1540703,KC00091
 name:david mcdiarmid|M,KC00091
 duv:1540704,KC00092
 duv:641706,KC00093
+name:1994_bashford|M,KC00093
 name:micheal bashford|M,KC00093
 duv:1540705,KC00094
 duv:643595,KC00095
@@ -132,6 +145,7 @@ duv:1540708,KC00098
 name:christine mcfarlane|F,KC00098
 duv:1539966,KC00099
 duv:641794,KC00100
+name:1994_dunne|M,KC00100
 name:peter dunne|M,KC00100
 duv:1540709,KC00101
 duv:1540710,KC00102
@@ -142,6 +156,7 @@ duv:642479,KC00105
 duv:1540711,KC00106
 duv:1540712,KC00107
 duv:254401,KC00108
+name:1994_thomas|M,KC00108
 name:murray thomas|M,KC00108
 duv:1533528,KC00109
 duv:1540714,KC00110
@@ -169,6 +184,7 @@ name:dave beadle|M,KC00125
 duv:1540726,KC00126
 duv:1540727,KC00127
 duv:1540728,KC00128
+name:1994_leith|M,KC00128
 name:peter leith|M,KC00128
 duv:1540729,KC00129
 duv:1540730,KC00130
@@ -176,6 +192,7 @@ duv:1540732,KC00131
 duv:1540731,KC00132
 duv:1540733,KC00133
 duv:1540734,KC00134
+name:1994_reaby_read|F,KC00134
 name:valerie reaby read|F,KC00134
 duv:1540735,KC00135
 duv:1540736,KC00136
@@ -205,6 +222,7 @@ duv:1541251,KC00154
 name:gavin hawke|M,KC00154
 duv:1542123,KC00155
 duv:96931,KC00155
+name:1994_lomax|M,KC00155
 name:doug lomax|M,KC00155
 duv:1541252,KC00156
 duv:1541253,KC00157
@@ -221,6 +239,7 @@ duv:1541261,KC00164
 duv:1541262,KC00165
 duv:1541263,KC00166
 duv:1542135,KC00166
+name:1994_robertson|M,KC00166
 name:bruce robertson|M,KC00166
 duv:1541265,KC00167
 duv:1540746,KC00168
@@ -241,6 +260,7 @@ name:sharon prutton|F,KC00179
 duv:1541275,KC00180
 duv:1541276,KC00181
 duv:167522,KC00182
+name:1994_mclean|M,KC00182
 name:dave mclean|M,KC00182
 duv:1539953,KC00183
 duv:1485336,KC00184
@@ -251,6 +271,7 @@ duv:1541278,KC00187
 duv:1541279,KC00188
 name:errol soper|M,KC00188
 duv:250341,KC00189
+name:1994_gilbert|M,KC00189
 name:mervyn gilbert|M,KC00189
 duv:1541280,KC00190
 duv:1541281,KC00191
@@ -263,12 +284,14 @@ duv:1541285,KC00197
 duv:1541286,KC00198
 name:gerald odonohue|M,KC00198
 duv:1541287,KC00199
+name:1994_stow|M,KC00199
 name:alan stow|M,KC00199
 duv:1541288,KC00200
 duv:1541289,KC00201
 duv:1541290,KC00202
 name:alistair mccallum|M,KC00202
 duv:1541291,KC00203
+name:1994_fraser|M|2,KC00203
 name:bruce fraser|M,KC00203
 duv:1541292,KC00204
 duv:1541293,KC00205
@@ -294,6 +317,7 @@ duv:641746,KC00222
 name:morris hall|M,KC00222
 duv:1541303,KC00223
 duv:1541304,KC00224
+name:1994_maginn|M,KC00224
 name:mark maginn|M,KC00224
 duv:1541305,KC00225
 duv:1541306,KC00226
@@ -304,6 +328,7 @@ duv:1541310,KC00230
 duv:1541311,KC00231
 name:ward moss|M,KC00231
 duv:643578,KC00232
+name:1994_mackinnon|M,KC00232
 name:peter mackinnon|M,KC00232
 duv:1541312,KC00233
 duv:1541313,KC00234
@@ -322,6 +347,7 @@ duv:1541321,KC00245
 duv:1541324,KC00246
 duv:1541325,KC00247
 duv:40873,KC00248
+name:1994_kerse|M,KC00248
 name:jim kerse|M,KC00248
 duv:1541326,KC00249
 duv:1541328,KC00250
@@ -337,6 +363,7 @@ duv:1541335,KC00258
 name:diane stead|F,KC00258
 duv:1541334,KC00259
 duv:642538,KC00260
+name:1994_howard|M,KC00260
 name:mark d howard|M,KC00260
 duv:1541336,KC00261
 duv:1541337,KC00262
@@ -370,6 +397,7 @@ name:patrick osullivan|M,KC00283
 duv:1541357,KC00284
 duv:239026,KC00285
 duv:642886,KC00286
+name:1994_hoffman|M,KC00286
 name:jerry hoffman|M,KC00286
 duv:642508,KC00287
 duv:1537844,KC00288
@@ -389,6 +417,7 @@ duv:1541369,KC00299
 duv:1541370,KC00300
 duv:1541371,KC00301
 duv:1538267,KC00302
+name:1994_chinnery|M,KC00302
 name:ray chinnery|M,KC00302
 duv:1483866,KC00303
 duv:1541372,KC00304
@@ -400,6 +429,7 @@ name:anne mcdonald|F,KC00308
 duv:1541376,KC00309
 duv:1541377,KC00310
 duv:1541378,KC00311
+name:1994_sharrock|M,KC00311
 name:victor sharrock|M,KC00311
 duv:1541379,KC00312
 duv:746565,KC00313
@@ -438,9 +468,11 @@ duv:642988,KC00339
 name:grant keeble|M,KC00339
 duv:1542140,KC00340
 duv:643042,KC00341
+name:1994_henry|M,KC00341
 name:tony henry|M,KC00341
 duv:1542141,KC00342
 duv:1542841,KC00342
+name:1994_nowell|M,KC00342
 name:bruce nowell|M,KC00342
 duv:791165,KC00343
 duv:1542142,KC00344
@@ -452,6 +484,7 @@ duv:1542148,KC00349
 duv:1542147,KC00350
 name:john reeves|M,KC00350
 duv:1542149,KC00351
+name:1994_graham|M,KC00351
 duv:1542150,KC00352
 duv:1542151,KC00353
 duv:1542152,KC00354
@@ -459,6 +492,7 @@ duv:1542153,KC00355
 duv:1542851,KC00355
 duv:1542154,KC00356
 duv:1542155,KC00357
+name:1994_lunt|M,KC00357
 name:nick lunt|M,KC00357
 duv:1542156,KC00358
 duv:1542157,KC00359
@@ -467,6 +501,7 @@ duv:1542159,KC00361
 duv:1542160,KC00362
 duv:17142,KC00363
 duv:643161,KC00364
+name:1994_yeoman|M,KC00364
 name:selwyn yeoman|M,KC00364
 duv:400141,KC00365
 duv:1541829,KC00366
@@ -477,11 +512,13 @@ duv:1542163,KC00370
 duv:1542164,KC00371
 duv:1542165,KC00372
 duv:643158,KC00373
+name:1994_haszard|M,KC00373
 name:glenn haszard|M,KC00373
 duv:1542166,KC00374
 duv:1542167,KC00375
 duv:1542168,KC00376
 duv:1542170,KC00377
+name:1994_healing|F,KC00377
 name:claire healing|F,KC00377
 duv:1542171,KC00378
 duv:1542172,KC00379
@@ -496,6 +533,7 @@ duv:1542179,KC00385
 duv:1542178,KC00386
 duv:1539964,KC00387
 duv:1542180,KC00388
+name:1994_hayes|M,KC00388
 name:john hayes|M,KC00388
 duv:1542181,KC00389
 duv:1542182,KC00390
@@ -505,15 +543,18 @@ name:michael grumball|M,KC00392
 duv:1542185,KC00393
 name:greg cayford|M,KC00393
 duv:642920,KC00394
+name:1994_kirk_anderson|M,KC00394
 name:john kirk anderson|M,KC00394
 duv:1542186,KC00395
 duv:1542187,KC00396
 duv:1542188,KC00397
 duv:1542189,KC00398
 duv:643593,KC00399
+name:1994_kerr|M,KC00399
 name:alan kerr|M,KC00399
 duv:1542190,KC00400
 duv:1542191,KC00401
+name:1994_murray|M|2,KC00401
 name:john murray|M,KC00401
 duv:1542192,KC00402
 name:john hamilton|M,KC00402
@@ -525,9 +566,11 @@ name:roger sutton|M,KC00405
 duv:1542196,KC00406
 duv:1542910,KC00406
 duv:1542197,KC00407
+name:1994_wylie|M,KC00407
 name:ken wylie|M,KC00407
 duv:1542198,KC00408
 duv:1542199,KC00409
+name:1994_langmuir|M,KC00409
 name:john langmuir|M,KC00409
 duv:1542200,KC00410
 duv:1542201,KC00411
@@ -543,6 +586,7 @@ duv:1542207,KC00418
 duv:1542208,KC00419
 duv:1542209,KC00420
 duv:642483,KC00421
+name:1994_wilson|M,KC00421
 name:john r wilson|M,KC00421
 duv:1542210,KC00422
 duv:1542212,KC00423
@@ -560,6 +604,7 @@ duv:1542221,KC00433
 duv:641728,KC00434
 name:peter bayliss|M,KC00434
 duv:115557,KC00435
+name:1994_warr|M,KC00435
 name:trevor warr|M,KC00435
 duv:1542222,KC00436
 duv:1542223,KC00437
@@ -573,33 +618,42 @@ name:paul savage|M,KC00443
 duv:1542230,KC00444
 duv:1542231,KC00445
 duv:1542232,KC00446
+name:1994_wallace|M|2,KC00446
 name:david wallace|M,KC00446
 duv:1542233,KC00447
 duv:642514,KC00448
+name:1994_sutton|F,KC00448
 name:margarette sutton|F,KC00448
 duv:1542234,KC00449
 duv:1542235,KC00450
 duv:643112,KC00451
+name:1994_robertson|M|2,KC00451
 name:chris robertson|M,KC00451
 duv:1542236,KC00452
 duv:1542237,KC00453
 duv:1542826,KC00454
+name:1994_macky|M,KC00454
 duv:175300,KC00455
 name:keith murray|M,KC00455
 duv:79065,KC00456
+name:1994_pascoe|M,KC00456
 name:kerry pascoe|M,KC00456
 duv:45224,KC00457
 duv:1542828,KC00458
 name:daniel simes|M,KC00458
 duv:1542829,KC00459
+name:1994_mitchell|M,KC00459
 name:jeff mitchell|M,KC00459
 duv:1542830,KC00460
+name:1994_mcmecking|M,KC00460
 name:brent mcmecking|M,KC00460
 duv:1542831,KC00461
 duv:1542832,KC00462
+name:1994_ross|M,KC00462
 name:eric ross|M,KC00462
 duv:1536509,KC00463
 duv:167513,KC00463
+name:1994_page|M,KC00463
 name:tony page|M,KC00463
 duv:1542833,KC00464
 duv:480736,KC00465
@@ -615,6 +669,7 @@ duv:1542839,KC00472
 name:john rutherford|M,KC00472
 duv:1542840,KC00473
 duv:643121,KC00474
+name:1994_ferris|M,KC00474
 name:phil ferris|M,KC00474
 duv:1542842,KC00475
 duv:1542843,KC00476
@@ -642,9 +697,11 @@ duv:1542856,KC00491
 duv:1542857,KC00492
 duv:1542858,KC00493
 duv:643136,KC00494
+name:1994_winders|M,KC00494
 name:ben winders|M,KC00494
 duv:1542648,KC00495
 duv:1542859,KC00496
+name:1994_lee|M,KC00496
 name:benjamin lee|M,KC00496
 duv:1542860,KC00497
 duv:1542861,KC00498
@@ -654,14 +711,17 @@ duv:1542863,KC00500
 duv:1542864,KC00501
 name:ron cardno|M,KC00501
 duv:1542865,KC00502
+name:1994_stowell|M,KC00502
 duv:1542866,KC00503
 name:philip bainbridge|M,KC00503
 duv:1542867,KC00504
 duv:1542868,KC00505
 duv:1542869,KC00506
+name:1994_penniall|M,KC00506
 name:peter penniall|M,KC00506
 duv:1542870,KC00507
 duv:643080,KC00507
+name:1994_ferguson|M,KC00507
 name:graeme ferguson|M,KC00507
 duv:1542871,KC00508
 name:joseph morrison|M,KC00508
@@ -692,15 +752,18 @@ name:lindsay officer|M,KC00527
 duv:1542886,KC00528
 duv:1542887,KC00529
 duv:1542888,KC00530
+name:1994_davies|M,KC00530
 name:brent davies|M,KC00530
 duv:1542889,KC00531
 name:neil cowie|M,KC00531
 duv:1542890,KC00532
 duv:641588,KC00533
+name:1994_lewsley|F,KC00533
 duv:1542891,KC00534
 duv:1542892,KC00535
 name:graham fletcher|M,KC00535
 duv:1542893,KC00536
+name:1994_roy|F,KC00536
 name:sue roy|F,KC00536
 duv:1542894,KC00537
 duv:1542896,KC00538
@@ -709,6 +772,7 @@ duv:1542897,KC00539
 duv:1542898,KC00540
 duv:1542899,KC00541
 duv:33851,KC00542
+name:1994_jagers|M,KC00542
 name:martin jagers|M,KC00542
 duv:1542900,KC00543
 name:lynn brooks|F,KC00543
@@ -717,6 +781,7 @@ duv:1542902,KC00545
 name:david galbraith|M,KC00545
 duv:1542903,KC00546
 duv:1542904,KC00547
+name:1994_jackson|M,KC00547
 name:alec jackson|M,KC00547
 duv:1542905,KC00548
 duv:1542906,KC00549
@@ -728,6 +793,7 @@ duv:1542911,KC00553
 duv:1542655,KC00554
 duv:283424,KC00555
 duv:1542912,KC00556
+name:1994_ogilvie|F,KC00556
 name:sally ogilvie|F,KC00556
 duv:1542913,KC00557
 duv:1542914,KC00558
@@ -736,9 +802,11 @@ duv:1542916,KC00560
 duv:1542917,KC00561
 duv:1542918,KC00562
 duv:643517,KC00563
+name:1994_telfer|M,KC00563
 name:ross telfer|M,KC00563
 duv:1542919,KC00564
 duv:1542920,KC00565
+name:1994_winder|M|2,KC00565
 duv:1542921,KC00566
 duv:1542922,KC00567
 duv:1542924,KC00568
@@ -746,6 +814,7 @@ name:gill rutherford|F,KC00568
 duv:1542923,KC00569
 duv:1542925,KC00570
 duv:254405,KC00571
+name:1994_hand|M,KC00571
 name:charlie hand|M,KC00571
 duv:1542926,KC00572
 duv:1542927,KC00573
@@ -761,9 +830,11 @@ duv:1542932,KC00580
 name:grant faulkner|M,KC00580
 duv:1542933,KC00581
 duv:1542934,KC00582
+name:1994_sutherland|M|3,KC00582
 name:david sutherland|M,KC00582
 duv:1542935,KC00583
 duv:1542936,KC00584
+name:1994_gullick|M,KC00584
 name:john gullick|M,KC00584
 duv:1542937,KC00585
 duv:1542939,KC00586
@@ -774,11 +845,13 @@ name:bernie giles|M,KC00588
 duv:1542941,KC00589
 name:barry taylor|M,KC00589
 duv:1542942,KC00590
+name:1994_eunson|M,KC00590
 name:lindsay eunson|M,KC00590
 duv:1542943,KC00591
 name:kerrie gow|F,KC00591
 duv:1542944,KC00592
 duv:1542945,KC00593
+name:1994_nelmes|M,KC00593
 name:mike nelmes|M,KC00593
 duv:1542946,KC00594
 duv:642484,KC00595
@@ -787,6 +860,7 @@ duv:1542947,KC00596
 duv:413837,KC00597
 duv:1542656,KC00598
 duv:1542948,KC00599
+name:1994_hikawai|M,KC00599
 name:manu hikawai|M,KC00599
 duv:1542949,KC00600
 duv:1542950,KC00601
@@ -799,10 +873,12 @@ duv:1542954,KC00606
 duv:1542955,KC00607
 name:merv honeybone|M,KC00607
 duv:250406,KC00608
+name:1994_stuart|M,KC00608
 name:graham stuart|M,KC00608
 duv:643200,KC00609
 name:gerry ward|M,KC00609
 duv:1542371,KC00610
+name:1994_greenslade|F,KC00610
 name:pamela greenslade|F,KC00610
 duv:1542956,KC00611
 duv:1542957,KC00612
@@ -830,6 +906,7 @@ duv:1542971,KC00627
 duv:1542972,KC00628
 duv:1542973,KC00629
 duv:1542657,KC00630
+name:1994_knight|M,KC00631
 name:john knight|M,KC00631
 name:stuart mills|M,KC00632
 name:neil jones|M,KC00633
@@ -839,18 +916,24 @@ name:chris dagg|M,KC00635
 name:ken sims|M,KC00636
 name:mark hartell|M,KC00637
 name:brian sanders|M,KC00638
+name:1994_bentley|M,KC00639
 name:steve bentley|M,KC00639
 name:martin sellens|M,KC00640
 name:hamish hamilton|M,KC00641
 name:trent hiles|M,KC00642
 name:john christie|M,KC00643
 duv:167525,KC00644
+name:1994_robb|M,KC00644
 name:bruce robb|M,KC00644
+name:1994_green|M,KC00645
 name:mark green|M,KC00645
+name:1994_knowler|M,KC00646
 name:lawerence knowler|M,KC00646
 duv:324207,KC00647
+name:1994_tutty|M,KC00647
 name:peter tutty|M,KC00647
 duv:642872,KC00648
+name:1994_shortus|M,KC00648
 name:garry shortus|M,KC00648
 duv:642532,KC00649
 name:dave gower rudman|M,KC00649
@@ -859,6 +942,7 @@ name:rob hoult|M,KC00651
 duv:642809,KC00652
 name:andrew robertson|M,KC00652
 duv:643156,KC00653
+name:1994_scoones|M,KC00653
 name:john scoones|M,KC00653
 duv:167515,KC00654
 name:geoff barnes|M,KC00654
@@ -868,28 +952,36 @@ name:cathal dickens|M,KC00657
 duv:642975,KC00658
 name:jeff hill|M,KC00658
 name:jeff quy|M,KC00659
+name:1994_de_lacy|M,KC00660
 name:miles de lacy|M,KC00660
 name:justin hunt|M,KC00661
+name:1994_foley|M,KC00662
 name:patrick foley|M,KC00662
 duv:1542659,KC00663
+name:1994_mckenna|M,KC00664
 name:conal mckenna|M,KC00664
+name:1994_cook|M,KC00665
 name:micheal cook|M,KC00665
 name:richard shields|M,KC00666
 name:mark sanders|M,KC00667
 name:nigel kirk|M,KC00668
 duv:1542660,KC00669
+name:1994_brown|M,KC00670
 name:herbie brown|M,KC00670
 duv:643570,KC00671
+name:1994_carnahan|F,KC00671
 name:susan carnahan|F,KC00671
 name:alastair murray|M,KC00672
 duv:641690,KC00673
 name:denis woods|M,KC00673
 name:mary clare delahunty|F,KC00674
+name:1994_watson|M,KC00675
 name:murray watson|M,KC00675
 name:derek carver|M,KC00676
 name:phil page|M,KC00677
 duv:643577,KC00678
 name:mike crow|M,KC00678
+name:1994_stevens|M,KC00679
 name:ed stevens|M,KC00679
 name:sue huynen|F,KC00680
 name:averil west|F,KC00681
@@ -897,19 +989,23 @@ name:marcus king|M,KC00682
 name:martin ford|M,KC00683
 name:dave wilson|M,KC00684
 duv:641650,KC00685
+name:1994_fraser|M,KC00685
 name:graeme fraser|M,KC00685
 name:michael dooley|M,KC00686
 duv:643123,KC00687
+name:1994_bruce|M,KC00687
 name:lincoln bruce|M,KC00687
 name:sterling meyer|M,KC00688
 name:mate gard|M,KC00689
 duv:250365,KC00690
+name:1994_sutherland|M,KC00690
 name:neil sutherland|M,KC00690
 name:wayne green|M,KC00691
 name:neil smith|M,KC00692
 name:john drage|M,KC00693
 name:liz thodey|F,KC00694
 duv:643132,KC00695
+name:1994_kelliher|M,KC00695
 name:paul kelliher|M,KC00695
 name:kynan bazley|M,KC00696
 name:simon kirk|M,KC00697
@@ -920,12 +1016,14 @@ name:roanna porter|F,KC00701
 name:bernie bell|M,KC00702
 name:jude minor|M,KC00703
 name:simon rutledge|M,KC00704
+name:1994_walsh|M,KC00705
 name:dean walsh|M,KC00705
 name:david pay|M,KC00706
 name:alistair cross|M,KC00707
 name:wendy crisp|F,KC00708
 name:david peacock|M,KC00709
 duv:641727,KC00710
+name:1994_burnett|M,KC00710
 name:david burnett|M,KC00710
 name:roger taylor|M,KC00711
 name:michael clement|M,KC00712
@@ -940,7 +1038,9 @@ duv:250344,KC00720
 name:graeme waghorn|M,KC00720
 name:simon lewis|M,KC00721
 name:bill thompson|M,KC00722
+name:1994_dixon_grant|F,KC00723
 name:barbara dixon grant|F,KC00723
+name:1994_dutton|M,KC00724
 name:dick dutton|M,KC00724
 name:alistair cocks|M,KC00725
 name:cindy reriti|F,KC00726
@@ -949,6 +1049,7 @@ duv:643059,KC00728
 name:andrea pierce|F,KC00728
 duv:643226,KC00729
 name:patrick houlihan|M,KC00729
+name:1994_kilner|M,KC00730
 name:tony kilner|M,KC00730
 name:andrew murdoch|M,KC00731
 duv:642559,KC00732
@@ -973,14 +1074,18 @@ name:robert penman|M,KC00746
 name:murray little|M,KC00747
 name:kim charteris|M,KC00748
 name:pamela lamont|F,KC00749
+name:1994_hulston|M,KC00750
 name:david hulston|M,KC00750
+name:1994_smith|F,KC00751
 name:desiree smith|F,KC00751
+name:1994_leckie|M,KC00752
 name:jim leckie|M,KC00752
 name:lee munt|M,KC00753
 name:carmel de bono|F,KC00754
 name:kevin king|M,KC00755
 name:jane pauley|F,KC00756
 duv:641565,KC00757
+name:1994_mcmillan|F,KC00757
 name:margaret mcmillan|F,KC00757
 name:brenda rabbidge|F,KC00758
 name:graeme west|M,KC00759
@@ -988,6 +1093,7 @@ name:chris jones|M,KC00760
 duv:641782,KC00761
 name:christine bell|F,KC00761
 name:charmaine taylor|F,KC00762
+name:1994_kagan|F,KC00763
 name:jude kagan|F,KC00763
 name:patricia potter|F,KC00764
 duv:643168,KC00765
@@ -995,12 +1101,14 @@ name:marc corlett|M,KC00765
 duv:640727,KC00766
 name:mary kirk anderson|F,KC00766
 name:kelly hennessy|M,KC00767
+name:1994_fraser|F,KC00768
 name:joanne fraser|F,KC00768
 name:michael epton|M,KC00769
 name:donna robertson|F,KC00770
 name:katie bridges|F,KC00771
 name:william henstock|M,KC00772
 name:sharon mcdonald|F,KC00773
+name:1994_peskett|M,KC00774
 name:andrew peskett|M,KC00774
 name:damon rodwell|M,KC00775
 name:pierre lonfat|M,KC00776
@@ -1010,27 +1118,36 @@ name:steen knudsen|M,KC00779
 duv:400171,KC00780
 name:colin rolfe|M,KC00780
 name:john mckenzie|M,KC00781
+name:1994_devine|F,KC00782
 name:andrea devine|F,KC00782
 name:kevin raven|M,KC00783
+name:1994_norton|M,KC00784
 name:robert norton|M,KC00784
 duv:99343,KC00785
+name:1994_burrow|M,KC00785
 name:neil burrow|M,KC00785
 name:craig rawlinson|M,KC00786
 name:peter munro|M,KC00787
+name:1994_knight|F,KC00788
 name:judy knight|F,KC00788
 duv:643532,KC00789
+name:1994_hargest|M,KC00789
 name:jim hargest|M,KC00789
 name:theo feldbrugge|M,KC00790
 name:robert hibbard|M,KC00791
+name:1994_reid|M,KC00792
 name:mike reid|M,KC00792
 name:robin best|M,KC00793
 name:colin sutcliffe|M,KC00794
 name:daryl parkhill|M,KC00795
+name:1994_millar|M,KC00796
 name:tony millar|M,KC00796
 name:iain galloway|M,KC00797
 name:matthew pepper|M,KC00798
 name:murray graham|M,KC00799
+name:1994_doogue|M,KC00800
 name:matthew doogue|M,KC00800
+name:1994_rossiter|M,KC00801
 name:richard rossiter|M,KC00801
 name:ross bill|M,KC00802
 duv:642533,KC00803
@@ -1038,11 +1155,13 @@ name:arthur scott|M,KC00803
 duv:99316,KC00804
 name:paul helm|M,KC00804
 duv:641648,KC00805
+name:1994_fairbairn|M,KC00805
 name:garth fairbairn|M,KC00805
 name:andrew stokes|M,KC00806
 name:peter shaw|M,KC00807
 name:jeff richardson|M,KC00808
 name:mike dent|M,KC00809
+name:1994_adamski|M,KC00810
 name:peter adamski|M,KC00810
 name:peter thornton|M,KC00811
 name:wendy nelson|F,KC00812
@@ -1051,6 +1170,7 @@ name:alan murray|M,KC00814
 name:kieran davis|M,KC00815
 name:terry murray|M,KC00816
 name:peter lambert|M,KC00817
+name:1994_hunt|M,KC00818
 name:geoff hunt|M,KC00818
 name:lis lund|F,KC00819
 name:allister mciver|M,KC00820
@@ -1064,20 +1184,24 @@ name:royce mills|M,KC00825
 name:keith larson|M,KC00826
 name:jeremy godfrey|M,KC00827
 name:louise wynn|F,KC00828
+name:1994_daglish|M,KC00829
 name:chris daglish|M,KC00829
 name:nathan arthur|M,KC00830
 name:belinda hirst|F,KC00831
 name:tony ellery|M,KC00832
 name:guy edwards|M,KC00833
 name:merve bigden|M,KC00834
+name:1994_owers|F,KC00835
 name:jane owers|F,KC00835
 name:bruce kerr|M,KC00836
 duv:642341,KC00837
+name:1994_sherriff|M,KC00837
 name:andrew sherriff|M,KC00837
 name:kerry hoglund|M,KC00838
 name:bernie calder|M,KC00839
 duv:642460,KC00840
 name:paul dawson|M,KC00840
+name:1994_strachan|M,KC00841
 name:ian strachan|M,KC00841
 name:stephen peat|M,KC00842
 name:joanne muirhead|F,KC00843
@@ -1086,6 +1210,7 @@ name:michael atkinson|M,KC00845
 name:barry allan|M,KC00846
 name:margo peart|F,KC00847
 duv:643027,KC00848
+name:1994_petty|M,KC00848
 name:stephen petty|M,KC00848
 name:richard liggert|M,KC00849
 name:warwick duncan|M,KC00850
@@ -1096,10 +1221,12 @@ name:kathryn reeve|F,KC00853
 duv:66976,KC00854
 name:kym mcconnell|M,KC00854
 name:diane stark|F,KC00855
+name:1994_mcdermott|F,KC00856
 name:cushla mcdermott|F,KC00856
 duv:643183,KC00857
 name:raymond king|M,KC00857
 duv:643139,KC00858
+name:1994_tomlins|M,KC00858
 name:neville tomlins|M,KC00858
 duv:642497,KC00859
 name:ross tangney|M,KC00859
@@ -1111,25 +1238,34 @@ name:richard fogarty|M,KC00862
 name:graeme woods|M,KC00863
 name:leon bowers|M,KC00864
 duv:254502,KC00865
+name:1994_miller|M,KC00865
 name:horace miller|M,KC00865
 name:winston churchhill|M,KC00866
+name:1994_cundall|M,KC00867
 name:chris cundall|M,KC00867
+name:1994_connor|F,KC00868
 name:marie connor|F,KC00868
 name:marion rhodes|F,KC00869
+name:1994_wyeth|M,KC00870
 name:fraser wyeth|M,KC00870
 name:susan lazar|F,KC00871
 name:julie brass|F,KC00872
+name:1994_laidlaw|M,KC00873
 name:paul laidlaw|M,KC00873
+name:1994_vliestra|F,KC00874
 name:pauline vliestra|F,KC00874
 name:terry connolly|M,KC00875
 duv:642482,KC00876
 name:neil doak|M,KC00876
 duv:643068,KC00877
+name:1994_mckenzie|M,KC00877
 name:ross mckenzie|M,KC00877
 name:phillipa murdoch|F,KC00878
 name:mark kelliher|M,KC00879
 name:william rannard|M,KC00880
+name:1994_lane|F,KC00881
 name:theresa lane|F,KC00881
+name:1994_callander|M,KC00882
 name:andrew callander|M,KC00882
 name:christine nowell|F,KC00883
 name:lyn wicks|F,KC00884
@@ -1142,7 +1278,9 @@ name:robin trippick|M,KC00889
 name:cynthia sharpe|F,KC00890
 name:warren bayliss|M,KC00891
 duv:254496,KC00892
+name:1994_murray|M|3,KC00892
 name:dave murray|M,KC00892
+name:1994_cundall|F,KC00893
 name:cheri cundall|F,KC00893
 name:roz rickerby|F,KC00894
 name:robert daly|M,KC00895
@@ -1150,18 +1288,22 @@ name:helen milne|F,KC00896
 name:john price|M,KC00897
 duv:643091,KC00898
 name:ian tennant|M,KC00898
+name:1994_larsen|F,KC00899
 name:monique larsen|F,KC00899
 name:phillipa caley|F,KC00900
+name:1994_edmondson|M|2,KC00901
 name:grant edmondson|M,KC00901
 name:kate hobsley|F,KC00902
 name:keith haare|M,KC00903
 name:sally macky|F,KC00904
 name:john vanderzanden|M,KC00905
+name:1994_wales|F,KC00906
 name:susan wales|F,KC00906
 name:daryn dore|M,KC00907
 name:ken diggs|M,KC00908
 name:micheal greenslade|M,KC00909
 name:michael kelly|M,KC00910
+name:1994_mcgarry|M,KC00911
 name:bob mcgarry|M,KC00911
 name:donald ramsay|M,KC00912
 duv:642902,KC00913
@@ -1172,8 +1314,10 @@ name:robyn timings|F,KC00915
 name:ruth mcallum|F,KC00916
 name:lew bell|M,KC00917
 name:lindsay smith|M,KC00918
+name:1994_butel|F,KC00919
 name:joanne butel|F,KC00919
 duv:642653,KC00920
+name:1994_bayne|M|2,KC00920
 name:andrew bayne|M,KC00920
 name:jayne hayes|F,KC00921
 name:david rowell|M,KC00922
@@ -1183,313 +1327,119 @@ name:keith johnson|M,KC00925
 name:ian duncan|M,KC00926
 name:tony conway|M,KC00927
 name:brent hills|M,KC00928
-name:1994_peskett|M,KC00929
-name:1994_mitchell|M,KC00930
-name:1994_maginn|M,KC00931
-name:1994_macky|M,KC00932
-name:1994_knight|M,KC00933
 name:1994_were|M,KC00934
-name:1994_page|M,KC00935
-name:1994_gardner|M,KC00936
-name:1994_green|M,KC00937
-name:1994_lienert|M,KC00938
-name:1994_norton|M,KC00939
-name:1994_knowler|M,KC00940
-name:1994_ross|M,KC00941
-name:1994_bentley|M,KC00942
-name:1994_mcmecking|M,KC00943
-name:1994_pascoe|M,KC00944
-name:1994_boyes|M,KC00945
-name:1994_robb|M,KC00946
-name:1994_thomas|M,KC00947
 name:1994_cameron|M,KC00948
 name:1994_hill|M,KC00949
-name:1994_telfer|M,KC00950
-name:1994_burrow|M,KC00951
-name:1994_robertson|M,KC00952
 name:1994_palm|M,KC00953
-name:1994_tutty|M,KC00954
-name:1994_carter|M,KC00955
 name:1994_wright|M,KC00956
-name:1994_ferris|M,KC00957
 name:1994_biloud|M,KC00958
 name:sandra mewett|F,KC00959
-name:1994_lomax|M,KC00960
 name:1994_richardson|M,KC00961
-name:1994_penniall|M,KC00962
-name:1994_key|M,KC00963
 name:1994_fry|M,KC00964
-name:1994_knight|F,KC00965
-name:1994_doogue|M,KC00966
-name:1994_bruce|M,KC00967
-name:1994_fettes|F,KC00968
 name:1994_fyfe|M,KC00969
-name:1994_millar|M,KC00970
 name:1994_gates|M,KC00971
-name:1994_parr|M,KC00972
 name:1994_anglem|M,KC00973
 name:1994_scott|M,KC00974
 name:1994_coldicott|M,KC00975
-name:1994_baker|M,KC00976
-name:1994_brown|M,KC00977
-name:1994_yeoman|M,KC00978
-name:1994_winter|M,KC00979
-name:1994_kelliher|M,KC00980
 name:1994_mccallum|M,KC00981
-name:1994_lunt|M,KC00982
-name:1994_de_lacy|M,KC00983
 name:1994_watts|F,KC00984
-name:1994_plunket|M,KC00985
-name:1994_cook|M,KC00986
-name:1994_mckenna|M,KC00987
-name:1994_thorne|M,KC00988
 name:1994_mckenzie|F,KC00989
-name:1994_scoones|M,KC00990
-name:1994_shortus|M,KC00991
 name:1994_symister|M,KC00992
-name:1994_ferguson|M,KC00993
-name:1994_mclean|M,KC00994
-name:1994_carnahan|F,KC00995
-name:1994_hunt|M,KC00996
-name:1994_fraser|M,KC00997
-name:1994_dyer|M,KC00998
 name:1994_bayne|M,KC00999
-name:1994_adamski|M,KC01000
-name:1994_fraser|M|2,KC01001
-name:1994_gilbert|M,KC01002
-name:1994_winders|M,KC01003
-name:1994_devine|F,KC01004
-name:1994_nowell|M,KC01005
 name:1994_stretch|M,KC01006
-name:1994_bodle|F,KC01007
 name:1994_beckett|M,KC01008
-name:1994_tout|M,KC01009
-name:1994_fairbairn|M,KC01010
-name:1994_jagers|M,KC01011
-name:1994_foley|M,KC01012
-name:1994_stevens|M,KC01013
-name:1994_yusaf|M,KC01014
 name:1994_pullar|M,KC01015
-name:1994_james|M,KC01016
-name:1994_ogilvie|F,KC01017
-name:1994_ure|M,KC01018
-name:1994_stowell|M,KC01019
-name:1994_peters|M,KC01020
-name:1994_hargest|M,KC01021
-name:1994_sutherland|M,KC01022
-name:1994_laidlaw|M,KC01023
-name:1994_stewart|M,KC01024
-name:1994_graham|M,KC01025
-name:1994_park|M,KC01026
 name:1994_middleton|F,KC01027
-name:1994_burnett|M,KC01028
 name:1994_jarvis|M,KC01029
 name:1994_solof|M,KC01030
-name:1994_henry|M,KC01031
-name:1994_smith|M,KC01032
 name:1994_dixon|M,KC01033
-name:1994_walsh|M,KC01034
-name:1994_wylie|M,KC01035
 name:1994_boyde|M,KC01036
-name:1994_sherriff|M,KC01037
-name:1994_haszard|M,KC01038
-name:1994_mackinnon|M,KC01039
-name:1994_maluschnig|M,KC01040
-name:1994_stevenson|M,KC01041
-name:1994_nelmes|M,KC01042
-name:1994_howard|M,KC01043
 name:1994_mitchell|M|2,KC01044
-name:1994_strode_penny|F,KC01045
-name:1994_rossiter|M,KC01046
 name:1994_brady|M,KC01047
-name:1994_murray|F,KC01048
 name:1994_livingston|F,KC01049
 name:1994_haines|F,KC01050
-name:1994_dilks|M,KC01051
 name:1994_elliott|M,KC01052
-name:1994_langmuir|M,KC01053
-name:1994_carrell|M,KC01054
 name:1994_stretch|M|2,KC01055
-name:1994_willett|M,KC01056
-name:1994_thorne|F,KC01057
-name:1994_winder|M,KC01058
 name:1994_dixon|M|2,KC01059
 name:1994_green|M|2,KC01060
-name:1994_lee|M,KC01061
-name:1994_king|M,KC01062
 name:1994_facer|M,KC01063
 name:1994_smith|M|2,KC01064
-name:1994_owers|F,KC01065
 name:1994_bowers|M,KC01066
-name:1994_wallace|M,KC01067
 name:1994_carney|M,KC01068
-name:1994_daglish|M,KC01069
-name:1994_fuller|M,KC01070
-name:1994_archer|M,KC01071
 name:1994_grant|M,KC01072
-name:1994_bashford|M,KC01073
-name:1994_hoffman|M,KC01074
-name:1994_hand|M,KC01075
 name:1994_harrison|M,KC01076
-name:1994_kerr|M,KC01077
-name:1994_mccallum|M|2,KC01078
-name:1994_kilner|M,KC01079
-name:1994_reid|M,KC01080
-name:1994_davies|M,KC01081
 name:1994_mcquarrie|M,KC01082
-name:1994_cundall|M,KC01083
 name:1994_mccraw|M,KC01084
-name:1994_tilby|M,KC01085
 name:1994_howe|M,KC01086
-name:1994_stow|M,KC01087
-name:1994_strachan|M,KC01088
 name:1994_ramsay|M,KC01089
-name:1994_dutton|M,KC01090
-name:1994_sutherland|M|2,KC01091
 name:1994_frederickson|M,KC01092
 name:1994_terry|M,KC01093
 name:1994_caesar|M,KC01094
-name:1994_roy|F,KC01095
 name:1994_foster|M,KC01096
-name:1994_watson|M,KC01097
 name:1994_kennedy|F,KC01098
-name:1994_dixon_grant|F,KC01099
-name:1994_dunne|M,KC01100
 name:1994_curtiss|M,KC01101
 name:1994_willamson|F,KC01102
-name:1994_kirk_anderson|M,KC01103
 name:1994_martin|M,KC01104
-name:1994_reid|M|2,KC01105
-name:1994_alloway|F,KC01106
 name:1994_oneill|M,KC01107
 name:1994_murray|M,KC01108
-name:1994_murray|M|2,KC01109
-name:1994_douglas|M,KC01110
 name:1994_dawson|M,KC01111
 name:1994_lowden|M,KC01112
-name:1994_tomlins|M,KC01113
-name:1994_warr|M,KC01114
-name:1994_mcdermott|F,KC01115
-name:1994_connor|F,KC01116
 name:1994_ford|M,KC01117
 name:1994_campbell|F,KC01118
 name:1994_mackinnon|F,KC01119
-name:1994_crean|M,KC01120
 name:1994_doak|M,KC01121
-name:1994_bettridge|M,KC01122
 name:1994_thomas|M|2,KC01123
-name:1994_petty|M,KC01124
-name:1994_lane|F,KC01125
-name:1994_hayes|M,KC01126
-name:1994_skelton|F,KC01127
 name:1994_johns|M,KC01128
-name:1994_gullick|M,KC01129
-name:1994_vliestra|F,KC01130
 name:1994_olds|M,KC01131
-name:1994_healing|F,KC01132
 name:1994_wood|F,KC01133
 name:1994_pooley|M,KC01134
-name:1994_miller|M,KC01135
-name:1994_wyeth|M,KC01136
 name:1994_wilden|M,KC01137
-name:1994_bloomfield|M,KC01138
-name:1994_hikawai|M,KC01139
-name:1994_greenslade|F,KC01140
-name:1994_mcmillan|F,KC01141
-name:1994_chambers|M,KC01142
-name:1994_edyvean|F,KC01143
-name:1994_wilson|M,KC01144
-name:1994_wales|F,KC01145
-name:1994_kagan|F,KC01146
 name:1994_duncan|M,KC01147
 name:1994_duncan|M|2,KC01148
-name:1994_duncan|M|3,KC01149
-name:1994_palmer|M,KC01150
 name:1994_calder|M,KC01151
-name:1994_leith|M,KC01152
 name:1994_lord|M,KC01153
-name:1994_ritchie|M,KC01154
-name:1994_lewsley|F,KC01155
-name:1994_murray|M|3,KC01156
-name:1994_hulston|M,KC01157
-name:1994_callander|M,KC01158
 name:1994_kane|M,KC01159
 name:1994_elliott|F,KC01160
-name:1994_ellis|M,KC01161
 name:1994_presbury|M,KC01162
-name:1994_bolton|M,KC01163
-name:1994_stuart|M,KC01164
-name:1994_wood|M,KC01165
-name:1994_kerse|M,KC01166
 name:1994_petterson|M,KC01167
 name:1994_roy|M,KC01168
-name:1994_walsh|F,KC01169
 name:1994_rice|M,KC01170
-name:1994_butel|F,KC01171
 name:1994_gray|M,KC01172
-name:1994_winder|M|2,KC01173
 name:1994_calder|M|2,KC01174
-name:1994_sutherland|M|3,KC01175
 name:1994_wolfe|F,KC01176
-name:1994_sharrock|M,KC01177
 name:1994_christensen|M,KC01178
 name:1994_chesney|M,KC01179
 name:1994_butt|M,KC01180
-name:1994_mooij|M,KC01181
-name:1994_cundall|F,KC01182
-name:1994_leckie|M,KC01183
-name:1994_mackenzie|M,KC01184
-name:1994_turnbull|M,KC01185
 name:1994_white|F,KC01186
-name:1994_mckenzie|M,KC01187
 name:1994_ramsay|M|2,KC01188
 name:1994_dawson|M|2,KC01189
 name:1994_anderson|M,KC01190
-name:1994_larsen|F,KC01191
 name:1994_smith|M|3,KC01192
-name:1994_jackson|M,KC01193
-name:1994_smith|F,KC01194
 name:1994_bath|M,KC01195
-name:1994_fraser|F,KC01196
 name:1994_edmondson|M,KC01197
 name:1994_bayliss|M,KC01198
 name:1994_finlayson|M,KC01199
 name:1994_hildreth|M,KC01200
 name:1994_lawlor|M,KC01201
 name:1994_devery|F,KC01202
-name:1994_wallace|M|2,KC01203
-name:1994_robertson|M|2,KC01204
-name:1994_edmondson|M|2,KC01205
-name:1994_bayne|M|2,KC01206
 name:1994_green|M|3,KC01207
-name:1994_deane|M,KC01208
 name:1994_mcgrath|M,KC01209
-name:1994_eunson|M,KC01210
 name:1994_gorza|M,KC01211
-name:1994_chinnery|M,KC01212
 name:1994_jones|M,KC01213
 name:1994_brown|F,KC01214
-name:1994_redpath|M,KC01215
-name:1994_redpath|F,KC01216
-name:1994_tattersfield|F,KC01217
-name:1994_carr|F,KC01218
 name:1994_pike|F,KC01219
 name:1994_toole|M,KC01220
 name:1994_guise|F,KC01221
-name:1994_mcgarry|M,KC01222
-name:1994_reaby_read|F,KC01223
-name:1994_sutton|F,KC01224
-name:1994_harris|F,KC01225
 name:1994_dunne|F,KC01226
-name:1994_meade|F,KC01227
-name:1994_ward|F,KC01228
 name:1994_mcdonald|F,KC01229
 name:1994_henstock|M,KC01230
 name:blair martin|M,KC01231
 name:mike potter|M,KC01232
 duv:642314,KC01233
+name:1994_carter|M,KC01233
 name:nick carter|M,KC01233
 duv:642315,KC01234
+name:1994_boyes|M,KC01234
 name:nick boyes|M,KC01234
 name:murray guise|M,KC01235
 duv:642964,KC01236
@@ -1497,17 +1447,22 @@ name:gary dick|M,KC01236
 name:greg mitchell|M,KC01237
 name:bruce chisnall|M,KC01238
 name:louise fairfax|F,KC01239
+name:1994_key|M,KC01240
 name:hadyn key|M,KC01240
 name:geoff robinson|M,KC01241
+name:1994_parr|M,KC01242
 name:nigel parr|M,KC01242
+name:1994_winder|M,KC01243
 name:nigel winder|M,KC01243
 name:dave bath|M,KC01244
 name:nicholas church|M,KC01245
 name:stephen john|M,KC01246
 name:rod vardy|M,KC01247
+name:1994_james|M,KC01248
 name:richard james|M,KC01248
 duv:88450,KC01249
 name:owen rowse|M,KC01249
+name:1994_fettes|F,KC01250
 name:katie fettes|F,KC01250
 name:bruce mcnaught|M,KC01251
 name:tony patton|M,KC01252
@@ -1518,20 +1473,26 @@ name:robert stephens|M,KC01256
 name:shaun cooper|M,KC01257
 name:matt charteris|M,KC01258
 duv:250240,KC01259
+name:1994_baker|M,KC01259
 name:grant baker|M,KC01259
 name:kevin cruikshank|M,KC01260
 duv:250467,KC01261
+name:1994_plunket|M,KC01261
 name:geoff plunket|M,KC01261
 name:pete oconnor|M,KC01262
 name:aidan craig|M,KC01263
 duv:643465,KC01264
+name:1994_dyer|M,KC01264
 name:stephen dyer|M,KC01264
 name:jonathon emberton|M,KC01265
 name:ross proctor|M,KC01266
+name:1994_archer|M,KC01267
 name:john archer|M,KC01267
 duv:642405,KC01268
+name:1994_stewart|M,KC01268
 name:barry stewart|M,KC01268
 duv:643131,KC01269
+name:1994_strode_penny|F,KC01269
 name:kristina strode penny|F,KC01269
 name:john irvine|M,KC01270
 name:robin laidlaw|M,KC01271
@@ -1545,9 +1506,12 @@ name:neil brown|M,KC01277
 name:william sinclair|M,KC01278
 duv:40860,KC01279
 name:jamie sinclair|M,KC01279
+name:1994_mccallum|M|2,KC01280
 name:craig mccallum|M,KC01280
+name:1994_winter|M,KC01281
 name:bruce winter|M,KC01281
 name:craig ramsay|M,KC01282
+name:1994_murray|F,KC01283
 name:andrea murray|F,KC01283
 name:nancy rehrer|F,KC01284
 name:graham sutherland|M,KC01285
@@ -1556,13 +1520,17 @@ name:brent taylor|M,KC01287
 name:barry king|M,KC01288
 name:buzz burrell|M,KC01289
 name:mike tubbs|M,KC01290
+name:1994_sutherland|M|2,KC01291
 name:allan sutherland|M,KC01291
 name:keri barnett|F,KC01292
+name:1994_yusaf|M,KC01293
 name:omar yusaf|M,KC01293
+name:1994_stevenson|M,KC01294
 name:kim stevenson|M,KC01294
 name:mark rowbotham|M,KC01295
 name:william feasey|M,KC01296
 name:ali mcqueen|M,KC01297
+name:1994_alloway|F,KC01298
 name:jane alloway|F,KC01298
 name:bill mackay|M,KC01299
 duv:643143,KC01300
@@ -1573,10 +1541,12 @@ name:barry loe|M,KC01302
 name:malcolm thomas|M,KC01303
 name:peter crampton|M,KC01304
 name:andy dorn|M,KC01305
+name:1994_palmer|M,KC01306
 name:alan palmer|M,KC01306
 name:niall mccormack|M,KC01307
 name:anthony doak|M,KC01308
 duv:250482,KC01309
+name:1994_douglas|M,KC01309
 name:mark douglas|M,KC01309
 duv:99363,KC01310
 name:nathan facer|M,KC01310
@@ -1586,6 +1556,7 @@ name:peter hart|M,KC01313
 name:richard sweetman|M,KC01314
 name:john adank|M,KC01315
 duv:643475,KC01316
+name:1994_tilby|M,KC01316
 name:steve tilby|M,KC01316
 name:ian partner|M,KC01317
 name:wayne jones|M,KC01318
@@ -1596,6 +1567,7 @@ duv:643481,KC01322
 name:richard leppard|M,KC01322
 name:garry applegarth|M,KC01323
 duv:641697,KC01324
+name:1994_dilks|M,KC01324
 name:peter dilks|M,KC01324
 name:klaus neumann|M,KC01325
 name:kelvin moore|M,KC01326
@@ -1605,6 +1577,7 @@ name:tracey watson|F,KC01328
 name:peter pohl|M,KC01329
 name:steve drake|M,KC01330
 name:murray mcgaughran|M,KC01331
+name:1994_wallace|M,KC01332
 name:dardy wallace|M,KC01332
 name:terry egerton|M,KC01333
 name:dale lancaster|M,KC01334
@@ -1614,6 +1587,7 @@ name:christopher johnstone|M,KC01337
 name:nickolai titov|M,KC01338
 name:alan foote|M,KC01339
 name:michael phillips|M,KC01340
+name:1994_bolton|M,KC01341
 name:neil bolton|M,KC01341
 duv:250326,KC01342
 name:peter cook|M,KC01342
@@ -1622,12 +1596,15 @@ name:gavin udy|M,KC01343
 duv:643169,KC01344
 name:phillip stringer|M,KC01344
 name:paul knight|M,KC01345
+name:1994_bettridge|M,KC01346
 name:robert bettridge|M,KC01346
 duv:641530,KC01347
+name:1994_crean|M,KC01347
 name:richard crean|M,KC01347
 name:bede nottingham|M,KC01348
 name:timothy bradford|M,KC01349
 duv:643610,KC01350
+name:1994_wood|M,KC01350
 name:john wood|M,KC01350
 name:matt tippen|M,KC01351
 name:john cameron|M,KC01352
@@ -1637,18 +1614,22 @@ name:mark fletcher|M,KC01354
 name:robyn anderson|F,KC01355
 name:glenys karran|F,KC01356
 name:james jeffrey|M,KC01357
+name:1994_carr|F,KC01358
 name:sue carr|F,KC01358
 duv:250444,KC01359
+name:1994_bloomfield|M,KC01359
 name:bryan bloomfield|M,KC01359
 name:stuart anderson|M,KC01360
 name:alex evans|M,KC01361
 name:willie loedolff|M,KC01362
 name:chris sales|M,KC01363
+name:1994_mooij|M,KC01364
 name:john mooij|M,KC01364
 duv:254342,KC01365
 name:frank wells|M,KC01365
 duv:642475,KC01366
 name:stephen dawson|M,KC01366
+name:1994_edyvean|F,KC01367
 name:rosemarie edyvean|F,KC01367
 name:brian walkinshaw|M,KC01368
 duv:642826,KC01369
@@ -1659,6 +1640,7 @@ duv:101436,KC01372
 duv:254443,KC01372
 name:dean robertson|M,KC01372
 name:garry stanley|M,KC01373
+name:1994_mackenzie|M,KC01374
 name:dene mackenzie|M,KC01374
 name:jenny loe|F,KC01375
 name:brian smith|M,KC01376
@@ -1669,14 +1651,17 @@ name:kevin loe|M,KC01380
 name:ali marshall|F,KC01381
 duv:14785,KC01382
 name:shirley rolston|F,KC01382
+name:1994_chambers|M,KC01383
 name:dave chambers|M,KC01383
 name:jim millar|M,KC01384
+name:1994_ellis|M,KC01385
 name:barry ellis|M,KC01385
 name:robert doughty|M,KC01386
 name:stephen robertson|M,KC01387
 name:joanna attfield|F,KC01388
 duv:254427,KC01389
 name:toni green|F,KC01389
+name:1994_deane|M,KC01390
 name:nicholas deane|M,KC01390
 name:paul ellwood|M,KC01391
 name:wayne jones|M|2,KC01392
@@ -1743,6 +1728,7 @@ name:jason fiebig|M,KC01444
 name:andrew goodger|M,KC01445
 name:matt boyd|M,KC01446
 name:kevin cassidy|M,KC01447
+name:1994_duncan|M|3,KC01448
 name:craig duncan|M,KC01448
 name:susan kirkwood|F,KC01449
 name:helen dore|F,KC01450
@@ -1750,10 +1736,12 @@ duv:642848,KC01451
 name:peter davidson|M,KC01451
 name:stephen alloway|M,KC01452
 name:paul durkin|M,KC01453
+name:1994_ritchie|M,KC01454
 name:peter ritchie|M,KC01454
 name:graham sullivan|M,KC01455
 name:lindsay anderson|M,KC01456
 duv:643146,KC01457
+name:1994_smith|M,KC01457
 name:evan smith|M,KC01457
 name:neil averis|M,KC01458
 name:peter obrien|M,KC01459
@@ -1771,6 +1759,7 @@ name:jules muir|M,KC01469
 duv:643175,KC01470
 name:wade taylor|M,KC01470
 name:narito sato|M,KC01471
+name:1994_peters|M,KC01472
 name:mark peters|M,KC01472
 name:joss beadle|F,KC01473
 name:james tither|M,KC01474
@@ -1865,6 +1854,7 @@ name:denise higgison|F,KC01547
 name:peter hoskinson|M,KC01548
 duv:95364,KC01549
 name:steve prosser|M,KC01549
+name:1994_king|M,KC01550
 name:david king|M,KC01550
 name:john williams|M,KC01551
 name:bruce loving|M,KC01552
@@ -1923,6 +1913,7 @@ name:lina elliott|F,KC01592
 name:kim forbes|F,KC01593
 duv:642620,KC01594
 name:simon wilkinson|M,KC01594
+name:1994_skelton|F,KC01595
 name:robyn skelton|F,KC01595
 name:wendy farrow|F,KC01596
 name:barbara mowat davies|F,KC01597
@@ -1971,6 +1962,7 @@ name:jason macdonald|M,KC01627
 name:ian buick|M,KC01628
 duv:643202,KC01629
 name:patricia foote|F,KC01629
+name:1994_harris|F,KC01630
 name:jenny harris|F,KC01630
 name:anna hancock|F,KC01631
 duv:643108,KC01632
@@ -1978,11 +1970,13 @@ name:anne dixon|F,KC01632
 duv:642851,KC01633
 name:helen kraal|F,KC01633
 duv:643109,KC01634
+name:1994_redpath|F,KC01634
 name:sarah redpath|F,KC01634
 name:trond johansson|M,KC01635
 name:fiona crear|F,KC01636
 name:sonja sparrow|F,KC01637
 duv:643094,KC01638
+name:1994_tattersfield|F,KC01638
 name:kerrin tattersfield|F,KC01638
 duv:642890,KC01639
 name:pania dalley|F,KC01639
@@ -2006,8 +2000,10 @@ name:maureen archer|F,KC01651
 name:stuart taylor|M,KC01652
 name:avis healey|M,KC01653
 duv:641635,KC01654
+name:1994_meade|F,KC01654
 name:lesley meade|F,KC01654
 duv:643229,KC01655
+name:1994_ward|F,KC01655
 name:shirley ward|F,KC01655
 duv:643093,KC01656
 name:catherine moran|F,KC01656
@@ -2029,6 +2025,7 @@ name:dominic van berlo|M,KC01667
 name:yvette hague|F,KC01668
 name:andrea murray|F|2,KC01669
 duv:99321,KC01670
+name:1994_ure|M,KC01670
 name:james ure|M,KC01670
 name:joel baker|M,KC01671
 duv:643119,KC01672
@@ -2227,6 +2224,7 @@ name:koleighne ford|F,KC01812
 name:guido leek|M,KC01813
 name:geoffrey crosswell|M,KC01814
 name:jean paul van belle|M,KC01815
+name:1994_walsh|F,KC01816
 name:gaylene walsh|F,KC01816
 duv:643534,KC01817
 name:michelle murdoch|F,KC01817
@@ -2239,6 +2237,7 @@ name:rachel barton|F,KC01821
 name:alistair campbell|M,KC01822
 name:tony guy|M,KC01823
 duv:250272,KC01824
+name:1994_maluschnig|M,KC01824
 name:ernie maluschnig|M,KC01824
 name:barbara bentley|F,KC01825
 name:john henzell|M,KC01826
@@ -2273,6 +2272,7 @@ name:jim stubbs|M,KC01846
 name:richard belton|M,KC01847
 name:steve davis|M,KC01848
 name:stephen broni|M,KC01849
+name:1994_fuller|M,KC01850
 name:kim fuller|M,KC01850
 name:gareth agnew|M,KC01851
 name:martin hickley|M,KC01852

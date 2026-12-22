@@ -1468,306 +1468,306 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,age,cit
 1993,KC00928,Brent Hills,M,finished,303,244,37495,standard,,,Christchurch,,,,official,,Brent Hills,FALSE,FALSE,FALSE,FALSE,name:brent hills|M
 1993,KC00772,William Henstock,M,finished,304,245,38989,standard,,,Invercargill,,,,official,,William Henstock,FALSE,FALSE,FALSE,FALSE,name:william henstock|M
 1994,KC00320,Russell Hurring,M,finished,1,1,17527,standard,1954,40,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M
-1994,KC00929,Peskett,M,finished,2,2,17916,standard,,,Dunedin,,,,official,,Andrew Peskett,FALSE,FALSE,TRUE,FALSE,name:1994_peskett|M
-1994,KC00930,Mitchell,M,finished,3,3,18331,standard,,,Nelson,,,,official,,Jeff Mitchell,FALSE,FALSE,TRUE,FALSE,name:1994_mitchell|M
-1994,KC00931,Maginn,M,finished,4,4,18507,standard,,,Winton,,,,official,,Mark Maginn,FALSE,FALSE,TRUE,FALSE,name:1994_maginn|M
-1994,KC00932,Macky,M,finished,5,5,18678,standard,,,Christchurch,,,,official,,Graham Macky,FALSE,FALSE,TRUE,FALSE,name:1994_macky|M
-1994,KC00933,Knight,M,finished,6,6,18725,standard,,,Dunedin,,,,official,,John Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|M
+1994,KC00774,Andrew Peskett,M,finished,2,2,17916,standard,,,Dunedin,,,,official,,Andrew Peskett,FALSE,FALSE,TRUE,FALSE,name:1994_peskett|M
+1994,KC00459,Jeff Mitchell,M,finished,3,3,18331,standard,1962,32,Nelson,,,,official,,Jeff Mitchell,FALSE,FALSE,TRUE,FALSE,name:1994_mitchell|M
+1994,KC00224,Mark Maginn,M,finished,4,4,18507,standard,1963,31,Winton,,,,official,,Mark Maginn,FALSE,FALSE,TRUE,FALSE,name:1994_maginn|M
+1994,KC00454,Graham Macky,M,finished,5,5,18678,standard,1954,40,Christchurch,,,,official,,Graham Macky,FALSE,FALSE,TRUE,FALSE,name:1994_macky|M
+1994,KC00631,John Knight,M,finished,6,6,18725,standard,,,Dunedin,,,,official,,John Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|M
 1994,KC00934,Were,M,finished,7,7,19028,standard,,,North Shore,,,,official,,Richard Were,FALSE,FALSE,TRUE,FALSE,name:1994_were|M
-1994,KC00935,Page,M,finished,8,8,19216,standard,,,Christchurch,,,,official,,Tony Page,FALSE,FALSE,TRUE,FALSE,name:1994_page|M
-1994,KC00936,Gardner,M,finished,9,9,19428,standard,,,Waimate,,,,official,,David Gardner,FALSE,FALSE,TRUE,FALSE,name:1994_gardner|M
-1994,KC00937,Green,M,finished,10,10,19548,standard,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,TRUE,FALSE,name:1994_green|M
-1994,KC00938,Lienert,M,finished,11,11,19645,standard,,,Waiamte,,,,official,,Geoff Lienert,FALSE,FALSE,TRUE,FALSE,name:1994_lienert|M
-1994,KC00939,Norton,M,finished,12,12,19700,standard,,,Queenstown,,,,official,,Robert Norton,FALSE,FALSE,TRUE,FALSE,name:1994_norton|M
-1994,KC00940,Knowler,M,finished,13,13,19887,standard,,,Invercargill,,,,official,,Lawerence Knowler,FALSE,FALSE,TRUE,FALSE,name:1994_knowler|M
-1994,KC00941,Ross,M,finished,14,14,20208,standard,,,Kurow,,,,official,,Eric Ross,FALSE,FALSE,TRUE,FALSE,name:1994_ross|M
-1994,KC00942,Bentley,M,finished,15,15,20239,standard,,,Dunedin,,,,official,,Andrew Bentley,FALSE,FALSE,TRUE,FALSE,name:1994_bentley|M
-1994,KC00943,McMecking,M,finished,16,16,20249,standard,,,Queenstown,,,,official,,Jeff McMecking,FALSE,FALSE,TRUE,FALSE,name:1994_mcmecking|M
-1994,KC00944,Pascoe,M,finished,17,17,20403,standard,,,Auckland,,,,official,,Mark Pascoe,FALSE,FALSE,TRUE,FALSE,name:1994_pascoe|M
-1994,KC00945,Boyes,M,finished,18,18,20451,standard,,,Christchurch,,,,official,,Graham Boyes,FALSE,FALSE,TRUE,FALSE,name:1994_boyes|M
-1994,KC00946,Robb,M,finished,19,19,20825,standard,,,Balclutha,,,,official,,John Robb,FALSE,FALSE,TRUE,FALSE,name:1994_robb|M
-1994,KC00947,Thomas,M,finished,20,20,20851,standard,,,Alexandra,,,,official,,Richard Thomas,FALSE,FALSE,TRUE,FALSE,name:1994_thomas|M
+1994,KC00463,Tony Page,M,finished,8,8,19216,standard,1960,34,Christchurch,,,,official,,Tony Page,FALSE,FALSE,TRUE,FALSE,name:1994_page|M
+1994,KC00005,David Gardner,M,finished,9,9,19428,standard,1954,40,Waimate,,,,official,,David Gardner,FALSE,FALSE,TRUE,FALSE,name:1994_gardner|M
+1994,KC00645,Mark Green,M,finished,10,10,19548,standard,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,TRUE,FALSE,name:1994_green|M
+1994,KC00004,Geoff Lienert,M,finished,11,11,19645,standard,1948,46,Waiamte,,,,official,,Geoff Lienert,FALSE,FALSE,TRUE,FALSE,name:1994_lienert|M
+1994,KC00784,Robert Norton,M,finished,12,12,19700,standard,,,Queenstown,,,,official,,Robert Norton,FALSE,FALSE,TRUE,FALSE,name:1994_norton|M
+1994,KC00646,Lawerence Knowler,M,finished,13,13,19887,standard,,,Invercargill,,,,official,,Lawerence Knowler,FALSE,FALSE,TRUE,FALSE,name:1994_knowler|M
+1994,KC00462,Eric Ross,M,finished,14,14,20208,standard,1952,42,Kurow,,,,official,,Eric Ross,FALSE,FALSE,TRUE,FALSE,name:1994_ross|M
+1994,KC00639,Steve Bentley,M,finished,15,15,20239,standard,,,Dunedin,,,,official,,Andrew Bentley,FALSE,FALSE,TRUE,FALSE,name:1994_bentley|M
+1994,KC00460,Brent McMecking,M,finished,16,16,20249,standard,1966,28,Queenstown,,,,official,,Jeff McMecking,FALSE,FALSE,TRUE,FALSE,name:1994_mcmecking|M
+1994,KC00456,Kerry Pascoe,M,finished,17,17,20403,standard,1958,36,Auckland,,,,official,,Mark Pascoe,FALSE,FALSE,TRUE,FALSE,name:1994_pascoe|M
+1994,KC01234,Nick Boyes,M,finished,18,18,20451,standard,1976,18,Christchurch,,,,official,,Graham Boyes,FALSE,FALSE,TRUE,FALSE,name:1994_boyes|M
+1994,KC00644,Bruce Robb,M,finished,19,19,20825,standard,1952,42,Balclutha,,,,official,,John Robb,FALSE,FALSE,TRUE,FALSE,name:1994_robb|M
+1994,KC00108,Murray Thomas,M,finished,20,20,20851,standard,1962,32,Alexandra,,,,official,,Richard Thomas,FALSE,FALSE,TRUE,FALSE,name:1994_thomas|M
 1994,KC00948,Cameron,M,finished,21,21,20852,standard,,,Dunedin,,,,official,,Tony Cameron,FALSE,FALSE,TRUE,FALSE,name:1994_cameron|M
 1994,KC00949,Hill,M,finished,22,22,20868,standard,,,Christchurch,,,,official,,David Hill,FALSE,FALSE,TRUE,FALSE,name:1994_hill|M
-1994,KC00950,Telfer,M,finished,23,23,20882,standard,,,Invercargill,,,,official,,Mark Telfer,FALSE,FALSE,TRUE,FALSE,name:1994_telfer|M
-1994,KC00951,Burrow,M,finished,24,24,21133,standard,,,Dunedin,,,,official,,Geoff Burrow,FALSE,FALSE,TRUE,FALSE,name:1994_burrow|M
-1994,KC00952,Robertson,M,finished,25,25,21154,standard,,,Mosgiel,,,,official,,Robert Robertson,FALSE,FALSE,TRUE,FALSE,name:1994_robertson|M
+1994,KC00563,Ross Telfer,M,finished,23,23,20882,standard,1958,36,Invercargill,,,,official,,Mark Telfer,FALSE,FALSE,TRUE,FALSE,name:1994_telfer|M
+1994,KC00785,Neil Burrow,M,finished,24,24,21133,standard,1962,32,Dunedin,,,,official,,Geoff Burrow,FALSE,FALSE,TRUE,FALSE,name:1994_burrow|M
+1994,KC00166,Bruce Robertson,M,finished,25,25,21154,standard,1959,35,Mosgiel,,,,official,,Robert Robertson,FALSE,FALSE,TRUE,FALSE,name:1994_robertson|M
 1994,KC00953,Palm,M,finished,26,26,21231,standard,,,Queenstown,,,,official,,Lawerence Palm,FALSE,FALSE,TRUE,FALSE,name:1994_palm|M
-1994,KC00954,Tutty,M,finished,27,27,21361,standard,,,Dunedin,,,,official,,Eric Tutty,FALSE,FALSE,TRUE,FALSE,name:1994_tutty|M
-1994,KC00955,Carter,M,finished,28,28,21382,standard,,,Lyttelton,,,,official,,Andrew Carter,FALSE,FALSE,TRUE,FALSE,name:1994_carter|M
+1994,KC00647,Peter Tutty,M,finished,27,27,21361,standard,1965,29,Dunedin,,,,official,,Eric Tutty,FALSE,FALSE,TRUE,FALSE,name:1994_tutty|M
+1994,KC01233,Nick Carter,M,finished,28,28,21382,standard,1959,35,Lyttelton,,,,official,,Andrew Carter,FALSE,FALSE,TRUE,FALSE,name:1994_carter|M
 1994,KC00956,Wright,M,finished,29,29,21431,standard,,,Auckland,,,,official,,Jeff Wright,FALSE,FALSE,TRUE,FALSE,name:1994_wright|M
-1994,KC00957,Ferris,M,finished,30,30,21492,standard,,,Cromwell,,,,official,,Mark Ferris,FALSE,FALSE,TRUE,FALSE,name:1994_ferris|M
+1994,KC00474,Phil Ferris,M,finished,30,30,21492,standard,1948,46,Cromwell,,,,official,,Mark Ferris,FALSE,FALSE,TRUE,FALSE,name:1994_ferris|M
 1994,KC00958,Biloud,M,finished,31,31,21531,standard,,,Queenstown,,,,official,,Graham Biloud,FALSE,FALSE,TRUE,FALSE,name:1994_biloud|M
 1994,KC00959,Sandra Mewett,F,finished,32,1,21610,standard,,,Bermuda,,,,official,,John Mewett,FALSE,FALSE,FALSE,FALSE,name:sandra mewett|F
-1994,KC00960,Lomax,M,finished,33,32,21765,standard,,,Christchurch,,,,official,,Richard Lomax,FALSE,FALSE,TRUE,FALSE,name:1994_lomax|M
+1994,KC00155,Doug Lomax,M,finished,33,32,21765,standard,1949,45,Christchurch,,,,official,,Richard Lomax,FALSE,FALSE,TRUE,FALSE,name:1994_lomax|M
 1994,KC00961,Richardson,M,finished,34,33,21778,standard,,,Auckland,,,,official,,Tony Richardson,FALSE,FALSE,TRUE,FALSE,name:1994_richardson|M
-1994,KC00962,Penniall,M,finished,35,34,21933,standard,,,Invercargill,,,,official,,David Penniall,FALSE,FALSE,TRUE,FALSE,name:1994_penniall|M
-1994,KC00963,Key,M,finished,36,35,22057,standard,,,Queenstown,,,,official,,Mark Key,FALSE,FALSE,TRUE,FALSE,name:1994_key|M
+1994,KC00506,Peter Penniall,M,finished,35,34,21933,standard,1949,45,Invercargill,,,,official,,David Penniall,FALSE,FALSE,TRUE,FALSE,name:1994_penniall|M
+1994,KC01240,Hadyn Key,M,finished,36,35,22057,standard,,,Queenstown,,,,official,,Mark Key,FALSE,FALSE,TRUE,FALSE,name:1994_key|M
 1994,KC00964,Fry,M,finished,37,36,22080,standard,,,Invercargill,,,,official,,Geoff Fry,FALSE,FALSE,TRUE,FALSE,name:1994_fry|M
-1994,KC00965,Knight,F,finished,38,2,22121,standard,,,Christchurch,,,,official,,Robert Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|F
-1994,KC00966,Doogue,M,finished,39,37,22180,standard,,,Dunedin,,,,official,,Lawerence Doogue,FALSE,FALSE,TRUE,FALSE,name:1994_doogue|M
-1994,KC00967,Bruce,M,finished,40,38,22187,standard,,,Winton,,,,official,,Eric Bruce,FALSE,FALSE,TRUE,FALSE,name:1994_bruce|M
-1994,KC00968,Fettes,F,finished,41,3,22304,standard,,,Waiuku,,,,official,,Andrew Fettes,FALSE,FALSE,TRUE,FALSE,name:1994_fettes|F
+1994,KC00788,Judy Knight,F,finished,38,2,22121,standard,,,Christchurch,,,,official,,Robert Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|F
+1994,KC00800,Matthew Doogue,M,finished,39,37,22180,standard,,,Dunedin,,,,official,,Lawerence Doogue,FALSE,FALSE,TRUE,FALSE,name:1994_doogue|M
+1994,KC00687,Lincoln Bruce,M,finished,40,38,22187,standard,1967,27,Winton,,,,official,,Eric Bruce,FALSE,FALSE,TRUE,FALSE,name:1994_bruce|M
+1994,KC01250,Katie Fettes,F,finished,41,3,22304,standard,,,Waiuku,,,,official,,Andrew Fettes,FALSE,FALSE,TRUE,FALSE,name:1994_fettes|F
 1994,KC00969,Fyfe,M,finished,42,39,22427,standard,,,Christchurch,,,,official,,Jeff Fyfe,FALSE,FALSE,TRUE,FALSE,name:1994_fyfe|M
-1994,KC00970,Millar,M,finished,43,40,22447,standard,,,Christchurch,,,,official,,Mark Millar,FALSE,FALSE,TRUE,FALSE,name:1994_millar|M
+1994,KC00796,Tony Millar,M,finished,43,40,22447,standard,,,Christchurch,,,,official,,Mark Millar,FALSE,FALSE,TRUE,FALSE,name:1994_millar|M
 1994,KC00971,Gates,M,finished,44,41,22463,standard,,,Auckland,,,,official,,Graham Gates,FALSE,FALSE,TRUE,FALSE,name:1994_gates|M
-1994,KC00972,Parr,M,finished,45,42,22559,standard,,,Christchurch,,,,official,,John Parr,FALSE,FALSE,TRUE,FALSE,name:1994_parr|M
+1994,KC01242,Nigel Parr,M,finished,45,42,22559,standard,,,Christchurch,,,,official,,John Parr,FALSE,FALSE,TRUE,FALSE,name:1994_parr|M
 1994,KC00973,Anglem,M,finished,46,43,22640,standard,,,Dunedin,,,,official,,Richard Anglem,FALSE,FALSE,TRUE,FALSE,name:1994_anglem|M
 1994,KC00974,Scott,M,finished,47,44,22656,standard,,,Mangawai Heads,,,,official,,Tony Scott,FALSE,FALSE,TRUE,FALSE,name:1994_scott|M
 1994,KC00975,Coldicott,M,finished,48,45,22687,standard,,,Dunedin,,,,official,,David Coldicott,FALSE,FALSE,TRUE,FALSE,name:1994_coldicott|M
-1994,KC00976,Baker,M,finished,49,46,22743,standard,,,Invercargill,,,,official,,Mark Baker,FALSE,FALSE,TRUE,FALSE,name:1994_baker|M
-1994,KC00977,Brown,M,finished,50,47,22808,standard,,,Invercargill,,,,official,,Geoff Brown,FALSE,FALSE,TRUE,FALSE,name:1994_brown|M
-1994,KC00978,Yeoman,M,finished,51,48,22954,standard,,,Mosgiel,,,,official,,Robert Yeoman,FALSE,FALSE,TRUE,FALSE,name:1994_yeoman|M
-1994,KC00979,Winter,M,finished,52,49,22962,standard,,,Invercargill,,,,official,,Lawerence Winter,FALSE,FALSE,TRUE,FALSE,name:1994_winter|M
-1994,KC00980,Kelliher,M,finished,53,50,22988,standard,,,Pleasant Point,,,,official,,Eric Kelliher,FALSE,FALSE,TRUE,FALSE,name:1994_kelliher|M
+1994,KC01259,Grant Baker,M,finished,49,46,22743,standard,,,Invercargill,,,,official,,Mark Baker,FALSE,FALSE,TRUE,FALSE,name:1994_baker|M
+1994,KC00670,Herbie Brown,M,finished,50,47,22808,standard,,,Invercargill,,,,official,,Geoff Brown,FALSE,FALSE,TRUE,FALSE,name:1994_brown|M
+1994,KC00364,Selwyn Yeoman,M,finished,51,48,22954,standard,1951,43,Mosgiel,,,,official,,Robert Yeoman,FALSE,FALSE,TRUE,FALSE,name:1994_yeoman|M
+1994,KC01281,Bruce Winter,M,finished,52,49,22962,standard,,,Invercargill,,,,official,,Lawerence Winter,FALSE,FALSE,TRUE,FALSE,name:1994_winter|M
+1994,KC00695,Paul Kelliher,M,finished,53,50,22988,standard,1965,29,Pleasant Point,,,,official,,Eric Kelliher,FALSE,FALSE,TRUE,FALSE,name:1994_kelliher|M
 1994,KC00981,McCallum,M,finished,54,51,23085,standard,,,Winton,,,,official,,Andrew McCallum,FALSE,FALSE,TRUE,FALSE,name:1994_mccallum|M
-1994,KC00982,Lunt,M,finished,55,52,23117,standard,,,Christchurch,,,,official,,Jeff Lunt,FALSE,FALSE,TRUE,FALSE,name:1994_lunt|M
-1994,KC00983,de Lacy,M,finished,56,53,23148,standard,,,Dunedin,,,,official,,Mark de Lacy,FALSE,FALSE,TRUE,FALSE,name:1994_de_lacy|M
+1994,KC00357,Nick Lunt,M,finished,55,52,23117,standard,1954,40,Christchurch,,,,official,,Jeff Lunt,FALSE,FALSE,TRUE,FALSE,name:1994_lunt|M
+1994,KC00660,Miles de Lacy,M,finished,56,53,23148,standard,,,Dunedin,,,,official,,Mark de Lacy,FALSE,FALSE,TRUE,FALSE,name:1994_de_lacy|M
 1994,KC00984,Watts,F,finished,57,4,23166,standard,,,Dunedin,,,,official,,Graham Watts,FALSE,FALSE,TRUE,FALSE,name:1994_watts|F
-1994,KC00985,Plunket,M,finished,58,54,23250,standard,,,Dunedin,,,,official,,John Plunket,FALSE,FALSE,TRUE,FALSE,name:1994_plunket|M
-1994,KC00986,Cook,M,finished,59,55,23276,standard,,,Tuatapere,,,,official,,Richard Cook,FALSE,FALSE,TRUE,FALSE,name:1994_cook|M
-1994,KC00987,MCKenna,M,finished,60,56,23386,standard,,,Dunedin,,,,official,,Tony MCKenna,FALSE,FALSE,TRUE,FALSE,name:1994_mckenna|M
-1994,KC00988,Thorne,M,finished,61,57,23430,standard,,,Te Anau,,,,official,,David Thorne,FALSE,FALSE,TRUE,FALSE,name:1994_thorne|M
+1994,KC01261,Geoff Plunket,M,finished,58,54,23250,standard,,,Dunedin,,,,official,,John Plunket,FALSE,FALSE,TRUE,FALSE,name:1994_plunket|M
+1994,KC00665,Micheal Cook,M,finished,59,55,23276,standard,,,Tuatapere,,,,official,,Richard Cook,FALSE,FALSE,TRUE,FALSE,name:1994_cook|M
+1994,KC00664,Conal MCKenna,M,finished,60,56,23386,standard,,,Dunedin,,,,official,,Tony MCKenna,FALSE,FALSE,TRUE,FALSE,name:1994_mckenna|M
+1994,KC00054,Ian Thorne,M,finished,61,57,23430,standard,1949,45,Te Anau,,,,official,,David Thorne,FALSE,FALSE,TRUE,FALSE,name:1994_thorne|M
 1994,KC00989,McKenzie,F,finished,62,5,23434,standard,,,Greymouth,,,,official,,Mark McKenzie,FALSE,FALSE,TRUE,FALSE,name:1994_mckenzie|F
-1994,KC00990,Scoones,M,finished,63,58,23485,standard,,,Dunedin,,,,official,,Geoff Scoones,FALSE,FALSE,TRUE,FALSE,name:1994_scoones|M
-1994,KC00991,Shortus,M,finished,64,59,23531,standard,,,Christchurch,,,,official,,Robert Shortus,FALSE,FALSE,TRUE,FALSE,name:1994_shortus|M
+1994,KC00653,John Scoones,M,finished,63,58,23485,standard,1956,38,Dunedin,,,,official,,Geoff Scoones,FALSE,FALSE,TRUE,FALSE,name:1994_scoones|M
+1994,KC00648,Garry Shortus,M,finished,64,59,23531,standard,1955,39,Christchurch,,,,official,,Robert Shortus,FALSE,FALSE,TRUE,FALSE,name:1994_shortus|M
 1994,KC00992,Symister,M,finished,65,60,23588,standard,,,Invercargill,,,,official,,Lawerence Symister,FALSE,FALSE,TRUE,FALSE,name:1994_symister|M
-1994,KC00993,Ferguson,M,finished,66,61,23593,standard,,,Balclutha,,,,official,,Eric Ferguson,FALSE,FALSE,TRUE,FALSE,name:1994_ferguson|M
-1994,KC00994,Mclean,M,finished,67,62,23646,standard,,,Dunedin,,,,official,,Andrew Mclean,FALSE,FALSE,TRUE,FALSE,name:1994_mclean|M
-1994,KC00995,Carnahan,F,finished,68,6,23674,standard,,,Invercargill,,,,official,,Jeff Carnahan,FALSE,FALSE,TRUE,FALSE,name:1994_carnahan|F
-1994,KC00996,Hunt,M,finished,68,63,23674,standard,,,Queenstown,,,,official,,Mark Hunt,FALSE,FALSE,TRUE,FALSE,name:1994_hunt|M
-1994,KC00997,Fraser,M,finished,70,64,23692,standard,,,Timaru,,,,official,,Graham Fraser,FALSE,FALSE,TRUE,FALSE,name:1994_fraser|M
-1994,KC00998,Dyer,M,finished,71,65,23808,standard,,,Otautau,,,,official,,John Dyer,FALSE,FALSE,TRUE,FALSE,name:1994_dyer|M
+1994,KC00507,Graeme Ferguson,M,finished,66,61,23593,standard,1954,40,Balclutha,,,,official,,Eric Ferguson,FALSE,FALSE,TRUE,FALSE,name:1994_ferguson|M
+1994,KC00182,Dave McLean,M,finished,67,62,23646,standard,1953,41,Dunedin,,,,official,,Andrew Mclean,FALSE,FALSE,TRUE,FALSE,name:1994_mclean|M
+1994,KC00818,Geoff Hunt,M,finished,68,63,23674,standard,,,Queenstown,,,,official,,Mark Hunt,FALSE,FALSE,TRUE,FALSE,name:1994_hunt|M
+1994,KC00671,Susan Carnahan,F,finished,68,6,23674,standard,,,Invercargill,,,,official,,Jeff Carnahan,FALSE,FALSE,TRUE,FALSE,name:1994_carnahan|F
+1994,KC00685,Graeme Fraser,M,finished,70,64,23692,standard,,,Timaru,,,,official,,Graham Fraser,FALSE,FALSE,TRUE,FALSE,name:1994_fraser|M
+1994,KC01264,Stephen Dyer,M,finished,71,65,23808,standard,,,Otautau,,,,official,,John Dyer,FALSE,FALSE,TRUE,FALSE,name:1994_dyer|M
 1994,KC00999,Bayne,M,finished,72,66,23833,standard,,,Dunedin,,,,official,,Richard Bayne,FALSE,FALSE,TRUE,FALSE,name:1994_bayne|M
-1994,KC01000,Adamski,M,finished,73,67,23856,standard,,,Taranaki,,,,official,,Tony Adamski,FALSE,FALSE,TRUE,FALSE,name:1994_adamski|M
-1994,KC01001,Fraser,M,finished,74,68,23894,standard,,,Te Anau,,,,official,,David Fraser,FALSE,FALSE,TRUE,FALSE,name:1994_fraser|M|2
-1994,KC01002,Gilbert,M,finished,75,69,23902,standard,,,Ashburton,,,,official,,Mark Gilbert,FALSE,FALSE,TRUE,FALSE,name:1994_gilbert|M
-1994,KC01003,Winders,M,finished,76,70,23913,standard,,,Invercargill,,,,official,,Geoff Winders,FALSE,FALSE,TRUE,FALSE,name:1994_winders|M
-1994,KC01004,Devine,F,finished,77,7,23974,standard,,,Christchurch,,,,official,,Robert Devine,FALSE,FALSE,TRUE,FALSE,name:1994_devine|F
-1994,KC01005,Nowell,M,finished,78,71,24040,standard,,,Kurow,,,,official,,Lawerence Nowell,FALSE,FALSE,TRUE,FALSE,name:1994_nowell|M
+1994,KC00810,Peter Adamski,M,finished,73,67,23856,standard,,,Taranaki,,,,official,,Tony Adamski,FALSE,FALSE,TRUE,FALSE,name:1994_adamski|M
+1994,KC00203,Bruce Fraser,M,finished,74,68,23894,standard,1956,38,Te Anau,,,,official,,David Fraser,FALSE,FALSE,TRUE,FALSE,name:1994_fraser|M|2
+1994,KC00189,Mervyn Gilbert,M,finished,75,69,23902,standard,1946,48,Ashburton,,,,official,,Mark Gilbert,FALSE,FALSE,TRUE,FALSE,name:1994_gilbert|M
+1994,KC00494,Benjamin Winders,M,finished,76,70,23913,standard,1966,28,Invercargill,,,,official,,Geoff Winders,FALSE,FALSE,TRUE,FALSE,name:1994_winders|M
+1994,KC00782,Andrea Devine,F,finished,77,7,23974,standard,,,Christchurch,,,,official,,Robert Devine,FALSE,FALSE,TRUE,FALSE,name:1994_devine|F
+1994,KC00342,Bruce Nowell,M,finished,78,71,24040,standard,1951,43,Kurow,,,,official,,Lawerence Nowell,FALSE,FALSE,TRUE,FALSE,name:1994_nowell|M
 1994,KC01006,Stretch,M,finished,79,72,24122,standard,,,Dunedin,,,,official,,Eric Stretch,FALSE,FALSE,TRUE,FALSE,name:1994_stretch|M
-1994,KC01007,Bodle,F,finished,80,8,24137,standard,,,Queenstown,,,,official,,Andrew Bodle,FALSE,FALSE,TRUE,FALSE,name:1994_bodle|F
+1994,KC00020,Robina Bodle,F,finished,80,8,24137,standard,1949,45,Queenstown,,,,official,,Andrew Bodle,FALSE,FALSE,TRUE,FALSE,name:1994_bodle|F
 1994,KC01008,Beckett,M,finished,81,73,24142,standard,,,Christchurch,,,,official,,Jeff Beckett,FALSE,FALSE,TRUE,FALSE,name:1994_beckett|M
-1994,KC01009,Tout,M,finished,82,74,24236,standard,,,Auckland,,,,official,,Mark Tout,FALSE,FALSE,TRUE,FALSE,name:1994_tout|M
-1994,KC01010,Fairbairn,M,finished,83,75,24278,standard,,,Invercargill,,,,official,,Graham Fairbairn,FALSE,FALSE,TRUE,FALSE,name:1994_fairbairn|M
-1994,KC01011,Jagers,M,finished,84,76,24293,standard,,,Christchurch,,,,official,,John Jagers,FALSE,FALSE,TRUE,FALSE,name:1994_jagers|M
-1994,KC01012,Foley,M,finished,85,77,24311,standard,,,Christchurch,,,,official,,Richard Foley,FALSE,FALSE,TRUE,FALSE,name:1994_foley|M
-1994,KC01013,Stevens,M,finished,86,78,24338,standard,,,Dunedin,,,,official,,Tony Stevens,FALSE,FALSE,TRUE,FALSE,name:1994_stevens|M
-1994,KC01014,Yusaf,M,finished,87,79,24339,standard,,,Christchurch,,,,official,,David Yusaf,FALSE,FALSE,TRUE,FALSE,name:1994_yusaf|M
+1994,KC00008,Richard Tout,M,finished,82,74,24236,standard,1948,46,Auckland,,,,official,,Mark Tout,FALSE,FALSE,TRUE,FALSE,name:1994_tout|M
+1994,KC00805,Garth Fairbairn,M,finished,83,75,24278,standard,1953,41,Invercargill,,,,official,,Graham Fairbairn,FALSE,FALSE,TRUE,FALSE,name:1994_fairbairn|M
+1994,KC00542,Martin Jagers,M,finished,84,76,24293,standard,1956,38,Christchurch,,,,official,,John Jagers,FALSE,FALSE,TRUE,FALSE,name:1994_jagers|M
+1994,KC00662,Patrick Foley,M,finished,85,77,24311,standard,,,Christchurch,,,,official,,Richard Foley,FALSE,FALSE,TRUE,FALSE,name:1994_foley|M
+1994,KC00679,Ed Stevens,M,finished,86,78,24338,standard,,,Dunedin,,,,official,,Tony Stevens,FALSE,FALSE,TRUE,FALSE,name:1994_stevens|M
+1994,KC01293,Omar Yusaf,M,finished,87,79,24339,standard,,,Christchurch,,,,official,,David Yusaf,FALSE,FALSE,TRUE,FALSE,name:1994_yusaf|M
 1994,KC01015,Pullar,M,finished,88,80,24407,standard,,,Wellington,,,,official,,Mark Pullar,FALSE,FALSE,TRUE,FALSE,name:1994_pullar|M
-1994,KC01016,James,M,finished,89,81,24421,standard,,,Te Anau,,,,official,,Robert James,FALSE,FALSE,TRUE,FALSE,name:1994_james|M
-1994,KC01017,Ogilvie,F,finished,89,9,24421,standard,,,Christchurch,,,,official,,Geoff Ogilvie,FALSE,FALSE,TRUE,FALSE,name:1994_ogilvie|F
-1994,KC01018,Ure,M,finished,91,82,24438,standard,,,Wyndham,,,,official,,Lawerence Ure,FALSE,FALSE,TRUE,FALSE,name:1994_ure|M
-1994,KC01019,Stowell,M,finished,92,83,24498,standard,,,Lower Hutt,,,,official,,Eric Stowell,FALSE,FALSE,TRUE,FALSE,name:1994_stowell|M
-1994,KC01020,Peters,M,finished,93,84,24539,standard,,,Timaru,,,,official,,Andrew Peters,FALSE,FALSE,TRUE,FALSE,name:1994_peters|M
-1994,KC01021,Hargest,M,finished,94,85,24587,standard,,,Invercargill,,,,official,,Jeff Hargest,FALSE,FALSE,TRUE,FALSE,name:1994_hargest|M
-1994,KC01022,Sutherland,M,finished,95,86,24599,standard,,,Bluff,,,,official,,Mark Sutherland,FALSE,FALSE,TRUE,FALSE,name:1994_sutherland|M
-1994,KC01023,Laidlaw,M,finished,96,87,24604,standard,,,Nightcaps,,,,official,,Graham Laidlaw,FALSE,FALSE,TRUE,FALSE,name:1994_laidlaw|M
-1994,KC01024,Stewart,M,finished,97,88,24613,standard,,,Invercargill,,,,official,,John Stewart,FALSE,FALSE,TRUE,FALSE,name:1994_stewart|M
-1994,KC01025,Graham,M,finished,98,89,24633,standard,,,Dunedin,,,,official,,Richard Graham,FALSE,FALSE,TRUE,FALSE,name:1994_graham|M
-1994,KC01026,Park,M,finished,99,90,24649,standard,,,Mosgiel,,,,official,,Tony Park,FALSE,FALSE,TRUE,FALSE,name:1994_park|M
+1994,KC01248,Richard James,M,finished,89,81,24421,standard,,,Te Anau,,,,official,,Robert James,FALSE,FALSE,TRUE,FALSE,name:1994_james|M
+1994,KC00556,Sally Ogilvie,F,finished,89,9,24421,standard,1954,40,Christchurch,,,,official,,Geoff Ogilvie,FALSE,FALSE,TRUE,FALSE,name:1994_ogilvie|F
+1994,KC01670,James Ure,M,finished,91,82,24438,standard,,,Wyndham,,,,official,,Lawerence Ure,FALSE,FALSE,TRUE,FALSE,name:1994_ure|M
+1994,KC00502,Allan Stowell,M,finished,92,83,24498,standard,1951,43,Lower Hutt,,,,official,,Eric Stowell,FALSE,FALSE,TRUE,FALSE,name:1994_stowell|M
+1994,KC01472,Mark Peters,M,finished,93,84,24539,standard,,,Timaru,,,,official,,Andrew Peters,FALSE,FALSE,TRUE,FALSE,name:1994_peters|M
+1994,KC00789,Jim Hargest,M,finished,94,85,24587,standard,,,Invercargill,,,,official,,Jeff Hargest,FALSE,FALSE,TRUE,FALSE,name:1994_hargest|M
+1994,KC00690,Neil Sutherland,M,finished,95,86,24599,standard,1955,39,Bluff,,,,official,,Mark Sutherland,FALSE,FALSE,TRUE,FALSE,name:1994_sutherland|M
+1994,KC00873,Paul Laidlaw,M,finished,96,87,24604,standard,,,Nightcaps,,,,official,,Graham Laidlaw,FALSE,FALSE,TRUE,FALSE,name:1994_laidlaw|M
+1994,KC01268,Barry Stewart,M,finished,97,88,24613,standard,1954,40,Invercargill,,,,official,,John Stewart,FALSE,FALSE,TRUE,FALSE,name:1994_stewart|M
+1994,KC00351,Timothy Graham,M,finished,98,89,24633,standard,1964,30,Dunedin,,,,official,,Richard Graham,FALSE,FALSE,TRUE,FALSE,name:1994_graham|M
+1994,KC00028,Robert Park,M,finished,99,90,24649,standard,1948,46,Mosgiel,,,,official,,Tony Park,FALSE,FALSE,TRUE,FALSE,name:1994_park|M
 1994,KC01027,Middleton,F,finished,100,10,24714,standard,,,Wyndham,,,,official,,David Middleton,FALSE,FALSE,TRUE,FALSE,name:1994_middleton|F
-1994,KC01028,Burnett,M,finished,101,91,24764,standard,,,Invercargill,,,,official,,Mark Burnett,FALSE,FALSE,TRUE,FALSE,name:1994_burnett|M
+1994,KC00710,David Burnett,M,finished,101,91,24764,standard,,,Invercargill,,,,official,,Mark Burnett,FALSE,FALSE,TRUE,FALSE,name:1994_burnett|M
 1994,KC01029,Jarvis,M,finished,102,92,24828,standard,,,Wellington,,,,official,,Geoff Jarvis,FALSE,FALSE,TRUE,FALSE,name:1994_jarvis|M
 1994,KC01030,Solof,M,finished,103,93,24890,standard,,,Usa,,,,official,,Robert Solof,FALSE,FALSE,TRUE,FALSE,name:1994_solof|M
-1994,KC01031,Henry,M,finished,104,94,24943,standard,,,Masterton,,,,official,,Lawerence Henry,FALSE,FALSE,TRUE,FALSE,name:1994_henry|M
-1994,KC01032,Smith,M,finished,105,95,24945,standard,,,Balclutha,,,,official,,Eric Smith,FALSE,FALSE,TRUE,FALSE,name:1994_smith|M
+1994,KC00341,Tony Henry,M,finished,104,94,24943,standard,1960,34,Masterton,,,,official,,Lawerence Henry,FALSE,FALSE,TRUE,FALSE,name:1994_henry|M
+1994,KC01457,Evan Smith,M,finished,105,95,24945,standard,1962,32,Balclutha,,,,official,,Eric Smith,FALSE,FALSE,TRUE,FALSE,name:1994_smith|M
 1994,KC01033,Dixon,M,finished,106,96,24951,standard,,,Christchurch,,,,official,,Andrew Dixon,FALSE,FALSE,TRUE,FALSE,name:1994_dixon|M
-1994,KC01034,Walsh,M,finished,107,97,24957,standard,,,Dunedin,,,,official,,Jeff Walsh,FALSE,FALSE,TRUE,FALSE,name:1994_walsh|M
-1994,KC01035,Wylie,M,finished,107,97,24957,standard,,,Invercargill,,,,official,,Mark Wylie,FALSE,FALSE,TRUE,FALSE,name:1994_wylie|M
+1994,KC00705,Dean Walsh,M,finished,107,97,24957,standard,,,Dunedin,,,,official,,Jeff Walsh,FALSE,FALSE,TRUE,FALSE,name:1994_walsh|M
+1994,KC00407,Ken Wylie,M,finished,107,97,24957,standard,1950,44,Invercargill,,,,official,,Mark Wylie,FALSE,FALSE,TRUE,FALSE,name:1994_wylie|M
 1994,KC01036,Boyde,M,finished,109,99,24959,standard,,,Taranaki,,,,official,,Graham Boyde,FALSE,FALSE,TRUE,FALSE,name:1994_boyde|M
-1994,KC01037,Sherriff,M,finished,110,100,25041,standard,,,Christchurch,,,,official,,John Sherriff,FALSE,FALSE,TRUE,FALSE,name:1994_sherriff|M
-1994,KC01038,Haszard,M,finished,111,101,25077,standard,,,Christchurch,,,,official,,Richard Haszard,FALSE,FALSE,TRUE,FALSE,name:1994_haszard|M
-1994,KC01039,MacKinnon,M,finished,112,102,25102,standard,,,Christchurch,,,,official,,Tony MacKinnon,FALSE,FALSE,TRUE,FALSE,name:1994_mackinnon|M
-1994,KC01040,Maluschnig,M,finished,112,102,25102,standard,,,Wanaka,,,,official,,David Maluschnig,FALSE,FALSE,TRUE,FALSE,name:1994_maluschnig|M
-1994,KC01041,Stevenson,M,finished,114,104,25152,standard,,,Christchurch,,,,official,,Mark Stevenson,FALSE,FALSE,TRUE,FALSE,name:1994_stevenson|M
-1994,KC01042,Nelmes,M,finished,115,105,25177,standard,,,Gore,,,,official,,Geoff Nelmes,FALSE,FALSE,TRUE,FALSE,name:1994_nelmes|M
-1994,KC01043,Howard,M,finished,116,106,25220,standard,,,Dunedin,,,,official,,Robert Howard,FALSE,FALSE,TRUE,FALSE,name:1994_howard|M
+1994,KC00837,Andrew Sherriff,M,finished,110,100,25041,standard,1967,27,Christchurch,,,,official,,John Sherriff,FALSE,FALSE,TRUE,FALSE,name:1994_sherriff|M
+1994,KC00373,Glenn Haszard,M,finished,111,101,25077,standard,1946,48,Christchurch,,,,official,,Richard Haszard,FALSE,FALSE,TRUE,FALSE,name:1994_haszard|M
+1994,KC01824,Ernie Maluschnig,M,finished,112,102,25102,standard,1959,35,Wanaka,,,,official,,David Maluschnig,FALSE,FALSE,TRUE,FALSE,name:1994_maluschnig|M
+1994,KC00232,Peter MacKinnon,M,finished,112,102,25102,standard,1959,35,Christchurch,,,,official,,Tony MacKinnon,FALSE,FALSE,TRUE,FALSE,name:1994_mackinnon|M
+1994,KC01294,Kim Stevenson,M,finished,114,104,25152,standard,,,Christchurch,,,,official,,Mark Stevenson,FALSE,FALSE,TRUE,FALSE,name:1994_stevenson|M
+1994,KC00593,Mike Nelmes,M,finished,115,105,25177,standard,1960,34,Gore,,,,official,,Geoff Nelmes,FALSE,FALSE,TRUE,FALSE,name:1994_nelmes|M
+1994,KC00260,Mark Howard,M,finished,116,106,25220,standard,1969,25,Dunedin,,,,official,,Robert Howard,FALSE,FALSE,TRUE,FALSE,name:1994_howard|M
 1994,KC01044,Mitchell,M,finished,117,107,25349,standard,,,Christchurch,,,,official,,Lawerence Mitchell,FALSE,FALSE,TRUE,FALSE,name:1994_mitchell|M|2
-1994,KC01045,Strode-Penny,F,finished,118,11,25377,standard,,,Duendin,,,,official,,Eric Strode-Penny,FALSE,FALSE,TRUE,FALSE,name:1994_strode_penny|F
-1994,KC01046,Rossiter,M,finished,119,108,25388,standard,,,Rangiora,,,,official,,Andrew Rossiter,FALSE,FALSE,TRUE,FALSE,name:1994_rossiter|M
+1994,KC01269,Kristina Strode-Penny,F,finished,118,11,25377,standard,1974,20,Duendin,,,,official,,Eric Strode-Penny,FALSE,FALSE,TRUE,FALSE,name:1994_strode_penny|F
+1994,KC00801,Richard Rossiter,M,finished,119,108,25388,standard,,,Rangiora,,,,official,,Andrew Rossiter,FALSE,FALSE,TRUE,FALSE,name:1994_rossiter|M
 1994,KC01047,Brady,M,finished,120,109,25408,standard,,,Te Anau,,,,official,,Jeff Brady,FALSE,FALSE,TRUE,FALSE,name:1994_brady|M
-1994,KC01048,Murray,F,finished,121,12,25453,standard,,,Invercargill,,,,official,,Mark Murray,FALSE,FALSE,TRUE,FALSE,name:1994_murray|F
+1994,KC01283,Andrea Murray,F,finished,121,12,25453,standard,,,Invercargill,,,,official,,Mark Murray,FALSE,FALSE,TRUE,FALSE,name:1994_murray|F
 1994,KC01049,Livingston,F,finished,122,13,25464,standard,,,Queenstown,,,,official,,Graham Livingston,FALSE,FALSE,TRUE,FALSE,name:1994_livingston|F
 1994,KC01050,Haines,F,finished,123,14,25505,standard,,,Hamilton,,,,official,,John Haines,FALSE,FALSE,TRUE,FALSE,name:1994_haines|F
-1994,KC01051,Dilks,M,finished,124,110,25555,standard,,,Christchurch,,,,official,,Richard Dilks,FALSE,FALSE,TRUE,FALSE,name:1994_dilks|M
+1994,KC01324,Peter Dilks,M,finished,124,110,25555,standard,1950,44,Christchurch,,,,official,,Richard Dilks,FALSE,FALSE,TRUE,FALSE,name:1994_dilks|M
 1994,KC01052,Elliott,M,finished,125,111,25580,standard,,,Queenstown,,,,official,,Tony Elliott,FALSE,FALSE,TRUE,FALSE,name:1994_elliott|M
-1994,KC01053,Langmuir,M,finished,126,112,25612,standard,,,Invercargill,,,,official,,David Langmuir,FALSE,FALSE,TRUE,FALSE,name:1994_langmuir|M
-1994,KC01054,Carrell,M,finished,127,113,25620,standard,,,Invercargill,,,,official,,Mark Carrell,FALSE,FALSE,TRUE,FALSE,name:1994_carrell|M
+1994,KC00409,John Langmuir,M,finished,126,112,25612,standard,1956,38,Invercargill,,,,official,,David Langmuir,FALSE,FALSE,TRUE,FALSE,name:1994_langmuir|M
+1994,KC00067,Tony Carrell,M,finished,127,113,25620,standard,1938,56,Invercargill,,,,official,,Mark Carrell,FALSE,FALSE,TRUE,FALSE,name:1994_carrell|M
 1994,KC01055,Stretch,M,finished,128,114,25628,standard,,,Invercargill,,,,official,,Geoff Stretch,FALSE,FALSE,TRUE,FALSE,name:1994_stretch|M|2
-1994,KC01056,Willett,M,finished,129,115,25644,standard,,,Te Anau,,,,official,,Robert Willett,FALSE,FALSE,TRUE,FALSE,name:1994_willett|M
-1994,KC01057,Thorne,F,finished,130,15,25657,standard,,,Te Anau,,,,official,,Lawerence Thorne,FALSE,FALSE,TRUE,FALSE,name:1994_thorne|F
-1994,KC01058,Winder,M,finished,131,116,25666,standard,,,Invercargill,,,,official,,Eric Winder,FALSE,FALSE,TRUE,FALSE,name:1994_winder|M
+1994,KC00059,Ray Willett,M,finished,129,115,25644,standard,1936,58,Te Anau,,,,official,,Robert Willett,FALSE,FALSE,TRUE,FALSE,name:1994_willett|M
+1994,KC00077,Bev Thorne,F,finished,130,15,25657,standard,1959,35,Te Anau,,,,official,,Lawerence Thorne,FALSE,FALSE,TRUE,FALSE,name:1994_thorne|F
+1994,KC01243,Nigel Winder,M,finished,131,116,25666,standard,,,Invercargill,,,,official,,Eric Winder,FALSE,FALSE,TRUE,FALSE,name:1994_winder|M
 1994,KC01059,Dixon,M,finished,132,117,25680,standard,,,Christchurch,,,,official,,Andrew Dixon,FALSE,FALSE,TRUE,FALSE,name:1994_dixon|M|2
 1994,KC01060,Green,M,finished,133,118,25682,standard,,,Invercargill,,,,official,,Jeff Green,FALSE,FALSE,TRUE,FALSE,name:1994_green|M|2
-1994,KC01061,Lee,M,finished,134,119,25822,standard,,,Invercargill,,,,official,,Mark Lee,FALSE,FALSE,TRUE,FALSE,name:1994_lee|M
-1994,KC01062,King,M,finished,135,120,25934,standard,,,Wellington,,,,official,,Graham King,FALSE,FALSE,TRUE,FALSE,name:1994_king|M
+1994,KC00496,Benjamin Lee,M,finished,134,119,25822,standard,1962,32,Invercargill,,,,official,,Mark Lee,FALSE,FALSE,TRUE,FALSE,name:1994_lee|M
+1994,KC01550,David King,M,finished,135,120,25934,standard,,,Wellington,,,,official,,Graham King,FALSE,FALSE,TRUE,FALSE,name:1994_king|M
 1994,KC01063,Facer,M,finished,136,121,25962,standard,,,N S W,,,,official,,John Facer,FALSE,FALSE,TRUE,FALSE,name:1994_facer|M
 1994,KC01064,Smith,M,finished,137,122,25976,standard,,,Christchurch,,,,official,,Richard Smith,FALSE,FALSE,TRUE,FALSE,name:1994_smith|M|2
-1994,KC01065,Owers,F,finished,138,16,26040,standard,,,Christchurch,,,,official,,Tony Owers,FALSE,FALSE,TRUE,FALSE,name:1994_owers|F
+1994,KC00835,Jane Owers,F,finished,138,16,26040,standard,,,Christchurch,,,,official,,Tony Owers,FALSE,FALSE,TRUE,FALSE,name:1994_owers|F
 1994,KC01066,Bowers,M,finished,139,123,26051,standard,,,Christchurch,,,,official,,David Bowers,FALSE,FALSE,TRUE,FALSE,name:1994_bowers|M
-1994,KC01067,Wallace,M,finished,139,123,26051,standard,,,Queenstown,,,,official,,Mark Wallace,FALSE,FALSE,TRUE,FALSE,name:1994_wallace|M
+1994,KC01332,Dardy Wallace,M,finished,139,123,26051,standard,,,Queenstown,,,,official,,Mark Wallace,FALSE,FALSE,TRUE,FALSE,name:1994_wallace|M
 1994,KC01068,Carney,M,finished,141,125,26123,standard,,,Queenstown,,,,official,,Geoff Carney,FALSE,FALSE,TRUE,FALSE,name:1994_carney|M
-1994,KC01069,Daglish,M,finished,142,126,26164,standard,,,Wellington,,,,official,,Robert Daglish,FALSE,FALSE,TRUE,FALSE,name:1994_daglish|M
-1994,KC01070,Fuller,M,finished,143,127,26218,standard,,,Queenstown,,,,official,,Lawerence Fuller,FALSE,FALSE,TRUE,FALSE,name:1994_fuller|M
-1994,KC01071,Archer,M,finished,144,128,26390,standard,,,Invercargill,,,,official,,Eric Archer,FALSE,FALSE,TRUE,FALSE,name:1994_archer|M
+1994,KC00829,Chris Daglish,M,finished,142,126,26164,standard,,,Wellington,,,,official,,Robert Daglish,FALSE,FALSE,TRUE,FALSE,name:1994_daglish|M
+1994,KC01850,Kim Fuller,M,finished,143,127,26218,standard,,,Queenstown,,,,official,,Lawerence Fuller,FALSE,FALSE,TRUE,FALSE,name:1994_fuller|M
+1994,KC01267,John Archer,M,finished,144,128,26390,standard,,,Invercargill,,,,official,,Eric Archer,FALSE,FALSE,TRUE,FALSE,name:1994_archer|M
 1994,KC01072,Grant,M,finished,145,129,26400,standard,,,Christchurch,,,,official,,Andrew Grant,FALSE,FALSE,TRUE,FALSE,name:1994_grant|M
-1994,KC01073,Bashford,M,finished,146,130,26434,standard,,,Tokanui,,,,official,,Jeff Bashford,FALSE,FALSE,TRUE,FALSE,name:1994_bashford|M
-1994,KC01074,Hoffman,M,finished,147,131,26437,standard,,,Invercargill,,,,official,,Mark Hoffman,FALSE,FALSE,TRUE,FALSE,name:1994_hoffman|M
-1994,KC01075,Hand,M,finished,148,132,26444,standard,,,Christchurch,,,,official,,Graham Hand,FALSE,FALSE,TRUE,FALSE,name:1994_hand|M
+1994,KC00093,Michael Bashford,M,finished,146,130,26434,standard,1960,34,Tokanui,,,,official,,Jeff Bashford,FALSE,FALSE,TRUE,FALSE,name:1994_bashford|M
+1994,KC00286,Jerry Hoffman,M,finished,147,131,26437,standard,1950,44,Invercargill,,,,official,,Mark Hoffman,FALSE,FALSE,TRUE,FALSE,name:1994_hoffman|M
+1994,KC00571,Charlie Hand,M,finished,148,132,26444,standard,1962,32,Christchurch,,,,official,,Graham Hand,FALSE,FALSE,TRUE,FALSE,name:1994_hand|M
 1994,KC01076,Harrison,M,finished,149,133,26485,standard,,,Te Anau,,,,official,,John Harrison,FALSE,FALSE,TRUE,FALSE,name:1994_harrison|M
-1994,KC01077,Kerr,M,finished,150,134,26489,standard,,,Dunedin,,,,official,,Richard Kerr,FALSE,FALSE,TRUE,FALSE,name:1994_kerr|M
-1994,KC01078,McCallum,M,finished,151,135,26506,standard,,,Invercargill,,,,official,,Tony McCallum,FALSE,FALSE,TRUE,FALSE,name:1994_mccallum|M|2
-1994,KC01079,Kilner,M,finished,152,136,26557,standard,,,Dunedin,,,,official,,David Kilner,FALSE,FALSE,TRUE,FALSE,name:1994_kilner|M
-1994,KC01080,Reid,M,finished,153,137,26566,standard,,,Dunedin,,,,official,,Mark Reid,FALSE,FALSE,TRUE,FALSE,name:1994_reid|M
-1994,KC01081,Davies,M,finished,154,138,26579,standard,,,Christchurch,,,,official,,Geoff Davies,FALSE,FALSE,TRUE,FALSE,name:1994_davies|M
+1994,KC00399,Alan Kerr,M,finished,150,134,26489,standard,1942,52,Dunedin,,,,official,,Richard Kerr,FALSE,FALSE,TRUE,FALSE,name:1994_kerr|M
+1994,KC01280,Craig McCallum,M,finished,151,135,26506,standard,,,Invercargill,,,,official,,Tony McCallum,FALSE,FALSE,TRUE,FALSE,name:1994_mccallum|M|2
+1994,KC00730,Tony Kilner,M,finished,152,136,26557,standard,,,Dunedin,,,,official,,David Kilner,FALSE,FALSE,TRUE,FALSE,name:1994_kilner|M
+1994,KC00792,Mike Reid,M,finished,153,137,26566,standard,,,Dunedin,,,,official,,Mark Reid,FALSE,FALSE,TRUE,FALSE,name:1994_reid|M
+1994,KC00530,Brent Davies,M,finished,154,138,26579,standard,1954,40,Christchurch,,,,official,,Geoff Davies,FALSE,FALSE,TRUE,FALSE,name:1994_davies|M
 1994,KC01082,McQuarrie,M,finished,155,139,26630,standard,,,Auckland,,,,official,,Robert McQuarrie,FALSE,FALSE,TRUE,FALSE,name:1994_mcquarrie|M
-1994,KC01083,Cundall,M,finished,156,140,26687,standard,,,Christchurch,,,,official,,Lawerence Cundall,FALSE,FALSE,TRUE,FALSE,name:1994_cundall|M
+1994,KC00867,Chris Cundall,M,finished,156,140,26687,standard,,,Christchurch,,,,official,,Lawerence Cundall,FALSE,FALSE,TRUE,FALSE,name:1994_cundall|M
 1994,KC01084,McCraw,M,finished,157,141,26701,standard,,,Christchurch,,,,official,,Eric McCraw,FALSE,FALSE,TRUE,FALSE,name:1994_mccraw|M
-1994,KC01085,Tilby,M,finished,157,141,26701,standard,,,Nelson,,,,official,,Andrew Tilby,FALSE,FALSE,TRUE,FALSE,name:1994_tilby|M
+1994,KC01316,Steve Tilby,M,finished,157,141,26701,standard,,,Nelson,,,,official,,Andrew Tilby,FALSE,FALSE,TRUE,FALSE,name:1994_tilby|M
 1994,KC01086,Howe,M,finished,159,143,26709,standard,,,Wyndham,,,,official,,Jeff Howe,FALSE,FALSE,TRUE,FALSE,name:1994_howe|M
-1994,KC01087,Stow,M,finished,160,144,26964,standard,,,Christchurch,,,,official,,Mark Stow,FALSE,FALSE,TRUE,FALSE,name:1994_stow|M
-1994,KC01088,Strachan,M,finished,161,145,26996,standard,,,Taranaki,,,,official,,Graham Strachan,FALSE,FALSE,TRUE,FALSE,name:1994_strachan|M
+1994,KC00199,Alan Stow,M,finished,160,144,26964,standard,1954,40,Christchurch,,,,official,,Mark Stow,FALSE,FALSE,TRUE,FALSE,name:1994_stow|M
+1994,KC00841,Ian Strachan,M,finished,161,145,26996,standard,,,Taranaki,,,,official,,Graham Strachan,FALSE,FALSE,TRUE,FALSE,name:1994_strachan|M
 1994,KC01089,Ramsay,M,finished,162,146,27120,standard,,,Gore,,,,official,,John Ramsay,FALSE,FALSE,TRUE,FALSE,name:1994_ramsay|M
-1994,KC01090,Dutton,M,finished,163,147,27139,standard,,,Mosgiel,,,,official,,Richard Dutton,FALSE,FALSE,TRUE,FALSE,name:1994_dutton|M
-1994,KC01091,Sutherland,M,finished,164,148,27162,standard,,,Dunedin,,,,official,,Tony Sutherland,FALSE,FALSE,TRUE,FALSE,name:1994_sutherland|M|2
+1994,KC00724,Dick Dutton,M,finished,163,147,27139,standard,,,Mosgiel,,,,official,,Richard Dutton,FALSE,FALSE,TRUE,FALSE,name:1994_dutton|M
+1994,KC01291,Allan Sutherland,M,finished,164,148,27162,standard,,,Dunedin,,,,official,,Tony Sutherland,FALSE,FALSE,TRUE,FALSE,name:1994_sutherland|M|2
 1994,KC01092,Frederickson,M,finished,165,149,27206,standard,,,Invercargill,,,,official,,David Frederickson,FALSE,FALSE,TRUE,FALSE,name:1994_frederickson|M
 1994,KC01093,Terry,M,finished,166,150,27254,standard,,,Christchurch,,,,official,,Mark Terry,FALSE,FALSE,TRUE,FALSE,name:1994_terry|M
 1994,KC01094,Caesar,M,finished,167,151,27321,standard,,,Christchurch,,,,official,,Geoff Caesar,FALSE,FALSE,TRUE,FALSE,name:1994_caesar|M
-1994,KC01095,Roy,F,finished,168,17,27430,standard,,,Gore,,,,official,,Robert Roy,FALSE,FALSE,TRUE,FALSE,name:1994_roy|F
+1994,KC00536,Sue Roy,F,finished,168,17,27430,standard,1952,42,Gore,,,,official,,Robert Roy,FALSE,FALSE,TRUE,FALSE,name:1994_roy|F
 1994,KC01096,Foster,M,finished,169,152,27451,standard,,,Rotorua,,,,official,,Lawerence Foster,FALSE,FALSE,TRUE,FALSE,name:1994_foster|M
-1994,KC01097,Watson,M,finished,170,153,27464,standard,,,Christchurch,,,,official,,Eric Watson,FALSE,FALSE,TRUE,FALSE,name:1994_watson|M
+1994,KC00675,Murray Watson,M,finished,170,153,27464,standard,,,Christchurch,,,,official,,Eric Watson,FALSE,FALSE,TRUE,FALSE,name:1994_watson|M
 1994,KC01098,Kennedy,F,finished,171,18,27469,standard,,,Dunedin,,,,official,,Andrew Kennedy,FALSE,FALSE,TRUE,FALSE,name:1994_kennedy|F
-1994,KC01099,Dixon-Grant,F,finished,172,19,27479,standard,,,Outram,,,,official,,Mark Dixon-Grant,FALSE,FALSE,TRUE,FALSE,name:1994_dixon_grant|F
-1994,KC01100,Dunne,M,finished,172,154,27479,standard,,,Invercargill,,,,official,,Jeff Dunne,FALSE,FALSE,TRUE,FALSE,name:1994_dunne|M
+1994,KC00723,Barbara Dixon-Grant,F,finished,172,19,27479,standard,,,Outram,,,,official,,Mark Dixon-Grant,FALSE,FALSE,TRUE,FALSE,name:1994_dixon_grant|F
+1994,KC00100,Peter Dunne,M,finished,172,154,27479,standard,1955,39,Invercargill,,,,official,,Jeff Dunne,FALSE,FALSE,TRUE,FALSE,name:1994_dunne|M
 1994,KC01101,Curtiss,M,finished,174,155,27545,standard,,,Te Anau,,,,official,,Graham Curtiss,FALSE,FALSE,TRUE,FALSE,name:1994_curtiss|M
 1994,KC01102,Willamson,F,finished,175,20,27603,standard,,,Christchurch,,,,official,,John Willamson,FALSE,FALSE,TRUE,FALSE,name:1994_willamson|F
-1994,KC01103,Kirk-Anderson,M,finished,176,156,27648,standard,,,Christchurch,,,,official,,Richard Kirk-Anderson,FALSE,FALSE,TRUE,FALSE,name:1994_kirk_anderson|M
+1994,KC00394,John Kirk-Anderson,M,finished,176,156,27648,standard,1964,30,Christchurch,,,,official,,Richard Kirk-Anderson,FALSE,FALSE,TRUE,FALSE,name:1994_kirk_anderson|M
 1994,KC01104,Martin,M,finished,177,157,27725,standard,,,Rangiora,,,,official,,Tony Martin,FALSE,FALSE,TRUE,FALSE,name:1994_martin|M
-1994,KC01105,Reid,M,finished,178,158,27742,standard,,,Greymouth,,,,official,,Alan Reid,FALSE,FALSE,TRUE,FALSE,name:1994_reid|M|2
-1994,KC01106,Alloway,F,finished,179,21,27762,standard,,,Christchurch,,,,official,,Mark Alloway,FALSE,FALSE,TRUE,FALSE,name:1994_alloway|F
+1994,KC00056,Alan Reid,M,finished,178,158,27742,standard,1952,42,Greymouth,,,,official,,Alan Reid,FALSE,FALSE,TRUE,FALSE,name:1994_reid|M|2
+1994,KC01298,Jane Alloway,F,finished,179,21,27762,standard,,,Christchurch,,,,official,,Mark Alloway,FALSE,FALSE,TRUE,FALSE,name:1994_alloway|F
 1994,KC01107,O'Neill,M,finished,180,159,27776,standard,,,Invercargill,,,,official,,Geoff O'Neill,FALSE,FALSE,TRUE,FALSE,name:1994_oneill|M
+1994,KC00401,John Murray,M,finished,181,160,27798,standard,1966,28,Mosgiel,,,,official,,Lawerence Murray,FALSE,FALSE,TRUE,FALSE,name:1994_murray|M|2
 1994,KC01108,Murray,M,finished,181,160,27798,standard,,,Auckland,,,,official,,Robert Murray,FALSE,FALSE,TRUE,FALSE,name:1994_murray|M
-1994,KC01109,Murray,M,finished,181,160,27798,standard,,,Mosgiel,,,,official,,Lawerence Murray,FALSE,FALSE,TRUE,FALSE,name:1994_murray|M|2
-1994,KC01110,Douglas,M,finished,183,162,27824,standard,,,Queenstown,,,,official,,Eric Douglas,FALSE,FALSE,TRUE,FALSE,name:1994_douglas|M
+1994,KC01309,Mark Douglas,M,finished,183,162,27824,standard,1950,44,Queenstown,,,,official,,Eric Douglas,FALSE,FALSE,TRUE,FALSE,name:1994_douglas|M
 1994,KC01111,Dawson,M,finished,184,163,27840,standard,,,Invercargill,,,,official,,Andrew Dawson,FALSE,FALSE,TRUE,FALSE,name:1994_dawson|M
 1994,KC01112,Lowden,M,finished,185,164,27888,standard,,,Christchurch,,,,official,,Jeff Lowden,FALSE,FALSE,TRUE,FALSE,name:1994_lowden|M
-1994,KC01113,Tomlins,M,finished,186,165,27906,standard,,,Invercargill,,,,official,,Mark Tomlins,FALSE,FALSE,TRUE,FALSE,name:1994_tomlins|M
-1994,KC01114,Warr,M,finished,187,166,27973,standard,,,Christchurch,,,,official,,Graham Warr,FALSE,FALSE,TRUE,FALSE,name:1994_warr|M
-1994,KC01115,McDermott,F,finished,188,22,28077,standard,,,Dunedin,,,,official,,John McDermott,FALSE,FALSE,TRUE,FALSE,name:1994_mcdermott|F
-1994,KC01116,Connor,F,finished,189,23,28138,standard,,,Dunedin,,,,official,,Richard Connor,FALSE,FALSE,TRUE,FALSE,name:1994_connor|F
+1994,KC00858,Neville Tomlins,M,finished,186,165,27906,standard,1961,33,Invercargill,,,,official,,Mark Tomlins,FALSE,FALSE,TRUE,FALSE,name:1994_tomlins|M
+1994,KC00435,Trevor Warr,M,finished,187,166,27973,standard,1951,43,Christchurch,,,,official,,Graham Warr,FALSE,FALSE,TRUE,FALSE,name:1994_warr|M
+1994,KC00856,Cushla McDermott,F,finished,188,22,28077,standard,,,Dunedin,,,,official,,John McDermott,FALSE,FALSE,TRUE,FALSE,name:1994_mcdermott|F
+1994,KC00868,Marie Connor,F,finished,189,23,28138,standard,,,Dunedin,,,,official,,Richard Connor,FALSE,FALSE,TRUE,FALSE,name:1994_connor|F
 1994,KC01117,Ford,M,finished,190,167,28154,standard,,,Dunedin,,,,official,,Tony Ford,FALSE,FALSE,TRUE,FALSE,name:1994_ford|M
 1994,KC01118,Campbell,F,finished,191,24,28188,standard,,,Christchurch,,,,official,,David Campbell,FALSE,FALSE,TRUE,FALSE,name:1994_campbell|F
 1994,KC01119,Mackinnon,F,finished,191,24,28188,standard,,,Christchurch,,,,official,,Mark Mackinnon,FALSE,FALSE,TRUE,FALSE,name:1994_mackinnon|F
-1994,KC01120,Crean,M,finished,193,168,28233,standard,,,Invercargill,,,,official,,Richard Crean,FALSE,FALSE,TRUE,FALSE,name:1994_crean|M
 1994,KC01121,Doak,M,finished,193,168,28233,standard,,,Invercargill,,,,official,,Geoff Doak,FALSE,FALSE,TRUE,FALSE,name:1994_doak|M
-1994,KC01122,Bettridge,M,finished,195,170,28236,standard,,,Christchurch,,,,official,,Lawerence Bettridge,FALSE,FALSE,TRUE,FALSE,name:1994_bettridge|M
+1994,KC01347,Richard Crean,M,finished,193,168,28233,standard,1962,32,Invercargill,,,,official,,Richard Crean,FALSE,FALSE,TRUE,FALSE,name:1994_crean|M
+1994,KC01346,Robert Bettridge,M,finished,195,170,28236,standard,,,Christchurch,,,,official,,Lawerence Bettridge,FALSE,FALSE,TRUE,FALSE,name:1994_bettridge|M
 1994,KC01123,Thomas,M,finished,196,171,28248,standard,,,Wanaka,,,,official,,Eric Thomas,FALSE,FALSE,TRUE,FALSE,name:1994_thomas|M|2
-1994,KC01124,Petty,M,finished,197,172,28294,standard,,,Christchurch,,,,official,,Andrew Petty,FALSE,FALSE,TRUE,FALSE,name:1994_petty|M
-1994,KC01125,Lane,F,finished,198,26,28316,standard,,,Dunedin,,,,official,,Jeff Lane,FALSE,FALSE,TRUE,FALSE,name:1994_lane|F
-1994,KC01126,Hayes,M,finished,199,173,28445,standard,,,Christchurch,,,,official,,Mark Hayes,FALSE,FALSE,TRUE,FALSE,name:1994_hayes|M
-1994,KC01127,Skelton,F,finished,200,27,28465,standard,,,Rotorua,,,,official,,Graham Skelton,FALSE,FALSE,TRUE,FALSE,name:1994_skelton|F
+1994,KC00848,Stephen Petty,M,finished,197,172,28294,standard,1949,45,Christchurch,,,,official,,Andrew Petty,FALSE,FALSE,TRUE,FALSE,name:1994_petty|M
+1994,KC00881,Theresa Lane,F,finished,198,26,28316,standard,,,Dunedin,,,,official,,Jeff Lane,FALSE,FALSE,TRUE,FALSE,name:1994_lane|F
+1994,KC00388,John Hayes,M,finished,199,173,28445,standard,1961,33,Christchurch,,,,official,,Mark Hayes,FALSE,FALSE,TRUE,FALSE,name:1994_hayes|M
+1994,KC01595,Robyn Skelton,F,finished,200,27,28465,standard,,,Rotorua,,,,official,,Graham Skelton,FALSE,FALSE,TRUE,FALSE,name:1994_skelton|F
 1994,KC01128,Johns,M,finished,201,174,28471,standard,,,Christchurch,,,,official,,John Johns,FALSE,FALSE,TRUE,FALSE,name:1994_johns|M
-1994,KC01129,Gullick,M,finished,202,175,28489,standard,,,Invercargill,,,,official,,Richard Gullick,FALSE,FALSE,TRUE,FALSE,name:1994_gullick|M
-1994,KC01130,Vliestra,F,finished,203,28,28522,standard,,,Cromwell,,,,official,,Tony Vliestra,FALSE,FALSE,TRUE,FALSE,name:1994_vliestra|F
+1994,KC00584,John Gullick,M,finished,202,175,28489,standard,1958,36,Invercargill,,,,official,,Richard Gullick,FALSE,FALSE,TRUE,FALSE,name:1994_gullick|M
+1994,KC00874,Pauline Vliestra,F,finished,203,28,28522,standard,,,Cromwell,,,,official,,Tony Vliestra,FALSE,FALSE,TRUE,FALSE,name:1994_vliestra|F
 1994,KC01131,Olds,M,finished,204,176,28524,standard,,,Dunedin,,,,official,,David Olds,FALSE,FALSE,TRUE,FALSE,name:1994_olds|M
-1994,KC01132,Healing,F,finished,205,29,28564,standard,,,Christchurch,,,,official,,Mark Healing,FALSE,FALSE,TRUE,FALSE,name:1994_healing|F
+1994,KC00377,Claire Healing,F,finished,205,29,28564,standard,1967,27,Christchurch,,,,official,,Mark Healing,FALSE,FALSE,TRUE,FALSE,name:1994_healing|F
 1994,KC01133,Wood,F,finished,206,30,28565,standard,,,Gisborne,,,,official,,Geoff Wood,FALSE,FALSE,TRUE,FALSE,name:1994_wood|F
 1994,KC01134,Pooley,M,finished,207,177,28594,standard,,,Cromwell,,,,official,,Robert Pooley,FALSE,FALSE,TRUE,FALSE,name:1994_pooley|M
-1994,KC01135,Miller,M,finished,208,178,28601,standard,,,Waikaia,,,,official,,Lawerence Miller,FALSE,FALSE,TRUE,FALSE,name:1994_miller|M
-1994,KC01136,Wyeth,M,finished,209,179,28658,standard,,,Dunedin,,,,official,,Eric Wyeth,FALSE,FALSE,TRUE,FALSE,name:1994_wyeth|M
+1994,KC00865,Horace Miller,M,finished,208,178,28601,standard,,,Waikaia,,,,official,,Lawerence Miller,FALSE,FALSE,TRUE,FALSE,name:1994_miller|M
+1994,KC00870,Fraser Wyeth,M,finished,209,179,28658,standard,,,Dunedin,,,,official,,Eric Wyeth,FALSE,FALSE,TRUE,FALSE,name:1994_wyeth|M
 1994,KC01137,Wilden,M,finished,210,180,28885,standard,,,Dunedin,,,,official,,Andrew Wilden,FALSE,FALSE,TRUE,FALSE,name:1994_wilden|M
-1994,KC01138,Bloomfield,M,finished,211,181,28952,standard,,,Te Anau,,,,official,,Bryan Bloomfield,FALSE,FALSE,TRUE,FALSE,name:1994_bloomfield|M
-1994,KC01139,Hikawai,M,finished,212,182,28971,standard,,,Invercargill,,,,official,,Mark Hikawai,FALSE,FALSE,TRUE,FALSE,name:1994_hikawai|M
-1994,KC01140,Greenslade,F,finished,213,31,28998,standard,,,Christchurch,,,,official,,Graham Greenslade,FALSE,FALSE,TRUE,FALSE,name:1994_greenslade|F
-1994,KC01141,McMillan,F,finished,214,32,29023,standard,,,Cromwell,,,,official,,John McMillan,FALSE,FALSE,TRUE,FALSE,name:1994_mcmillan|F
-1994,KC01142,Chambers,M,finished,215,183,29287,standard,,,Christchurch,,,,official,,Richard Chambers,FALSE,FALSE,TRUE,FALSE,name:1994_chambers|M
-1994,KC01143,Edyvean,F,finished,216,33,29306,standard,,,Christchurch,,,,official,,Tony Edyvean,FALSE,FALSE,TRUE,FALSE,name:1994_edyvean|F
-1994,KC01144,Wilson,M,finished,217,184,29318,standard,,,Dunedin,,,,official,,David Wilson,FALSE,FALSE,TRUE,FALSE,name:1994_wilson|M
-1994,KC01145,Wales,F,finished,218,34,29352,standard,,,Te Anau,,,,official,,Mark Wales,FALSE,FALSE,TRUE,FALSE,name:1994_wales|F
-1994,KC01146,Kagan,F,finished,219,35,29369,standard,,,Cromwell,,,,official,,Geoff Kagan,FALSE,FALSE,TRUE,FALSE,name:1994_kagan|F
+1994,KC01359,Bryan Bloomfield,M,finished,211,181,28952,standard,,,Te Anau,,,,official,,Bryan Bloomfield,FALSE,FALSE,TRUE,FALSE,name:1994_bloomfield|M
+1994,KC00599,Manu Hikawai,M,finished,212,182,28971,standard,1964,30,Invercargill,,,,official,,Mark Hikawai,FALSE,FALSE,TRUE,FALSE,name:1994_hikawai|M
+1994,KC00610,Pamela Greenslade,F,finished,213,31,28998,standard,1945,49,Christchurch,,,,official,,Graham Greenslade,FALSE,FALSE,TRUE,FALSE,name:1994_greenslade|F
+1994,KC00757,Margaret McMillan,F,finished,214,32,29023,standard,1957,37,Cromwell,,,,official,,John McMillan,FALSE,FALSE,TRUE,FALSE,name:1994_mcmillan|F
+1994,KC01383,Dave Chambers,M,finished,215,183,29287,standard,,,Christchurch,,,,official,,Richard Chambers,FALSE,FALSE,TRUE,FALSE,name:1994_chambers|M
+1994,KC01367,Rosemarie Edyvean,F,finished,216,33,29306,standard,,,Christchurch,,,,official,,Tony Edyvean,FALSE,FALSE,TRUE,FALSE,name:1994_edyvean|F
+1994,KC00421,John Wilson,M,finished,217,184,29318,standard,1948,46,Dunedin,,,,official,,David Wilson,FALSE,FALSE,TRUE,FALSE,name:1994_wilson|M
+1994,KC00906,Susan Wales,F,finished,218,34,29352,standard,,,Te Anau,,,,official,,Mark Wales,FALSE,FALSE,TRUE,FALSE,name:1994_wales|F
+1994,KC00763,Jude Kagan,F,finished,219,35,29369,standard,,,Cromwell,,,,official,,Geoff Kagan,FALSE,FALSE,TRUE,FALSE,name:1994_kagan|F
 1994,KC01147,Duncan,M,finished,220,185,29389,standard,,,Australia,,,,official,,Robert Duncan,FALSE,FALSE,TRUE,FALSE,name:1994_duncan|M
+1994,KC01448,Craig Duncan,M,finished,221,186,29390,standard,,,Wellington,,,,official,,Eric Duncan,FALSE,FALSE,TRUE,FALSE,name:1994_duncan|M|3
 1994,KC01148,Duncan,M,finished,221,186,29390,standard,,,Dunedin,,,,official,,Lawerence Duncan,FALSE,FALSE,TRUE,FALSE,name:1994_duncan|M|2
-1994,KC01149,Duncan,M,finished,221,186,29390,standard,,,Wellington,,,,official,,Eric Duncan,FALSE,FALSE,TRUE,FALSE,name:1994_duncan|M|3
-1994,KC01150,Palmer,M,finished,223,188,29396,standard,,,Christchurch,,,,official,,Andrew Palmer,FALSE,FALSE,TRUE,FALSE,name:1994_palmer|M
+1994,KC01306,Alan Palmer,M,finished,223,188,29396,standard,,,Christchurch,,,,official,,Andrew Palmer,FALSE,FALSE,TRUE,FALSE,name:1994_palmer|M
 1994,KC01151,Calder,M,finished,224,189,29488,standard,,,Arrowtown,,,,official,,Jeff Calder,FALSE,FALSE,TRUE,FALSE,name:1994_calder|M
-1994,KC01152,Leith,M,finished,225,190,29597,standard,,,Invercargill,,,,official,,Mark Leith,FALSE,FALSE,TRUE,FALSE,name:1994_leith|M
+1994,KC00128,Peter Leith,M,finished,225,190,29597,standard,1958,36,Invercargill,,,,official,,Mark Leith,FALSE,FALSE,TRUE,FALSE,name:1994_leith|M
 1994,KC01153,Lord,M,finished,226,191,30003,standard,,,Queenstown,,,,official,,Graham Lord,FALSE,FALSE,TRUE,FALSE,name:1994_lord|M
-1994,KC01154,Ritchie,M,finished,226,191,30003,standard,,,Queenstown,,,,official,,John Ritchie,FALSE,FALSE,TRUE,FALSE,name:1994_ritchie|M
-1994,KC01155,Lewsley,F,finished,228,36,30093,standard,,,Te Anau,,,,official,,Richard Lewsley,FALSE,FALSE,TRUE,FALSE,name:1994_lewsley|F
-1994,KC01156,Murray,M,finished,229,193,30102,standard,,,Twizel,,,,official,,Tony Murray,FALSE,FALSE,TRUE,FALSE,name:1994_murray|M|3
-1994,KC01157,Hulston,M,finished,230,194,30148,standard,,,Christchurch,,,,official,,David Hulston,FALSE,FALSE,TRUE,FALSE,name:1994_hulston|M
-1994,KC01158,Callander,M,finished,231,195,30198,standard,,,Invercargill,,,,official,,Mark Callander,FALSE,FALSE,TRUE,FALSE,name:1994_callander|M
+1994,KC01454,Peter Ritchie,M,finished,226,191,30003,standard,,,Queenstown,,,,official,,John Ritchie,FALSE,FALSE,TRUE,FALSE,name:1994_ritchie|M
+1994,KC00533,Cathy Lewsley,F,finished,228,36,30093,standard,1963,31,Te Anau,,,,official,,Richard Lewsley,FALSE,FALSE,TRUE,FALSE,name:1994_lewsley|F
+1994,KC00892,Dave Murray,M,finished,229,193,30102,standard,,,Twizel,,,,official,,Tony Murray,FALSE,FALSE,TRUE,FALSE,name:1994_murray|M|3
+1994,KC00750,David Hulston,M,finished,230,194,30148,standard,,,Christchurch,,,,official,,David Hulston,FALSE,FALSE,TRUE,FALSE,name:1994_hulston|M
+1994,KC00882,Andrew Callander,M,finished,231,195,30198,standard,,,Invercargill,,,,official,,Mark Callander,FALSE,FALSE,TRUE,FALSE,name:1994_callander|M
 1994,KC01159,Kane,M,finished,232,196,30224,standard,,,Christchurch,,,,official,,Geoff Kane,FALSE,FALSE,TRUE,FALSE,name:1994_kane|M
 1994,KC01160,Elliott,F,finished,233,37,30247,standard,,,Lyttelton,,,,official,,Robert Elliott,FALSE,FALSE,TRUE,FALSE,name:1994_elliott|F
-1994,KC01161,Ellis,M,finished,234,197,30253,standard,,,Dunedin,,,,official,,Lawerence Ellis,FALSE,FALSE,TRUE,FALSE,name:1994_ellis|M
+1994,KC01385,Barry Ellis,M,finished,234,197,30253,standard,,,Dunedin,,,,official,,Lawerence Ellis,FALSE,FALSE,TRUE,FALSE,name:1994_ellis|M
 1994,KC01162,Presbury,M,finished,234,197,30253,standard,,,Invercargill,,,,official,,Eric Presbury,FALSE,FALSE,TRUE,FALSE,name:1994_presbury|M
-1994,KC01163,Bolton,M,finished,236,199,30279,standard,,,Twizel,,,,official,,Andrew Bolton,FALSE,FALSE,TRUE,FALSE,name:1994_bolton|M
-1994,KC01164,Stuart,M,finished,237,200,30387,standard,,,Auckland,,,,official,,Jeff Stuart,FALSE,FALSE,TRUE,FALSE,name:1994_stuart|M
-1994,KC01165,Wood,M,finished,237,200,30387,standard,,,Dunedin,,,,official,,Mark Wood,FALSE,FALSE,TRUE,FALSE,name:1994_wood|M
-1994,KC01166,Kerse,M,finished,239,202,30455,standard,,,Dunedin,,,,official,,Graham Kerse,FALSE,FALSE,TRUE,FALSE,name:1994_kerse|M
+1994,KC01341,Neil Bolton,M,finished,236,199,30279,standard,,,Twizel,,,,official,,Andrew Bolton,FALSE,FALSE,TRUE,FALSE,name:1994_bolton|M
+1994,KC00608,Graham Stuart,M,finished,237,200,30387,standard,1957,37,Auckland,,,,official,,Jeff Stuart,FALSE,FALSE,TRUE,FALSE,name:1994_stuart|M
+1994,KC01350,John Wood,M,finished,237,200,30387,standard,1956,38,Dunedin,,,,official,,Mark Wood,FALSE,FALSE,TRUE,FALSE,name:1994_wood|M
+1994,KC00248,Jim Kerse,M,finished,239,202,30455,standard,1948,46,Dunedin,,,,official,,Graham Kerse,FALSE,FALSE,TRUE,FALSE,name:1994_kerse|M
 1994,KC01167,Petterson,M,finished,240,203,30543,standard,,,Christchurch,,,,official,,John Petterson,FALSE,FALSE,TRUE,FALSE,name:1994_petterson|M
 1994,KC01168,Roy,M,finished,241,204,30554,standard,,,Mosgiel,,,,official,,Richard Roy,FALSE,FALSE,TRUE,FALSE,name:1994_roy|M
-1994,KC01169,Walsh,F,finished,242,38,30723,standard,,,Christchurch,,,,official,,Tony Walsh,FALSE,FALSE,TRUE,FALSE,name:1994_walsh|F
+1994,KC01816,Gaylene Walsh,F,finished,242,38,30723,standard,,,Christchurch,,,,official,,Tony Walsh,FALSE,FALSE,TRUE,FALSE,name:1994_walsh|F
 1994,KC01170,Rice,M,finished,243,205,30771,standard,,,Auckland,,,,official,,David Rice,FALSE,FALSE,TRUE,FALSE,name:1994_rice|M
-1994,KC01171,Butel,F,finished,244,39,30785,standard,,,Cromwell,,,,official,,Mark Butel,FALSE,FALSE,TRUE,FALSE,name:1994_butel|F
+1994,KC00919,Joanne Butel,F,finished,244,39,30785,standard,,,Cromwell,,,,official,,Mark Butel,FALSE,FALSE,TRUE,FALSE,name:1994_butel|F
 1994,KC01172,Gray,M,finished,245,206,30840,standard,,,Dunedin,,,,official,,Geoff Gray,FALSE,FALSE,TRUE,FALSE,name:1994_gray|M
-1994,KC01173,Winder,M,finished,246,207,30920,standard,,,Christchurch,,,,official,,Robert Winder,FALSE,FALSE,TRUE,FALSE,name:1994_winder|M|2
+1994,KC00565,Mark Winder,M,finished,246,207,30920,standard,1953,41,Christchurch,,,,official,,Robert Winder,FALSE,FALSE,TRUE,FALSE,name:1994_winder|M|2
 1994,KC01174,Calder,M,finished,247,208,30987,standard,,,Queenstown,,,,official,,Eric Calder,FALSE,FALSE,TRUE,FALSE,name:1994_calder|M|2
-1994,KC01175,Sutherland,M,finished,247,208,30987,standard,,,Invercargill,,,,official,,Lawerence Sutherland,FALSE,FALSE,TRUE,FALSE,name:1994_sutherland|M|3
+1994,KC00582,David Sutherland,M,finished,247,208,30987,standard,1958,36,Invercargill,,,,official,,Lawerence Sutherland,FALSE,FALSE,TRUE,FALSE,name:1994_sutherland|M|3
 1994,KC01176,Wolfe,F,finished,249,40,31077,standard,,,Christchurch,,,,official,,Andrew Wolfe,FALSE,FALSE,TRUE,FALSE,name:1994_wolfe|F
-1994,KC01177,Sharrock,M,finished,250,210,31125,standard,,,Wyndham,,,,official,,Jeff Sharrock,FALSE,FALSE,TRUE,FALSE,name:1994_sharrock|M
+1994,KC00311,Victor Sharrock,M,finished,250,210,31125,standard,1953,41,Wyndham,,,,official,,Jeff Sharrock,FALSE,FALSE,TRUE,FALSE,name:1994_sharrock|M
 1994,KC01178,Christensen,M,finished,251,211,31140,standard,,,Auckland,,,,official,,Mark Christensen,FALSE,FALSE,TRUE,FALSE,name:1994_christensen|M
 1994,KC01179,Chesney,M,finished,252,212,31159,standard,,,Invercargill,,,,official,,Graham Chesney,FALSE,FALSE,TRUE,FALSE,name:1994_chesney|M
 1994,KC01180,Butt,M,finished,253,213,31160,standard,,,Invercargill,,,,official,,John Butt,FALSE,FALSE,TRUE,FALSE,name:1994_butt|M
-1994,KC01181,Mooij,M,finished,254,214,31178,standard,,,Invercargill,,,,official,,Richard Mooij,FALSE,FALSE,TRUE,FALSE,name:1994_mooij|M
-1994,KC01182,Cundall,F,finished,255,41,31239,standard,,,Christchurch,,,,official,,Tony Cundall,FALSE,FALSE,TRUE,FALSE,name:1994_cundall|F
-1994,KC01183,Leckie,M,finished,255,215,31239,standard,,,Christchurch,,,,official,,David Leckie,FALSE,FALSE,TRUE,FALSE,name:1994_leckie|M
-1994,KC01184,MacKenzie,M,finished,257,216,31369,standard,,,Dunedin,,,,official,,Mark MacKenzie,FALSE,FALSE,TRUE,FALSE,name:1994_mackenzie|M
-1994,KC01185,Turnbull,M,finished,258,217,31463,standard,,,Invercargill,,,,official,,Geoff Turnbull,FALSE,FALSE,TRUE,FALSE,name:1994_turnbull|M
+1994,KC01364,John Mooij,M,finished,254,214,31178,standard,,,Invercargill,,,,official,,Richard Mooij,FALSE,FALSE,TRUE,FALSE,name:1994_mooij|M
+1994,KC00893,Cheri Cundall,F,finished,255,41,31239,standard,,,Christchurch,,,,official,,Tony Cundall,FALSE,FALSE,TRUE,FALSE,name:1994_cundall|F
+1994,KC00752,Jim Leckie,M,finished,255,215,31239,standard,,,Christchurch,,,,official,,David Leckie,FALSE,FALSE,TRUE,FALSE,name:1994_leckie|M
+1994,KC01374,Dene MacKenzie,M,finished,257,216,31369,standard,,,Dunedin,,,,official,,Mark MacKenzie,FALSE,FALSE,TRUE,FALSE,name:1994_mackenzie|M
+1994,KC00066,Derek Turnbull,M,finished,258,217,31463,standard,1926,68,Invercargill,,,,official,,Geoff Turnbull,FALSE,FALSE,TRUE,FALSE,name:1994_turnbull|M
 1994,KC01186,White,F,finished,259,42,31485,standard,,,Timaru,,,,official,,Robert White,FALSE,FALSE,TRUE,FALSE,name:1994_white|F
-1994,KC01187,McKenzie,M,finished,260,218,31659,standard,,,Riverton,,,,official,,Lawerence McKenzie,FALSE,FALSE,TRUE,FALSE,name:1994_mckenzie|M
+1994,KC00877,Ross McKenzie,M,finished,260,218,31659,standard,1965,29,Riverton,,,,official,,Lawerence McKenzie,FALSE,FALSE,TRUE,FALSE,name:1994_mckenzie|M
 1994,KC01188,Ramsay,M,finished,261,219,31709,standard,,,Gore,,,,official,,Eric Ramsay,FALSE,FALSE,TRUE,FALSE,name:1994_ramsay|M|2
 1994,KC01189,Dawson,M,finished,262,220,31868,standard,,,Invercargill,,,,official,,Andrew Dawson,FALSE,FALSE,TRUE,FALSE,name:1994_dawson|M|2
 1994,KC01190,Anderson,M,finished,263,221,32158,standard,,,Queenstown,,,,official,,Jeff Anderson,FALSE,FALSE,TRUE,FALSE,name:1994_anderson|M
-1994,KC01191,Larsen,F,finished,264,43,32222,standard,,,Invercargill,,,,official,,Mark Larsen,FALSE,FALSE,TRUE,FALSE,name:1994_larsen|F
+1994,KC00899,Monique Larsen,F,finished,264,43,32222,standard,,,Invercargill,,,,official,,Mark Larsen,FALSE,FALSE,TRUE,FALSE,name:1994_larsen|F
 1994,KC01192,Smith,M,finished,264,222,32222,standard,,,Invercargill,,,,official,,Graham Smith,FALSE,FALSE,TRUE,FALSE,name:1994_smith|M|3
-1994,KC01193,Jackson,M,finished,266,223,32254,standard,,,Invercargill,,,,official,,John Jackson,FALSE,FALSE,TRUE,FALSE,name:1994_jackson|M
-1994,KC01194,Smith,F,finished,267,44,32300,standard,,,Christchurch,,,,official,,Richard Smith,FALSE,FALSE,TRUE,FALSE,name:1994_smith|F
+1994,KC00547,Alec Jackson,M,finished,266,223,32254,standard,1947,47,Invercargill,,,,official,,John Jackson,FALSE,FALSE,TRUE,FALSE,name:1994_jackson|M
+1994,KC00751,Desiree Smith,F,finished,267,44,32300,standard,,,Christchurch,,,,official,,Richard Smith,FALSE,FALSE,TRUE,FALSE,name:1994_smith|F
 1994,KC01195,Bath,M,finished,268,224,32466,standard,,,Invercargill,,,,official,,Tony Bath,FALSE,FALSE,TRUE,FALSE,name:1994_bath|M
-1994,KC01196,Fraser,F,finished,269,45,32502,standard,,,Timaru,,,,official,,David Fraser,FALSE,FALSE,TRUE,FALSE,name:1994_fraser|F
+1994,KC00768,Joanne Fraser,F,finished,269,45,32502,standard,,,Timaru,,,,official,,David Fraser,FALSE,FALSE,TRUE,FALSE,name:1994_fraser|F
 1994,KC01197,Edmondson,M,finished,270,225,32601,standard,,,Queenstown,,,,official,,Mark Edmondson,FALSE,FALSE,TRUE,FALSE,name:1994_edmondson|M
 1994,KC01198,Bayliss,M,finished,271,226,32871,standard,,,Invercargill,,,,official,,Geoff Bayliss,FALSE,FALSE,TRUE,FALSE,name:1994_bayliss|M
 1994,KC01199,Finlayson,M,finished,271,226,32871,standard,,,Invercargill,,,,official,,Robert Finlayson,FALSE,FALSE,TRUE,FALSE,name:1994_finlayson|M
 1994,KC01200,Hildreth,M,finished,273,228,32880,standard,,,Wanaka,,,,official,,Lawerence Hildreth,FALSE,FALSE,TRUE,FALSE,name:1994_hildreth|M
 1994,KC01201,Lawlor,M,finished,274,229,33047,standard,,,Gore,,,,official,,Eric Lawlor,FALSE,FALSE,TRUE,FALSE,name:1994_lawlor|M
 1994,KC01202,Devery,F,finished,275,46,33242,standard,,,Te Anau,,,,official,,Andrew Devery,FALSE,FALSE,TRUE,FALSE,name:1994_devery|F
-1994,KC01203,Wallace,M,finished,276,230,33285,standard,,,Port Chalmers,,,,official,,Jeff Wallace,FALSE,FALSE,TRUE,FALSE,name:1994_wallace|M|2
-1994,KC01204,Robertson,M,finished,277,231,33319,standard,,,Dunedin,,,,official,,Mark Robertson,FALSE,FALSE,TRUE,FALSE,name:1994_robertson|M|2
-1994,KC01205,Edmondson,M,finished,278,232,33336,standard,,,Invercargill,,,,official,,Graham Edmondson,FALSE,FALSE,TRUE,FALSE,name:1994_edmondson|M|2
-1994,KC01206,Bayne,M,finished,279,233,33410,standard,,,Invercargill,,,,official,,John Bayne,FALSE,FALSE,TRUE,FALSE,name:1994_bayne|M|2
+1994,KC00446,David Wallace,M,finished,276,230,33285,standard,1945,49,Port Chalmers,,,,official,,Jeff Wallace,FALSE,FALSE,TRUE,FALSE,name:1994_wallace|M|2
+1994,KC00451,Chris Robertson,M,finished,277,231,33319,standard,1951,43,Dunedin,,,,official,,Mark Robertson,FALSE,FALSE,TRUE,FALSE,name:1994_robertson|M|2
+1994,KC00901,Grant Edmondson,M,finished,278,232,33336,standard,,,Invercargill,,,,official,,Graham Edmondson,FALSE,FALSE,TRUE,FALSE,name:1994_edmondson|M|2
+1994,KC00920,Andrew Bayne,M,finished,279,233,33410,standard,1948,46,Invercargill,,,,official,,John Bayne,FALSE,FALSE,TRUE,FALSE,name:1994_bayne|M|2
 1994,KC01207,Green,M,finished,280,234,33970,standard,,,Ashburton,,,,official,,Richard Green,FALSE,FALSE,TRUE,FALSE,name:1994_green|M|3
-1994,KC01208,Deane,M,finished,281,235,34084,standard,,,Te Anau,,,,official,,Tony Deane,FALSE,FALSE,TRUE,FALSE,name:1994_deane|M
+1994,KC01390,Nicholas Deane,M,finished,281,235,34084,standard,,,Te Anau,,,,official,,Tony Deane,FALSE,FALSE,TRUE,FALSE,name:1994_deane|M
 1994,KC01209,McGrath,M,finished,282,236,34117,standard,,,Invercargill,,,,official,,David McGrath,FALSE,FALSE,TRUE,FALSE,name:1994_mcgrath|M
-1994,KC01210,Eunson,M,finished,283,237,34301,standard,,,Invercargill,,,,official,,Mark Eunson,FALSE,FALSE,TRUE,FALSE,name:1994_eunson|M
+1994,KC00590,Lindsay Eunson,M,finished,283,237,34301,standard,1961,33,Invercargill,,,,official,,Mark Eunson,FALSE,FALSE,TRUE,FALSE,name:1994_eunson|M
 1994,KC01211,Gorza,M,finished,284,238,34515,standard,,,Gisborne,,,,official,,Geoff Gorza,FALSE,FALSE,TRUE,FALSE,name:1994_gorza|M
-1994,KC01212,Chinnery,M,finished,285,239,35084,standard,,,Christchurch,,,,official,,Robert Chinnery,FALSE,FALSE,TRUE,FALSE,name:1994_chinnery|M
 1994,KC01213,Jones,M,finished,285,239,35084,standard,,,Christchurch,,,,official,,Lawerence Jones,FALSE,FALSE,TRUE,FALSE,name:1994_jones|M
+1994,KC00302,Ray Chinnery,M,finished,285,239,35084,standard,1940,54,Christchurch,,,,official,,Robert Chinnery,FALSE,FALSE,TRUE,FALSE,name:1994_chinnery|M
 1994,KC01214,Brown,F,finished,287,47,35109,standard,,,Rangiora,,,,official,,Eric Brown,FALSE,FALSE,TRUE,FALSE,name:1994_brown|F
-1994,KC01215,Redpath,M,finished,288,241,35122,standard,,,Invercargill,,,,official,,Andrew Redpath,FALSE,FALSE,TRUE,FALSE,name:1994_redpath|M
-1994,KC01216,Redpath,F,finished,288,48,35122,standard,,,Invercargill,,,,official,,Jeff Redpath,FALSE,FALSE,TRUE,FALSE,name:1994_redpath|F
-1994,KC01217,Tattersfield,F,finished,288,48,35122,standard,,,Invercargill,,,,official,,Mark Tattersfield,FALSE,FALSE,TRUE,FALSE,name:1994_tattersfield|F
-1994,KC01218,Carr,F,finished,291,50,35525,standard,,,Twizel,,,,official,,Graham Carr,FALSE,FALSE,TRUE,FALSE,name:1994_carr|F
+1994,KC01638,Kerrin Tattersfield,F,finished,288,48,35122,standard,1967,27,Invercargill,,,,official,,Mark Tattersfield,FALSE,FALSE,TRUE,FALSE,name:1994_tattersfield|F
+1994,KC00051,Peter Redpath,M,finished,288,241,35122,standard,1959,35,Invercargill,,,,official,,Andrew Redpath,FALSE,FALSE,TRUE,FALSE,name:1994_redpath|M
+1994,KC01634,Sarah Redpath,F,finished,288,48,35122,standard,1959,35,Invercargill,,,,official,,Jeff Redpath,FALSE,FALSE,TRUE,FALSE,name:1994_redpath|F
 1994,KC01219,Pike,F,finished,291,50,35525,standard,,,Australia,,,,official,,John Pike,FALSE,FALSE,TRUE,FALSE,name:1994_pike|F
+1994,KC01358,Sue Carr,F,finished,291,50,35525,standard,,,Twizel,,,,official,,Graham Carr,FALSE,FALSE,TRUE,FALSE,name:1994_carr|F
 1994,KC01220,Toole,M,finished,293,242,35933,standard,,,Invercargill,,,,official,,Richard Toole,FALSE,FALSE,TRUE,FALSE,name:1994_toole|M
 1994,KC01221,Guise,F,finished,294,52,36276,standard,,,Riverton,,,,official,,Tony Guise,FALSE,FALSE,TRUE,FALSE,name:1994_guise|F
-1994,KC01222,McGarry,M,finished,295,243,36355,standard,,,Te Anau,,,,official,,David McGarry,FALSE,FALSE,TRUE,FALSE,name:1994_mcgarry|M
-1994,KC01223,Reaby/Read,F,finished,296,53,36593,standard,,,Christchurch,,,,official,,Mark Reaby/Read,FALSE,FALSE,TRUE,FALSE,name:1994_reaby_read|F
-1994,KC01224,Sutton,F,finished,297,54,37289,standard,,,Invercargill,,,,official,,Geoff Sutton,FALSE,FALSE,TRUE,FALSE,name:1994_sutton|F
-1994,KC01225,Harris,F,finished,298,55,37875,standard,,,Auckland,,,,official,,Robert Harris,FALSE,FALSE,TRUE,FALSE,name:1994_harris|F
+1994,KC00911,Bob McGarry,M,finished,295,243,36355,standard,,,Te Anau,,,,official,,David McGarry,FALSE,FALSE,TRUE,FALSE,name:1994_mcgarry|M
+1994,KC00134,Valerie Reaby/Read,F,finished,296,53,36593,standard,1944,50,Christchurch,,,,official,,Mark Reaby/Read,FALSE,FALSE,TRUE,FALSE,name:1994_reaby_read|F
+1994,KC00448,Margarette Sutton,F,finished,297,54,37289,standard,1933,61,Invercargill,,,,official,,Geoff Sutton,FALSE,FALSE,TRUE,FALSE,name:1994_sutton|F
+1994,KC01630,Jenny Harris,F,finished,298,55,37875,standard,,,Auckland,,,,official,,Robert Harris,FALSE,FALSE,TRUE,FALSE,name:1994_harris|F
 1994,KC01226,Dunne,F,finished,299,56,37876,standard,,,Invercargill,,,,official,,Lawerence Dunne,FALSE,FALSE,TRUE,FALSE,name:1994_dunne|F
-1994,KC01227,Meade,F,finished,300,57,38148,standard,,,Dunedin,,,,official,,Eric Meade,FALSE,FALSE,TRUE,FALSE,name:1994_meade|F
-1994,KC01228,Ward,F,finished,300,57,38148,standard,,,Dunedin,,,,official,,Andrew Ward,FALSE,FALSE,TRUE,FALSE,name:1994_ward|F
+1994,KC01654,Lesley Meade,F,finished,300,57,38148,standard,1945,49,Dunedin,,,,official,,Eric Meade,FALSE,FALSE,TRUE,FALSE,name:1994_meade|F
+1994,KC01655,Shirley Ward,F,finished,300,57,38148,standard,1946,48,Dunedin,,,,official,,Andrew Ward,FALSE,FALSE,TRUE,FALSE,name:1994_ward|F
 1994,KC01229,McDonald,F,finished,302,59,38693,standard,,,Invercargill,,,,official,,Jeff McDonald,FALSE,FALSE,TRUE,FALSE,name:1994_mcdonald|F
 1994,KC01230,Henstock,M,finished,303,244,39354,standard,,,Invercargill,,,,official,,Mark Henstock,FALSE,FALSE,TRUE,FALSE,name:1994_henstock|M
 1995,KC00320,Russell Hurring,M,finished,1,1,17219,standard,1954,41,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M

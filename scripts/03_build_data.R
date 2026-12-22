@@ -98,13 +98,16 @@ records <- records |>
   ))
 
 manual <- read_csv("data/manual_links.csv", col_types = "cccc")
-splits <- manual |> filter(action == "split") |> mutate(p = map2_chr(key_a, key_b, \(a, b) str_c(sort(c(a, b)), collapse = "|"))) |> pull(p)
+splits <- manual |> filter(action == "split") |> mutate(p = pair_key(key_a, key_b)) |> pull(p)
 keys <- summarise_keys(records)
 unknown <- setdiff(c(manual$key_a, manual$key_b), keys$identity_key)
 if (length(unknown)) stop("Unknown keys in data/manual_links.csv: ", str_flatten_comma(unknown))
 
 exact <- link_exact_names(keys, blocked = splits)
 group <- apply_manual_merges(exact$group, manual)
+unnamed <- link_by_surname_and_town(records, group, blocked = splits)
+unnamed_merges <- filter(unnamed, decision == "merged")
+group <- join_groups(group, unnamed_merges$key_b, unnamed_merges$key_a)
 similar <- suggest_similar_names(keys, group)
 
 registry_file <- "data/person_registry.csv"
@@ -112,10 +115,8 @@ registry <- if (file.exists(registry_file)) read_csv(registry_file, col_types = 
   tibble(identity_key = character(), person_id = character())
 ids <- assign_person_ids(group, registry)
 
-unnamed <- suggest_by_surname_and_town(records, group)
-
 links <- bind_rows(exact$links, similar, unnamed) |>
-  mutate(pair = map2_chr(key_a, key_b, \(a, b) str_c(sort(c(a, b)), collapse = "|"))) |>
+  mutate(pair = pair_key(key_a, key_b)) |>
   filter(!pair %in% splits) |>
   distinct(pair, .keep_all = TRUE) |>
   select(-pair)
@@ -139,7 +140,10 @@ review_ids <- links |> filter(decision == "review") |> select(person_a, person_b
 
 records <- records |>
   left_join(ids, by = "identity_key") |>
+  # A linked surname-only row takes the runner's name from their other results.
+  arrange(season) |>
   mutate(
+    name = if_else(name_unreliable & any(!name_unreliable), last(name[!name_unreliable]), name),
     person_yob = suppressWarnings(as.integer(names(which.max(table(yob))))[1]),
     .by = person_id
   )

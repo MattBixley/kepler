@@ -12,10 +12,14 @@ walk(c("R/names.R", "R/parse.R", "R/identity.R"), source)
 
 # Years when the race used a different course, so times are not comparable.
 # Source: the race's own list of champions ("Adjusted Course Run this event"),
-# except 1997, which Matt Bixley reported: it went to Iris Burn and back. That
+# except 1997. Matt Bixley supplied the routes: 1997 went to Iris Burn and back. That
 # fits the race's records, which leave out the faster 1997 women's time.
 adjusted_seasons <- c(1997, 2004, 2019, 2020, 2026)
-course_notes <- c("1997" = "Iris Burn and back")
+alternate_route <- "Luxmore and back, then Moturau and back"
+course_notes <- c(
+  "1997" = "Iris Burn and back", "2004" = alternate_route, "2019" = alternate_route,
+  "2020" = alternate_route, "2026" = alternate_route
+)
 
 # First names in the race's 1994 sheet are wrong: about 5% are distinct (other
 # years about 50%) and women have men's names. No second source covers 1994, so

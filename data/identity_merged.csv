@@ -95,7 +95,7 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town, similar time",KC01550,King,,1994,wellington,KC01550,David King,,1997 1998,wellington,name:1994_king|M,name:david king|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00394,Kirk-Anderson,,1994,christchurch,KC00394,John Kirk-Anderson,1964,1990 1991 2001 2002 2003,christchurch,name:1994_kirk_anderson|M,duv:642920,,TRUE
 "first name unknown, same surname and town, similar time",KC00631,Knight,,1994,dunedin,KC00631,John Knight,,1992 1996,dunedin,name:1994_knight|M,name:john knight|M,,TRUE
-"first name unknown, same surname and town, similar time",KC00788,Knight,,1994,christchurch,KC00788,Judy Knight,,1993 1996 1997,christchurch,name:1994_knight|F,name:judy knight|F,,TRUE
+"first name unknown, same surname and town, similar time",KC00479,Knight,,1994,christchurch,KC00479,Judy Knight,,1993 1996 1997,christchurch,name:1994_knight|F,name:judy knight|F,,TRUE
 "first name unknown, same surname and town, similar time",KC00646,Knowler,,1994,invercargill,KC00646,Lawerence Knowler,,1992 1993 1995 1996,invercargill,name:1994_knowler|M,name:lawerence knowler|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00873,Laidlaw,,1994,nightcaps,KC00873,Paul Laidlaw,,1993,nightcaps,name:1994_laidlaw|M,name:paul laidlaw|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00881,Lane,,1994,dunedin,KC00881,Theresa Lane,,1993 1995,dunedin,name:1994_lane|F,name:theresa lane|F,,TRUE
@@ -260,6 +260,7 @@ same name,KC03171,Barklay Rogers,,2007,auckland,KC03171,Barclay Rogers,,2013,san
 same name,KC06345,Bernd Pummer,,2020,,KC06345,Bernd Pummer,,2021,lower hutt,duv:1536569,name:bernd pummer|M,,
 "same name, same town",KC00588,Bernie Giles,1969,1991,dunedin,KC00588,Bernie Giles,,1993 1995,dunedin,duv:1542940,name:bernie giles|M,,
 "same name, same town",KC00077,Bev Thorne,1959,1988 1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2011 2012 2014 2015 2016 2018 2019 2020,te anau,KC00077,Bev Thorne,,1993 1995 1996 1997 1998 1999,te anau,duv:250446,name:bev thorne|F,,
+same name,KC00077,Bev Thorne,1959,1988 1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2011 2012 2014 2015 2016 2018 2019 2020,te anau,KC00077,Beverly Thorne,,2021 2022 2025,fiordland,duv:250446,duv:1730869,,
 "same name, same town",KC02599,Bevan McKeich,1967,2004 2008 2011,christchurch,KC02599,Bevan McKerch,,2005,christchurch,duv:250443,duv:642396,,
 "same name, same town",KC01860,Bill Frecklington,,1999,wellington,KC01860,Bill Frecklington,1959,2001,wellington,name:bill frecklington|M,duv:364327,,
 "same name, same town",KC01713,Bill Hood,,1998,ashburton,KC01713,Bill Hood,,2001,ashburton,name:bill hood|M,duv:643599,,

@@ -1203,7 +1203,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1993,KC00327,Celia Ryan,F,finished,38,2,21673,standard,1959,duv,34,Wellington,,,,official,,Celia Ryan,FALSE,FALSE,FALSE,FALSE,name:celia ryan|F
 1993,KC00786,Craig Rawlinson,M,finished,39,37,21725,standard,,,,New Plymouth,,,,official,,Craig Rawlinson,FALSE,FALSE,FALSE,FALSE,name:craig rawlinson|M
 1993,KC00787,Peter Munro,M,finished,40,38,21844,standard,,,,Dunedin,,,,official,,Peter Munro,FALSE,FALSE,FALSE,FALSE,name:peter munro|M
-1993,KC00788,Judy Knight,F,finished,41,3,21955,standard,,,,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
+1993,KC00479,Judy Knight,F,finished,41,3,21955,standard,1962,duv,31,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
 1993,KC00789,Jim Hargest,M,finished,42,39,22132,standard,,,,Invercargill,,,,official,,Jim Hargest,FALSE,FALSE,FALSE,FALSE,name:jim hargest|M
 1993,KC00790,Theo Feldbrugge,M,finished,43,40,22138,standard,,,,Amberley,,,,official,,Theo Feldbrugge,FALSE,FALSE,FALSE,FALSE,name:theo feldbrugge|M
 1993,KC00791,Robert Hibbard,M,finished,44,41,22223,standard,,,,Dunedin,,,,official,,Robert Hibbard,FALSE,FALSE,FALSE,FALSE,name:robert hibbard|M
@@ -1504,7 +1504,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1994,KC00506,Peter Penniall,M,finished,35,34,21933,standard,1949,duv,45,Invercargill,,,,official,,David Penniall,FALSE,FALSE,TRUE,FALSE,name:1994_penniall|M
 1994,KC01240,Hadyn Key,M,finished,36,35,22057,standard,,,,Queenstown,,,,official,,Mark Key,FALSE,FALSE,TRUE,FALSE,name:1994_key|M
 1994,KC00964,Fry,M,finished,37,36,22080,standard,,,,Invercargill,,,,official,,Geoff Fry,FALSE,FALSE,TRUE,FALSE,name:1994_fry|M
-1994,KC00788,Judy Knight,F,finished,38,2,22121,standard,,,,Christchurch,,,,official,,Robert Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|F
+1994,KC00479,Judy Knight,F,finished,38,2,22121,standard,1962,duv,32,Christchurch,,,,official,,Robert Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|F
 1994,KC00800,Matthew Doogue,M,finished,39,37,22180,standard,,,,Dunedin,,,,official,,Lawerence Doogue,FALSE,FALSE,TRUE,FALSE,name:1994_doogue|M
 1994,KC00687,Lincoln Bruce,M,finished,40,38,22187,standard,1967,duv,27,Winton,,,,official,,Eric Bruce,FALSE,FALSE,TRUE,FALSE,name:1994_bruce|M
 1994,KC01250,Katie Fettes,F,finished,41,3,22304,standard,,,,Waiuku,,,,official,,Andrew Fettes,FALSE,FALSE,TRUE,FALSE,name:1994_fettes|F
@@ -1596,7 +1596,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1994,KC00067,Tony Carrell,M,finished,127,113,25620,standard,1938,duv,56,Invercargill,,,,official,,Mark Carrell,FALSE,FALSE,TRUE,FALSE,name:1994_carrell|M
 1994,KC01055,Stretch,M,finished,128,114,25628,standard,,,,Invercargill,,,,official,,Geoff Stretch,FALSE,FALSE,TRUE,FALSE,name:1994_stretch|M|2
 1994,KC00059,Ray Willett,M,finished,129,115,25644,standard,1936,duv,58,Te Anau,,,,official,,Robert Willett,FALSE,FALSE,TRUE,FALSE,name:1994_willett|M
-1994,KC00077,Bev Thorne,F,finished,130,15,25657,standard,1959,duv,35,Te Anau,,,,official,,Lawerence Thorne,FALSE,FALSE,TRUE,FALSE,name:1994_thorne|F
+1994,KC00077,Beverly Thorne,F,finished,130,15,25657,standard,1959,duv,35,Te Anau,,,,official,,Lawerence Thorne,FALSE,FALSE,TRUE,FALSE,name:1994_thorne|F
 1994,KC01243,Nigel Winder,M,finished,131,116,25666,standard,,,,Invercargill,,,,official,,Eric Winder,FALSE,FALSE,TRUE,FALSE,name:1994_winder|M
 1994,KC01059,Dixon,M,finished,132,117,25680,standard,,,,Christchurch,,,,official,,Andrew Dixon,FALSE,FALSE,TRUE,FALSE,name:1994_dixon|M|2
 1994,KC01060,Green,M,finished,133,118,25682,standard,,,,Invercargill,,,,official,,Jeff Green,FALSE,FALSE,TRUE,FALSE,name:1994_green|M|2
@@ -2131,7 +2131,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1996,KC00653,John Scoones,M,finished,45,44,23282,standard,1956,duv,40,Dunedin,,,,official,,John Scoones,FALSE,FALSE,FALSE,FALSE,name:john scoones|M
 1996,KC00189,Mervyn Gilbert,M,finished,46,45,23311,standard,1946,duv,50,Ashburton,,,,official,,Mervyn Gilbert,FALSE,FALSE,FALSE,FALSE,name:mervyn gilbert|M
 1996,KC00501,Ron Cardno,M,finished,47,46,23396,standard,1948,duv,48,Invercargill,,,,official,,Ron Cardno,FALSE,FALSE,FALSE,FALSE,name:ron cardno|M
-1996,KC00788,Judy Knight,F,finished,48,2,23399,standard,,,,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
+1996,KC00479,Judy Knight,F,finished,48,2,23399,standard,1962,duv,34,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
 1996,KC01418,Arthur Collins,M,finished,49,47,23472,standard,1958,duv,38,Christchurch,,,,official,,Arthur Collins,FALSE,FALSE,FALSE,FALSE,name:arthur collins|M
 1996,KC00506,Peter Penniall,M,finished,50,48,23629,standard,1949,duv,47,Invercargill,,,,official,,Peter Penniall,FALSE,FALSE,FALSE,FALSE,name:peter penniall|M
 1996,KC01283,Andrea Murray,F,finished,51,3,23654,standard,,,,Invercargill,,,,official,,Andrea Murray,FALSE,FALSE,FALSE,FALSE,name:andrea murray|F
@@ -2425,7 +2425,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1997,KC01264,Stephen Dyer,M,finished,51,47,23188,adjusted,,,,Otautau,,,,official,,Stephen Dyer,FALSE,FALSE,FALSE,FALSE,name:stephen dyer|M
 1997,KC01545,Albie Jane,M,finished,53,49,23223,adjusted,1952,duv,45,Stratford,,,,official,,Albie Jane,FALSE,FALSE,FALSE,FALSE,name:albie jane|M
 1997,KC01546,Brendan Daly,M,finished,54,50,23305,adjusted,,,,Mosgiel,,,,official,,Brendan Daly,FALSE,FALSE,FALSE,FALSE,name:brendan daly|M
-1997,KC00788,Judy Knight,F,finished,55,5,23317,adjusted,,,,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
+1997,KC00479,Judy Knight,F,finished,55,5,23317,adjusted,1962,duv,35,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
 1997,KC01465,Grant Bennett,M,finished,56,51,23451,adjusted,1966,duv,31,Timaru,,,,official,,Grant Bennett,FALSE,FALSE,FALSE,FALSE,name:grant bennett|M
 1997,KC00501,Ron Cardno,M,finished,57,52,23612,adjusted,1948,duv,49,Invercargill,,,,official,,Ron Cardno,FALSE,FALSE,FALSE,FALSE,name:ron cardno|M
 1997,KC01547,Denise Higgison,F,finished,58,6,23707,adjusted,,,,Queenstown,,,,official,,Denise Higgison,FALSE,FALSE,FALSE,FALSE,name:denise higgison|F
@@ -11803,7 +11803,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2020,KC06432,Matt Welson,M,finished,450,306,35735,adjusted,,,,,NZL,,500,both,exact,Matt Welson,FALSE,FALSE,FALSE,FALSE,duv:1536619
 2020,KC06188,Lynette Child,F,finished,451,145,35900,adjusted,,,,,NZL,,89,both,exact,Lynette Child,FALSE,FALSE,FALSE,FALSE,duv:1440945
 2020,KC06433,Catherine Brown,F,finished,452,146,36097,adjusted,,,,,NZL,,60,both,exact,Catherine Brown,FALSE,FALSE,FALSE,FALSE,duv:1536620
-2020,KC00077,Bev Thorne,F,finished,453,147,36256,adjusted,1959,duv,61,,NZL,,478,both,same_time_similar_name,Beverly Thorne,FALSE,TRUE,FALSE,FALSE,duv:250446
+2020,KC00077,Bev Thorne,F,finished,453,147,36256,adjusted,1959,duv,61,,NZL,,478,both,same_time_similar_name,Beverly Thorne,FALSE,FALSE,FALSE,FALSE,duv:250446
 2020,KC06164,Courtney Brunt,M,finished,454,307,36264,adjusted,,,,,NZL,,66,both,exact,Courtney Brunt,FALSE,FALSE,FALSE,FALSE,duv:1440927
 2020,KC02386,Debra Arnold,F,finished,455,148,36380,adjusted,1961,duv,59,,NZL,,16,both,exact,Debra Arnold,FALSE,FALSE,FALSE,FALSE,duv:250275
 2020,KC03067,Deirdre Ayrton,F,finished,456,149,36556,adjusted,1962,duv,58,,NZL,,21,both,exact,Deirdre Ayrton,FALSE,FALSE,FALSE,FALSE,duv:588592
@@ -12224,7 +12224,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2021,KC06188,Lynette Child,F,finished,361,123,40002,standard,,,,Manapouri,NZL,,70,both,exact,Lynette Child,FALSE,FALSE,FALSE,FALSE,duv:1440945
 2021,KC05879,Chris Wilson,M,finished,362,239,40265,standard,1980,duv,41,Auckland,NZL,,414,both,exact,Chris Wilson,FALSE,FALSE,FALSE,FALSE,duv:1199180
 2021,KC06660,Sue Parcell,F,finished,363,124,40343,standard,,,,Auckland,NZL,,426,both,exact,Sue Parcell,FALSE,FALSE,FALSE,FALSE,duv:1730868
-2021,KC06661,Beverly Thorne,F,finished,364,125,40554,standard,,,,Fiordland,NZL,,378,both,exact,Beverly Thorne,FALSE,FALSE,FALSE,FALSE,duv:1730869
+2021,KC00077,Beverly Thorne,F,finished,364,125,40554,standard,1959,duv,62,Fiordland,NZL,,378,both,exact,Beverly Thorne,FALSE,FALSE,FALSE,FALSE,duv:1730869
 2021,KC06662,Jose van der Poel,F,finished,365,126,40615,standard,,,,Winton,NZL,,389,both,exact,Jose Van Der Poel,FALSE,FALSE,FALSE,FALSE,duv:1730870
 2021,KC06663,Adam Rowe,M,finished,366,240,40633,standard,,,,Auckland,NZL,,325,both,exact,Adam Rowe,FALSE,FALSE,FALSE,FALSE,duv:1552935
 2021,KC06664,Sue Meltzer,F,finished,367,127,40659,standard,1954,duv,67,Auckland,NZL,,251,both,exact,Sue Meltzer,FALSE,FALSE,FALSE,FALSE,duv:1457292
@@ -12678,7 +12678,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2022,KC05108,Von Johnston,M,finished,405,281,40883,standard,1962,duv,60,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:326647
 2022,KC02678,Melanie Henderson,F,finished,406,125,40904,standard,1976,duv,46,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:642636
 2022,KC05646,Liane Gardner,F,finished,407,126,41002,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1039961
-2022,KC06661,Beverly Thorne,F,finished,408,127,41064,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1730869
+2022,KC00077,Beverly Thorne,F,finished,408,127,41064,standard,1959,duv,63,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1730869
 2022,KC01824,Ernie Maluschnig,M,finished,409,282,41067,standard,1959,duv,63,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:250272
 2022,KC04907,Min Lo,F,finished,410,128,41156,standard,1971,duv,51,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:637751
 2022,KC04161,Darryl Sycamore,M,finished,411,283,41285,standard,1973,duv,49,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:250456
@@ -14018,7 +14018,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2025,KC07697,Erin Stagg,F,finished,430,140,40754,standard,1981,duv,44,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2531049
 2025,KC07698,Karen Koch,F,finished,431,141,40757,standard,1979,duv,46,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2274410
 2025,KC07699,Patricia Bowmer,F,finished,432,142,40844,standard,,,,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:423595
-2025,KC06661,Beverly Thorne,F,finished,433,143,40892,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1730869
+2025,KC00077,Beverly Thorne,F,finished,433,143,40892,standard,1959,duv,66,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1730869
 2025,KC06153,Brent Oldham,M,finished,434,291,40893,standard,1965,duv,60,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:924747
 2025,KC07700,Hayley Keenan,F,finished,435,144,40908,standard,,,,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1702231
 2025,KC02014,Bryan McCorkindale,M,finished,436,292,41312,standard,1952,duv,73,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:57997

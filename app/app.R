@@ -12,6 +12,7 @@ results <- readRDS("results.rds")
 people <- readRDS("people.rds")
 editions <- readRDS("editions.rds")
 
+alternate_route <- "Luxmore and back, then Moturau and back"
 sex_colours <- c(F = "#f47230", M = "#257de0")
 
 format_time <- function(s) {
@@ -76,11 +77,14 @@ ui <- page_navbar(
   nav_panel(
     "All-time fastest",
     layout_columns(
-      col_widths = c(3, 9),
+      col_widths = c(3, 4, 5),
       selectInput("fast_sex", "Field", c("Everyone" = "all", "Women" = "F", "Men" = "M")),
+      selectInput("fast_course", "Course", c(
+        "Standard" = "standard", "Alternate: Luxmore, then Moturau" = alternate_route
+      )),
       checkboxInput("best_only", "One result per runner", TRUE)
     ),
-    p("Standard course only. A different course was used in 1997, 2004, 2019, 2020 and 2026."),
+    p("The alternate course goes to Luxmore and back, then Moturau and back. It was used in 2004, 2019, 2020 and 2026, but the 2026 results are not included yet. The 1997 race went to Iris Burn and back, so it is in neither list."),
     DTOutput("fast_table")
   )
 )
@@ -93,7 +97,7 @@ server <- function(input, output, session) {
       sprintf("%s: %d finishers%s.", format(e$race_date, "%d %B %Y"), e$finishers,
         if (e$dnf > 0) sprintf(" from %d known starters", e$starters) else ""),
       if (e$course == "adjusted") strong(sprintf(
-        "Adjusted course%s: times are not comparable with other years.",
+        "Adjusted course%s: compare times only with years on the same course.",
         if (is.na(e$course_note)) "" else paste0(" (", e$course_note, ")")
       ))
     )
@@ -168,7 +172,8 @@ server <- function(input, output, session) {
 
   output$fast_table <- renderDT({
     d <- results |>
-      filter(course == "standard", !is.na(time_s)) |>
+      left_join(select(editions, season, course_note), by = "season") |>
+      filter(!is.na(time_s), course == input$fast_course | coalesce(course_note, "") == input$fast_course) |>
       by_sex(input$fast_sex) |>
       arrange(time_s)
     if (input$best_only) d <- distinct(d, person_id, .keep_all = TRUE)

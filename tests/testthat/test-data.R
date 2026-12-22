@@ -87,3 +87,7 @@ test_that("birth years added by hand are used", {
   expect_equal(used$yob, used$yob_added)
   expect_equal(used$yob_source == "estimated", used$estimated)
 })
+
+test_that("every adjusted course has its route recorded", {
+  expect_equal(is.na(editions$course_note), editions$course == "standard")
+})

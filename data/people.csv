@@ -75,7 +75,7 @@ KC00073,Alison Batcheler,F,1961,duv,Alison Batcheler,1,1,1988,1988,31381,73,ok
 KC00074,Gary Anderson,M,1951,duv,Gary Anderson,2,2,1988,1989,27732,74,needs_review
 KC00075,Graham Richardson,M,1937,duv,Graham Richardson,1,1,1988,1988,31623,75,ok
 KC00076,Ian Allnutt,M,1942,duv,Ian Allnutt,2,2,1988,1989,26469,75,ok
-KC00077,Bev Thorne,F,1959,duv,Bev Thorne,28,28,1988,2020,25657,77,auto_merged
+KC00077,Beverly Thorne,F,1959,duv,Beverly Thorne; Bev Thorne,31,31,1988,2025,25657,77,manual_merge
 KC00078,Wayne McLeod,M,1960,duv,Wayne McLeod; Wayne Mcleod,1,1,1988,1988,32015,78,ok
 KC00079,Peter Gow,M,1949,duv,Peter Gow,4,4,1988,1995,24862,79,auto_merged
 KC00080,Alister Wilson,M,1944,duv,Alister Wilson,2,2,1988,1997,32155,80,auto_merged
@@ -474,7 +474,7 @@ KC00474,Phil Ferris,M,1948,duv,Phil Ferris,10,10,1991,2001,21175,28,auto_merged
 KC00475,David Harris,M,1957,duv,David Harris,1,1,1991,1991,22094,37,ok
 KC00476,Cecil Patrick,M,1955,duv,Cecil Patrick,2,2,1991,1992,22260,39,auto_merged
 KC00477,Eric Saggers,M,1947,duv,Eric Saggers,1,1,1991,1991,22607,43,ok
-KC00479,Judy Stuart,F,1962,duv,Judy Stuart,2,2,1991,1992,22623,45,ok
+KC00479,Judy Knight,F,1962,duv,Judy Knight; Judy Stuart,6,6,1991,1997,21955,38,manual_merge
 KC00480,Paul Bainbridge,M,1964,duv,Paul Bainbridge,3,3,1991,1993,19664,12,auto_merged
 KC00481,Mike Claire,M,1949,duv,Mike Claire,2,2,1991,1995,22933,48,auto_merged
 KC00482,Greg Luxton,M,1958,duv,Greg Luxton,1,1,1991,1991,23001,50,ok
@@ -780,7 +780,6 @@ KC00784,Robert Norton,M,,,Robert Norton,2,2,1993,1994,19700,12,auto_merged
 KC00785,Neil Burrow,M,1962,duv,Neil Burrow,28,28,1993,2025,20448,16,auto_merged
 KC00786,Craig Rawlinson,M,,,Craig Rawlinson,1,1,1993,1993,21725,39,ok
 KC00787,Peter Munro,M,,,Peter Munro,1,1,1993,1993,21844,40,ok
-KC00788,Judy Knight,F,,,Judy Knight,4,4,1993,1997,21955,38,auto_merged
 KC00789,Jim Hargest,M,,,Jim Hargest,6,6,1993,2001,22132,29,auto_merged
 KC00790,Theo Feldbrugge,M,,,Theo Feldbrugge,1,1,1993,1993,22138,43,ok
 KC00791,Robert Hibbard,M,,,Robert Hibbard,1,1,1993,1993,22223,44,ok
@@ -6437,7 +6436,6 @@ KC06657,Aaron Rolls,M,1973,duv,Aaron Rolls,1,1,2021,2021,38765,350,ok
 KC06658,Victoria Twigden,F,,,Victoria Twigden,3,3,2021,2023,33574,311,ok
 KC06659,Ian Brewster,M,,,Ian Brewster,4,4,2021,2025,37252,354,ok
 KC06660,Sue Parcell,F,,,Sue Parcell,1,1,2021,2021,40343,363,ok
-KC06661,Beverly Thorne,F,,,Beverly Thorne,3,3,2021,2025,40554,364,ok
 KC06662,Jose van der Poel,F,,,Jose van der Poel; Jose Van Der Poel,1,1,2021,2021,40615,365,ok
 KC06663,Adam Rowe,M,,,Adam Rowe,1,1,2021,2021,40633,366,ok
 KC06664,Sue Meltzer,F,1954,duv,Sue Meltzer,1,1,2021,2021,40659,367,ok

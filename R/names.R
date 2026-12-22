@@ -31,7 +31,7 @@ nickname_groups <- list(
   c("elizabeth", "liz", "beth", "lizzie", "libby"), c("susan", "sue"), c("deborah", "deb", "debbie", "debra"),
   c("jennifer", "jen", "jenny", "jenni"), c("rebecca", "bec", "becky"),
   c("margaret", "maggie", "marg"), c("victoria", "vicky", "vicki", "tori"),
-  c("simon", "si"), c("graham", "graeme"), c("russell", "russ"), c("douglas", "doug"),
+  c("beverley", "beverly", "bev"), c("simon", "si"), c("graham", "graeme"), c("russell", "russ"), c("douglas", "doug"),
   c("lawrence", "laurie", "larry"), c("bradley", "brad"), c("gerald", "gerry", "gerard"),
   c("raymond", "ray"), c("leonard", "len"), c("stuart", "stu", "stewart"), c("mark", "marc")
 )

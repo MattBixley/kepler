@@ -115,6 +115,7 @@ duv:1540669,KC00073
 duv:1540670,KC00074
 duv:1540673,KC00075
 duv:1540672,KC00076
+duv:1730869,KC00077
 duv:250446,KC00077
 name:1994_thorne|F,KC00077
 name:bev thorne|F,KC00077
@@ -687,6 +688,8 @@ duv:1542843,KC00476
 name:cecil patrick|M,KC00476
 duv:1542844,KC00477
 duv:1542658,KC00479
+name:1994_knight|F,KC00479
+name:judy knight|F,KC00479
 duv:1542846,KC00480
 name:paul bainbridge|M,KC00480
 duv:1542847,KC00481
@@ -1134,8 +1137,6 @@ name:1994_burrow|M,KC00785
 name:neil burrow|M,KC00785
 name:craig rawlinson|M,KC00786
 name:peter munro|M,KC00787
-name:1994_knight|F,KC00788
-name:judy knight|F,KC00788
 duv:643532,KC00789
 name:1994_hargest|M,KC00789
 name:jim hargest|M,KC00789
@@ -7219,7 +7220,6 @@ duv:1392603,KC06657
 duv:1730866,KC06658
 duv:1730867,KC06659
 duv:1730868,KC06660
-duv:1730869,KC06661
 duv:1730870,KC06662
 duv:1552935,KC06663
 duv:1457292,KC06664

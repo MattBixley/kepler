@@ -84,7 +84,7 @@ ui <- page_navbar(
       )),
       checkboxInput("best_only", "One result per runner", TRUE)
     ),
-    p("The alternate course goes to Luxmore and back, then Moturau and back. It was used in 2004, 2019, 2020 and 2026, but the 2026 results are not included yet. The 1997 race went to Iris Burn and back, so it is in neither list."),
+    p("The alternate course goes to Luxmore and back, then Moturau and back. It was used in 2004, 2019, 2020 and 2026, but the 2026 results are not included yet. The 2026 winners, Naomi Lang (4:40:32) and Timothy Jorgensen (4:03:43), were both faster than anyone listed here. The 1997 race went to Iris Burn and back, so it is in neither list."),
     DTOutput("fast_table")
   )
 )

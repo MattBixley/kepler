@@ -11,7 +11,7 @@ results <- read_csv("data/results.csv", show_col_types = FALSE, guess_max = 2000
 people <- read_csv("data/people.csv", show_col_types = FALSE, guess_max = 20000)
 
 finished <- results |>
-  filter(status == "finished") |>
+  filter(status == "finished", !is.na(time_s)) |>
   mutate(field = recode_values(sex, "F" ~ "Women", "M" ~ "Men"))
 sex_colours <- c(Women = "#f47230", Men = "#257de0")
 format_time <- \(s) sprintf("%d:%02d:%02d", s %/% 3600, (s %% 3600) %/% 60, s %% 60)
@@ -90,10 +90,12 @@ finished |>
 
 ## Most finishes
 
+Starts are finishes plus any recorded DNF. DNFs are only recorded for some years from 2008.
+
 ```{r}
 people |>
   slice_max(finishes, n = 15) |>
-  transmute(Runner = name, Finishes = finishes, First = first_season, Latest = last_season,
+  transmute(Runner = name, Starts = starts, Finishes = finishes, First = first_season, Latest = last_season,
     `Best time` = format_time(best_time_s)) |>
   knitr::kable()
 ```

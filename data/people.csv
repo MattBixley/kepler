@@ -4,7 +4,7 @@ KC00002,Eion Smith,M,1960,Eion Smith,5,5,1988,1992,20829,2,needs_review
 KC00003,Shane Aitken,M,1955,Shane Aitken,2,2,1988,1989,20278,3,ok
 KC00004,Geoff Lienert,M,1948,Geoff Lienert,8,8,1988,2006,19626,4,auto_merged
 KC00005,David Gardner,M,1954,David Gardner,3,3,1988,1994,19428,5,auto_merged
-KC00006,Peter Hughes,M,1959,Peter Hughes; Pete Hughes,6,5,1988,2016,20524,6,manual_merge
+KC00006,Peter Hughes,M,1959,Peter Hughes; Pete Hughes,6,5,1988,2015,20524,6,manual_merge
 KC00007,Geoff Keenan,M,1953,Geoff Keenan,1,1,1988,1988,23199,7,ok
 KC00008,Richard Tout,M,1948,Richard Tout,6,6,1988,2000,23291,8,auto_merged
 KC00009,Warwick Neumann,M,1951,Warwick Neumann; Marwick Neumann,1,1,1988,1988,23388,9,ok
@@ -54,10 +54,10 @@ KC00052,Bob Hopkins,M,1942,Bob Hopkins,10,10,1988,1999,23028,52,auto_merged
 KC00053,Brent Harrison,M,1951,Brent Harrison,1,1,1988,1988,29229,53,ok
 KC00054,Ian Thorne,M,1949,Ian Thorne,14,14,1988,2002,21641,17,auto_merged
 KC00055,Rodney Bowler,M,1959,Rodney Bowler,1,1,1988,1988,29310,55,ok
-KC00056,Alan Reid,M,1952,Alan Reid,33,30,1988,2021,24602,56,auto_merged
+KC00056,Alan Reid,M,1952,Alan Reid,33,30,1988,2020,24602,56,auto_merged
 KC00057,Andy Wiltshire,M,1957,Andy Wiltshire,2,2,1988,1989,26559,57,ok
 KC00058,David Fenn,M,1933,David Fenn; David Penn,1,1,1988,1988,29473,58,ok
-KC00059,Ray Willett,M,1936,Ray Willett,25,23,1988,2013,24949,59,auto_merged
+KC00059,Ray Willett,M,1936,Ray Willett,25,23,1988,2011,24949,59,auto_merged
 KC00060,Ian Bartley,M,1955,Ian Bartley,2,2,1988,1999,27885,60,auto_merged
 KC00061,Paul Guley,M,1966,Paul Guley,1,1,1988,1988,29874,60,ok
 KC00062,John Redpath,M,1952,John Redpath,1,1,1988,1988,30133,62,ok
@@ -98,7 +98,7 @@ KC00096,Arthur Williams,M,1949,Arthur Williams,2,2,1988,1989,24618,72,ok
 KC00097,Nicholas Speight,M,1966,Nicholas Speight,1,1,1988,1988,33801,97,ok
 KC00098,Christine McFarlane,F,1963,Christine McFarlane,6,6,1988,1993,29560,98,auto_merged
 KC00099,Bruce Bunny,M,1930,Bruce Bunny,1,1,1988,1988,34007,99,ok
-KC00100,Peter Dunne,M,1955,Peter Dunne,20,19,1988,2013,25851,100,auto_merged
+KC00100,Peter Dunne,M,1955,Peter Dunne,20,19,1988,2007,25851,100,auto_merged
 KC00101,Peter Hemi,M,1952,Peter Hemi,3,3,1988,1990,28404,101,ok
 KC00102,Brian Butcher,M,1956,Brian Butcher,3,3,1988,1992,26638,102,auto_merged
 KC00103,Robert Richmond,M,1934,Robert Richmond; Bob Richmond,3,3,1988,1990,26053,96,ok
@@ -219,7 +219,7 @@ KC00217,Peter O'Sullivan,M,1956,Peter O'Sullivan,3,3,1989,1991,25446,94,auto_mer
 KC00218,Lance Jennings,M,1949,Lance Jennings,1,1,1989,1989,25580,95,ok
 KC00219,Tom Greenwood,M,1946,Tom Greenwood,1,1,1989,1989,25594,96,ok
 KC00220,Alie Aitken,F,1960,Alie Aitken,1,1,1989,1989,25666,97,ok
-KC00222,Morris Hall,M,1948,Morris Hall,5,5,1989,2007,26011,100,auto_merged
+KC00222,Morris Hall,M,1948,Morris Hall,5,5,1989,2007,26089,100,auto_merged
 KC00223,David Welch,M,1956,David Welch,1,1,1989,1989,26207,102,ok
 KC00224,Mark Maginn,M,1963,Mark Maginn,6,6,1989,1996,18502,3,auto_merged
 KC00225,Gary Blair,M,1942,Gary Blair,1,1,1989,1989,26367,105,ok
@@ -253,7 +253,7 @@ KC00252,Ellen Smoothy,F,1953,Ellen Smoothy,3,3,1989,1991,25931,112,ok
 KC00253,Hamish Gow,M,1967,Hamish Gow,1,1,1989,1989,28074,138,ok
 KC00254,Colin Stevenson,M,1962,Colin Stevenson; Colin J Stevenson,1,1,1989,1989,28114,140,ok
 KC00255,Kevin Groufsky,M,1948,Kevin Groufsky,1,1,1989,1989,28137,141,ok
-KC00256,Rosalie Thompson,F,1961,Rosalie Thompson,6,6,1989,2007,25041,89,auto_merged
+KC00256,Rosalie Thompson,F,1961,Rosalie Thompson,6,6,1989,2007,25765,89,auto_merged
 KC00257,Roger Whittle,M,1956,Roger Whittle,2,2,1989,1990,28204,143,ok
 KC00258,Diane Stead,F,1942,Diane Stead,3,3,1989,1992,26834,144,auto_merged
 KC00259,Leslie Schenkel,M,1948,Leslie Schenkel; Leslie Schnekel,1,1,1989,1989,28234,144,ok
@@ -320,7 +320,7 @@ KC00319,Reece Dennison,M,1966,Reece Dennison,1,1,1989,1989,42072,229,ok
 KC00320,Russell Hurring,M,1954,Russell Hurring,14,14,1990,2017,16892,1,auto_merged
 KC00321,Steve Gurney,M,1963,Steve Gurney,1,1,1990,1990,18906,3,ok
 KC00322,Paul Forster,M,1959,Paul Forster,2,2,1990,1991,19154,5,ok
-KC00323,Roland Meyer,M,1962,Roland Meyer,14,14,1990,2021,17739,2,auto_merged
+KC00323,Roland Meyer,M,1962,Roland Meyer,14,14,1990,2021,18387,2,auto_merged
 KC00324,John Hannam,M,1953,John Hannam,1,1,1990,1990,20686,13,ok
 KC00325,James Anderson,M,1966,James Anderson,2,2,1990,1998,21303,16,auto_merged
 KC00326,Tony Coard,M,1952,Tony Coard,2,2,1990,1991,21355,17,ok
@@ -339,7 +339,7 @@ KC00339,Grant Keeble,M,1962,Grant Keeble,3,3,1990,2002,23062,39,auto_merged
 KC00340,Davie Steele,M,1969,Davie Steele,1,1,1990,1990,23367,42,ok
 KC00341,Tony Henry,M,1960,Tony Henry,6,6,1990,2002,21629,41,auto_merged
 KC00342,Bruce Nowell,M,1951,Bruce Nowell,6,6,1990,1995,21945,35,auto_merged
-KC00343,Guy De Lacy,M,1955,Guy De Lacy,2,2,1990,1997,22860,45,manual_merge
+KC00343,Guy De Lacy,M,1955,Guy De Lacy,2,2,1990,1997,23508,45,manual_merge
 KC00344,Miles de Lacy,M,1953,Miles de Lacy,5,5,1990,1996,23148,46,manual_merge
 KC00345,Neil MacCoil,M,1961,Neil MacCoil,1,1,1990,1990,23721,47,ok
 KC00346,Dave Wells,M,1952,Dave Wells,1,1,1990,1990,23809,48,ok
@@ -431,7 +431,7 @@ KC00431,Gary Newell,M,1957,Gary Newell,1,1,1990,1990,32556,188,ok
 KC00432,John Hines,M,1936,John Hines; John Mcm Hines,1,1,1990,1990,32622,191,ok
 KC00433,Roy Lilley,M,1959,Roy Lilley,1,1,1990,1990,32675,192,ok
 KC00434,Peter Bayliss,M,1971,Peter Bayliss,4,4,1990,2007,30783,195,auto_merged
-KC00435,Trevor Warr,M,1951,Trevor Warr,25,24,1990,2015,27659,161,auto_merged
+KC00435,Trevor Warr,M,1951,Trevor Warr,25,24,1990,2014,27823,161,auto_merged
 KC00436,Richard Lyth,M,1947,Richard Lyth,1,1,1990,1990,33390,199,ok
 KC00437,Peter Holden,M,1957,Peter Holden,2,2,1990,1991,28616,184,ok
 KC00438,Dale Morley,F,1965,Dale Morley,1,1,1990,1990,33923,202,ok
@@ -451,7 +451,7 @@ KC00451,Chris Robertson,M,1951,Chris Robertson,12,12,1990,2002,30205,199,auto_me
 KC00452,Ruth Kissel,F,1962,Ruth Kissel,1,1,1990,1990,38608,227,ok
 KC00453,Bruce Milne,M,1959,Bruce Milne,2,2,1990,1991,39139,229,ok
 KC00454,Graham Macky,M,1954,Graham Macky,2,2,1991,1994,17721,2,auto_merged
-KC00455,Keith Murray,M,1961,Keith Murray,8,8,1991,2000,16770,1,auto_merged
+KC00455,Keith Murray,M,1961,Keith Murray,8,8,1991,2000,16990,1,auto_merged
 KC00456,Kerry Pascoe,M,1958,Kerry Pascoe,5,5,1991,2003,18303,5,auto_merged
 KC00457,Steve Warshawer,M,1957,Steve Warshawer,1,1,1991,1991,18840,8,ok
 KC00458,Daniel Simes,M,1968,Daniel Simes,3,3,1991,1995,18809,9,auto_merged
@@ -558,7 +558,7 @@ KC00559,Neil Burns,M,1958,Neil Burns,1,1,1991,1991,28361,178,ok
 KC00560,Todd Statham,M,1969,Todd Statham,1,1,1991,1991,28361,178,ok
 KC00561,Cathy Holmes,F,1953,Cathy Holmes,1,1,1991,1991,28584,180,ok
 KC00562,Al Ross,M,1952,Al Ross,1,1,1991,1991,28598,181,ok
-KC00563,Ross Telfer,M,1958,Ross Telfer,7,6,1991,2012,20748,23,auto_merged
+KC00563,Ross Telfer,M,1958,Ross Telfer,7,6,1991,2001,20748,23,auto_merged
 KC00564,Lynn Humphrey,M,1953,Lynn Humphrey,1,1,1991,1991,28629,185,ok
 KC00565,Mark Winder,M,1953,Mark Winder,2,2,1991,1994,28724,187,needs_review
 KC00566,Chris Barraclough,M,1951,Chris Barraclough,1,1,1991,1991,28729,188,ok
@@ -604,8 +604,8 @@ KC00605,Andrew Ferguson,M,1956,Andrew Ferguson,2,2,1991,2016,32057,245,ok
 KC00606,Leon Bowers,F,1957,Leon Bowers,1,1,1991,1991,32143,246,ok
 KC00607,Merv Honeybone,M,1950,Merv Honeybone,5,5,1991,1998,26946,160,auto_merged
 KC00608,Graham Stuart,M,1957,Graham Stuart,15,15,1991,2017,29459,183,auto_merged
-KC00609,Gerry Ward,M,1960,Gerry Ward,6,6,1991,2001,30972,194,auto_merged
-KC00610,Pamela Greenslade,F,1945,Pamela Greenslade,6,6,1991,1997,27789,163,auto_merged
+KC00609,Gerry Ward,M,1960,Gerry Ward,6,6,1991,2001,32529,194,auto_merged
+KC00610,Pamela Greenslade,F,1945,Pamela Greenslade,6,6,1991,1997,28494,163,auto_merged
 KC00611,Susan Keenan,F,1952,Susan Keenan,1,1,1991,1991,32680,253,ok
 KC00612,Nikki Wells,F,1967,Nikki Wells,1,1,1991,1991,33536,254,ok
 KC00613,David Lunt,M,,David Lunt,3,3,1991,1993,24563,101,ok
@@ -640,7 +640,7 @@ KC00641,Hamish Hamilton,M,,Hamish Hamilton,1,1,1992,1992,20988,25,ok
 KC00642,Trent Hiles,M,,Trent Hiles,1,1,1992,1992,21101,26,ok
 KC00643,John Christie,M,,John Christie,1,1,1992,1992,21121,28,ok
 KC00644,Bruce Robb,M,1952,Bruce Robb,14,14,1992,2007,19380,5,auto_merged
-KC00645,Mark Green,M,,Mark Green,7,7,1992,1999,17382,3,needs_review
+KC00645,Mark Green,M,,Mark Green,7,7,1992,1999,18537,3,needs_review
 KC00646,Lawerence Knowler,M,,Lawerence Knowler,5,5,1992,1996,19881,13,auto_merged
 KC00647,Peter Tutty,M,1965,Peter Tutty,16,16,1992,2019,20529,11,auto_merged
 KC00648,Garry Shortus,M,1955,Garry Shortus,4,4,1992,2003,21509,39,auto_merged
@@ -666,7 +666,7 @@ KC00668,Nigel Kirk,M,,Nigel Kirk,2,2,1992,1993,21571,36,ok
 KC00669,J. Madgwick,F,,J. Madgwick; Jenni Madgwick,1,1,1992,1992,23940,83,ok
 KC00670,Herbie Brown,M,,Herbie Brown,6,6,1992,1997,21160,16,auto_merged
 KC00671,Susan Carnahan,F,,Susan Carnahan,4,4,1992,2001,22654,51,auto_merged
-KC00673,Denis Woods,M,,Denis Woods,6,6,1992,2007,23916,63,auto_merged
+KC00673,Denis Woods,M,,Denis Woods,6,6,1992,2007,24360,63,auto_merged
 KC00674,Mary-Clare Delahunty,F,,Mary-Clare Delahunty,1,1,1992,1992,24425,94,ok
 KC00675,Murray Watson,M,,Murray Watson,2,2,1992,1994,24428,95,auto_merged
 KC00676,Derek Carver,M,,Derek Carver,1,1,1992,1992,24473,96,ok
@@ -689,7 +689,7 @@ KC00692,Neil Smith,M,,Neil Smith,4,4,1992,1996,25129,125,needs_review
 KC00693,John Drage,M,,John Drage,2,2,1992,1993,25389,126,ok
 KC00694,Liz Thodey,F,,Liz Thodey,3,3,1992,1999,25304,57,ok
 KC00695,Paul Kelliher,M,1965,Paul Kelliher,10,10,1992,2001,22593,27,auto_merged
-KC00696,Kyan Bazley,M,1970,Kyan Bazley; Kynan Bazley,6,6,1992,2002,20720,18,manual_merge
+KC00696,Kyan Bazley,M,1970,Kyan Bazley; Kynan Bazley,6,6,1992,2002,21799,18,manual_merge
 KC00697,Simon Kirk,M,,Simon Kirk,1,1,1992,1992,25664,135,ok
 KC00698,Sarah McCorkindale,F,,Sarah McCorkindale,1,1,1992,1992,25738,136,ok
 KC00699,Tom McCaughan,M,,Tom McCaughan,3,3,1992,1995,23650,73,ok
@@ -725,7 +725,7 @@ KC00728,Andrea Pierce,F,1964,Andrea Pierce,2,2,1992,2002,28109,194,auto_merged
 KC00729,Patrick Houlihan,M,1954,Patrick Houlihan,3,3,1992,2000,27330,163,auto_merged
 KC00730,Tony Kilner,M,,Tony Kilner,3,3,1992,1994,25377,123,auto_merged
 KC00731,Andrew Murdoch,M,,Andrew Murdoch,1,1,1992,1992,28182,197,ok
-KC00732,Carolyn Foote,F,1958,Carolyn Foote; Carol Foote,9,9,1992,2004,23773,59,auto_merged
+KC00732,Carolyn Foote,F,1958,Carolyn Foote; Carol Foote,9,9,1992,2004,25879,59,auto_merged
 KC00733,Robert Scott,M,1965,Robert Scott,13,13,1992,2005,23831,79,needs_review
 KC00734,Kevin Kilbride,M,,Kevin Kilbride,2,2,1992,1993,26654,143,ok
 KC00735,Bob Clarkson,M,,Bob Clarkson,1,1,1992,1992,28339,201,ok
@@ -748,7 +748,7 @@ KC00752,Jim Leckie,M,,Jim Leckie,3,3,1992,1994,30872,234,auto_merged
 KC00753,Lee Munt,M,,Lee Munt,2,2,1992,1993,28298,187,ok
 KC00754,Carmel De Bono,F,,Carmel De Bono,1,1,1992,1992,31303,237,ok
 KC00755,Kevin King,M,,Kevin King,1,1,1992,1992,31727,239,ok
-KC00756,Jane Pauley,F,,Jane Pauley,5,5,1992,1997,28081,173,ok
+KC00756,Jane Pauley,F,,Jane Pauley,5,5,1992,1997,29843,173,ok
 KC00757,Margaret McMillan,F,1957,Margaret McMillan; Margaret Mcmillan,10,10,1992,2008,29023,178,auto_merged
 KC00758,Brenda Rabbidge,F,,Brenda Rabbidge,1,1,1992,1992,32018,243,ok
 KC00759,Graeme West,M,,Graeme West,1,1,1992,1992,32128,244,ok
@@ -781,7 +781,7 @@ KC00785,Neil Burrow,M,1962,Neil Burrow,28,28,1993,2025,20448,16,auto_merged
 KC00786,Craig Rawlinson,M,,Craig Rawlinson,1,1,1993,1993,21725,39,ok
 KC00787,Peter Munro,M,,Peter Munro,1,1,1993,1993,21844,40,ok
 KC00788,Judy Knight,F,,Judy Knight,4,4,1993,1997,21955,38,auto_merged
-KC00789,Jim Hargest,M,,Jim Hargest,6,6,1993,2001,21809,29,auto_merged
+KC00789,Jim Hargest,M,,Jim Hargest,6,6,1993,2001,22132,29,auto_merged
 KC00790,Theo Feldbrugge,M,,Theo Feldbrugge,1,1,1993,1993,22138,43,ok
 KC00791,Robert Hibbard,M,,Robert Hibbard,1,1,1993,1993,22223,44,ok
 KC00792,Mike Reid,M,,Mike Reid,2,2,1993,1994,22501,47,needs_review
@@ -797,10 +797,10 @@ KC00801,Richard Rossiter,M,,Richard Rossiter,2,2,1993,1994,23275,68,auto_merged
 KC00802,Ross Bill,M,,Ross Bill,1,1,1993,1993,23419,70,ok
 KC00803,Arthur Scott,M,1964,Arthur Scott,2,2,1993,2004,23452,49,auto_merged
 KC00804,Paul Helm,M,1962,Paul Helm,31,31,1993,2024,21139,13,auto_merged
-KC00805,Garth Fairbairn,M,1953,Garth Fairbairn,11,11,1993,2007,22555,41,auto_merged
+KC00805,Garth Fairbairn,M,1953,Garth Fairbairn,11,11,1993,2007,23101,41,auto_merged
 KC00806,Andrew Stokes,M,,Andrew Stokes,1,1,1993,1993,23842,78,ok
 KC00807,Peter Shaw,M,,Peter Shaw,2,2,1993,1996,24026,83,ok
-KC00808,Jeff Richardson,M,,Jeff Richardson,2,2,1993,1997,21750,28,ok
+KC00808,Jeff Richardson,M,,Jeff Richardson,2,2,1993,1997,24048,28,ok
 KC00809,Mike Dent,M,,Mike Dent,1,1,1993,1993,24066,85,ok
 KC00810,Peter Adamski,M,,Peter Adamski,6,6,1993,1998,23856,73,auto_merged
 KC00811,Peter Thornton,M,,Peter Thornton,1,1,1993,1993,24254,90,ok
@@ -833,14 +833,14 @@ KC00837,Andrew Sherriff,M,1967,Andrew Sherriff,5,5,1993,2005,25041,89,auto_merge
 KC00838,Kerry Hoglund,M,,Kerry Hoglund,1,1,1993,1993,26970,150,ok
 KC00839,Bernie Calder,M,,Bernie Calder,1,1,1993,1993,27005,151,ok
 KC00840,Paul Dawson,M,1956,Paul Dawson,9,9,1993,2005,27034,153,needs_review
-KC00841,Ian Strachan,M,,Ian Strachan,6,6,1993,1998,26189,118,auto_merged
+KC00841,Ian Strachan,M,,Ian Strachan,6,6,1993,1998,26996,118,auto_merged
 KC00842,Stephen Peat,M,,Stephen Peat,1,1,1993,1993,27181,156,ok
 KC00843,Joanne Muirhead,F,,Joanne Muirhead,1,1,1993,1993,27201,157,ok
 KC00844,John Roff,M,,John Roff,2,2,1993,1999,27231,158,ok
 KC00845,Michael Atkinson,M,,Michael Atkinson,1,1,1993,1993,27280,160,ok
 KC00846,Barry Allan,M,,Barry Allan,1,1,1993,1993,27312,162,ok
-KC00847,Margo Peart,F,,Margo Peart,3,3,1993,1999,26018,87,ok
-KC00848,Stephen Petty,M,1949,Stephen Petty,8,8,1993,2002,24258,50,auto_merged
+KC00847,Margo Peart,F,,Margo Peart,3,3,1993,1999,27152,87,ok
+KC00848,Stephen Petty,M,1949,Stephen Petty,8,8,1993,2002,24989,50,auto_merged
 KC00849,Richard Liggert,M,,Richard Liggert,2,2,1993,1995,27651,172,ok
 KC00850,Warwick Duncan,M,,Warwick Duncan,2,2,1993,1998,27917,149,needs_review
 KC00851,Malcolm Hammond,M,,Malcolm Hammond,1,1,1993,1993,27978,179,ok
@@ -861,16 +861,16 @@ KC00865,Horace Miller,M,,Horace Miller,8,8,1993,2009,26470,152,auto_merged
 KC00866,Winston Churchhill,M,,Winston Churchhill,1,1,1993,1993,29218,207,ok
 KC00867,Chris Cundall,M,,Chris Cundall,3,3,1993,1995,26687,156,auto_merged
 KC00868,Marie Connor,F,,Marie Connor,5,5,1993,1997,27685,184,auto_merged
-KC00869,Marion Rhodes,F,,Marion Rhodes,2,2,1993,1997,26807,143,ok
+KC00869,Marion Rhodes,F,,Marion Rhodes,2,2,1993,1997,29533,143,ok
 KC00870,Fraser Wyeth,M,,Fraser Wyeth,2,2,1993,1994,28658,209,auto_merged
-KC00871,Susan Lazar,F,,Susan Lazar,5,5,1993,1999,24850,84,ok
+KC00871,Susan Lazar,F,,Susan Lazar,5,5,1993,1999,25235,84,ok
 KC00872,Julie Brass,F,,Julie Brass,2,2,1993,1999,29658,146,ok
 KC00873,Paul Laidlaw,M,,Paul Laidlaw,2,2,1993,1994,24604,96,auto_merged
 KC00874,Pauline Vliestra,F,,Pauline Vliestra,4,4,1993,1996,27804,151,auto_merged
 KC00875,Terry Connolly,M,,Terry Connolly,1,1,1993,1993,29970,219,ok
 KC00876,Neil Doak,M,,Neil Doak,4,4,1993,2005,24291,66,needs_review
 KC00877,Ross McKenzie,M,1965,Ross McKenzie,3,3,1993,2002,30207,222,auto_merged
-KC00878,Phillipa Murdoch,F,,Phillipa Murdoch,3,3,1993,1997,27789,163,ok
+KC00878,Phillipa Murdoch,F,,Phillipa Murdoch,3,3,1993,1997,28884,163,ok
 KC00879,Mark Kelliher,M,,Mark Kelliher,1,1,1993,1993,30259,226,ok
 KC00880,William Rannard,M,,William Rannard,1,1,1993,1993,30266,227,ok
 KC00881,Theresa Lane,F,,Theresa Lane,3,3,1993,1995,28316,198,auto_merged
@@ -879,7 +879,7 @@ KC00883,Christine Nowell,F,,Christine Nowell,1,1,1993,1993,30431,232,ok
 KC00884,Lyn Wicks,F,,Lyn Wicks,1,1,1993,1993,30455,234,ok
 KC00885,Liz Murray,F,1951,Liz Murray,10,10,1993,2009,27477,177,auto_merged
 KC00886,Barbara Lambeth,F,,Barbara Lambeth,1,1,1993,1993,30705,237,ok
-KC00887,Dale Rudman,M,,Dale Rudman,5,5,1993,1998,25052,92,ok
+KC00887,Dale Rudman,M,,Dale Rudman,5,5,1993,1998,26769,92,ok
 KC00888,Susan Lyttle,F,,Susan Lyttle,2,2,1993,1995,27680,200,ok
 KC00889,Robin Trippick,M,,Robin Trippick,1,1,1993,1993,30713,240,ok
 KC00890,Cynthia Sharpe,F,,Cynthia Sharpe,1,1,1993,1993,30895,244,ok
@@ -907,7 +907,7 @@ KC00911,Bob McGarry,M,,Bob McGarry,3,3,1993,1995,30853,269,auto_merged
 KC00912,Donald Ramsay,M,,Donald Ramsay,2,2,1993,1995,23581,70,needs_review
 KC00913,Brett Naylor,M,1957,Brett Naylor,5,5,1993,2003,31022,220,auto_merged
 KC00914,Colleen Naylor,F,1958,Colleen Naylor,6,6,1993,2003,30112,143,auto_merged
-KC00915,Robyn Timings,F,,Robyn Timings,2,2,1993,1997,32187,250,ok
+KC00915,Robyn Timings,F,,Robyn Timings,2,2,1993,1997,32840,250,ok
 KC00916,Ruth McAllum,F,,Ruth McAllum,1,1,1993,1993,32840,276,ok
 KC00917,Lew Bell,M,,Lew Bell,1,1,1993,1993,33106,282,ok
 KC00918,Lindsay Smith,M,,Lindsay Smith,1,1,1993,1993,33229,283,needs_review
@@ -927,7 +927,7 @@ KC00949,Hill,M,,Hill,1,1,1994,1994,20868,22,surname_only
 KC00953,Palm,M,,Palm,1,1,1994,1994,21231,26,surname_only
 KC00956,Wright,M,,Wright,1,1,1994,1994,21431,29,surname_only
 KC00958,Biloud,M,,Biloud,1,1,1994,1994,21531,31,surname_only
-KC00959,Sandra Mewett,F,,Sandra Mewett; John Mewett,3,3,1994,1997,20858,20,ok
+KC00959,Sandra Mewett,F,,Sandra Mewett; John Mewett,3,3,1994,1997,21512,20,ok
 KC00961,Richardson,M,,Richardson,1,1,1994,1994,21778,34,surname_only
 KC00964,Fry,M,,Fry,1,1,1994,1994,22080,37,surname_only
 KC00969,Fyfe,M,,Fyfe,1,1,1994,1994,22427,42,surname_only
@@ -1032,19 +1032,19 @@ KC01233,Nick Carter,M,1959,Nick Carter,5,5,1994,2005,19390,9,auto_merged
 KC01234,Nick Boyes,M,1976,Nick Boyes,5,5,1994,2005,19505,14,needs_review
 KC01235,Murray Guise,M,,Murray Guise,2,2,1995,1997,20141,18,ok
 KC01236,Gary Dick,M,1951,Gary Dick,3,3,1995,2002,18990,6,auto_merged
-KC01237,Greg Mitchell,M,,Greg Mitchell,4,4,1995,1998,17575,4,needs_review
+KC01237,Greg Mitchell,M,,Greg Mitchell,4,4,1995,1998,19657,4,needs_review
 KC01238,Bruce Chisnall,M,,Bruce Chisnall,2,2,1995,1997,20482,24,ok
 KC01239,Louise Fairfax,F,,Louise Fairfax,3,3,1995,1997,20930,24,ok
 KC01240,Hadyn Key,M,,Hadyn Key,2,2,1994,1995,21289,28,auto_merged
 KC01241,Geoff Robinson,M,,Geoff Robinson,1,1,1995,1995,21319,31,ok
 KC01242,Nigel Parr,M,,Nigel Parr,2,2,1994,1995,21590,34,auto_merged
-KC01243,Nigel Winder,M,,Nigel Winder,4,4,1994,1997,20331,15,auto_merged
+KC01243,Nigel Winder,M,,Nigel Winder,4,4,1994,1997,21671,15,auto_merged
 KC01244,Dave Bath,M,,Dave Bath,2,2,1995,1996,22108,39,needs_review
-KC01245,Nicholas Church,M,,Nicholas Church,3,3,1995,1997,20839,19,ok
+KC01245,Nicholas Church,M,,Nicholas Church,3,3,1995,1997,22052,19,ok
 KC01246,Stephen John,M,,Stephen John,1,1,1995,1995,22305,41,ok
 KC01247,Rod Vardy,M,,Rod Vardy,1,1,1995,1995,22467,44,ok
 KC01248,Richard James,M,,Richard James,2,2,1994,1995,22497,45,auto_merged
-KC01249,Owen Rowse,M,1950,Owen Rowse,10,10,1995,2012,21689,24,auto_merged
+KC01249,Owen Rowse,M,1950,Owen Rowse,10,10,1995,2012,22534,24,auto_merged
 KC01250,Katie Fettes,F,,Katie Fettes,2,2,1994,1995,22304,41,auto_merged
 KC01251,Bruce McNaught,M,,Bruce McNaught,1,1,1995,1995,22570,49,ok
 KC01252,Tony Patton,M,,Tony Patton,1,1,1995,1995,22676,52,ok
@@ -1059,11 +1059,11 @@ KC01260,Kevin Cruikshank,M,,Kevin Cruikshank,1,1,1995,1995,23212,64,ok
 KC01261,Geoff Plunket,M,,Geoff Plunket,5,5,1994,2011,23229,58,auto_merged
 KC01262,Pete O'Connor,M,,Pete O'Connor,2,2,1995,1996,23019,39,ok
 KC01263,Aidan Craig,M,,Aidan Craig,1,1,1995,1995,23605,71,ok
-KC01264,Stephen Dyer,M,,Stephen Dyer,6,6,1994,2006,23188,51,auto_merged
+KC01264,Stephen Dyer,M,,Stephen Dyer,6,6,1994,2006,23618,51,auto_merged
 KC01265,Jonathon Emberton,M,,Jonathon Emberton,1,1,1995,1995,23652,74,ok
 KC01266,Ross Proctor,M,,Ross Proctor,1,1,1995,1995,23653,75,ok
 KC01267,John Archer,M,,John Archer,5,5,1994,1998,23504,42,auto_merged
-KC01268,Barry Stewart,M,1954,Barry Stewart,12,12,1994,2005,21556,24,auto_merged
+KC01268,Barry Stewart,M,1954,Barry Stewart,12,12,1994,2005,22791,24,auto_merged
 KC01269,Kristina Strode-Penny,F,1974,Kristina Strode-Penny,3,3,1994,2000,23831,51,auto_merged
 KC01270,John Irvine,M,,John Irvine,1,1,1995,1995,23856,81,ok
 KC01271,Robin Laidlaw,M,,Robin Laidlaw,2,2,1995,1996,22932,36,ok
@@ -1076,7 +1076,7 @@ KC01277,Neil Brown,M,,Neil Brown,1,1,1995,1995,24298,93,ok
 KC01278,William Sinclair,M,,William Sinclair,1,1,1995,1995,24312,94,ok
 KC01279,Jamie Sinclair,M,1955,Jamie Sinclair,10,10,1995,2005,23876,41,auto_merged
 KC01280,Craig McCallum,M,,Craig McCallum,2,2,1994,1995,24459,98,auto_merged
-KC01281,Bruce Winter,M,,Bruce Winter,6,6,1994,1999,20491,16,auto_merged
+KC01281,Bruce Winter,M,,Bruce Winter,6,6,1994,1999,22207,16,auto_merged
 KC01282,Craig Ramsay,M,,Craig Ramsay,2,2,1995,1996,24719,102,needs_review
 KC01283,Andrea Murray,F,,Andrea Murray,6,6,1994,1999,20974,12,needs_review
 KC01284,Nancy Rehrer,F,,Nancy Rehrer,1,1,1995,1995,24823,106,ok
@@ -1122,13 +1122,13 @@ KC01323,Garry Applegarth,M,,Garry Applegarth,1,1,1995,1995,26845,172,ok
 KC01324,Peter Dilks,M,1950,Peter Dilks,11,11,1994,2007,25555,71,auto_merged
 KC01325,Klaus Neumann,M,,Klaus Neumann,1,1,1995,1995,26848,174,ok
 KC01326,Kelvin Moore,M,,Kelvin Moore,1,1,1995,1995,26902,176,ok
-KC01327,Scot Duffton,M,,Scot Duffton,2,2,1995,1997,26454,131,ok
+KC01327,Scot Duffton,M,,Scot Duffton,2,2,1995,1997,26915,131,ok
 KC01328,Tracey Watson,F,1964,Tracey Watson,2,2,1995,2002,26939,134,auto_merged
 KC01329,Peter Pohl,M,,Peter Pohl,1,1,1995,1995,26973,181,ok
 KC01330,Steve Drake,M,,Steve Drake,1,1,1995,1995,27004,182,ok
 KC01331,Murray McGaughran,M,,Murray McGaughran,1,1,1995,1995,27073,183,ok
 KC01332,Dardy Wallace,M,,Dardy Wallace,3,3,1994,1996,26051,139,auto_merged
-KC01333,Terry Egerton,M,,Terry Egerton,2,2,1995,1997,26574,136,ok
+KC01333,Terry Egerton,M,,Terry Egerton,2,2,1995,1997,27405,136,ok
 KC01334,Dale Lancaster,M,,Dale Lancaster,1,1,1995,1995,27410,192,ok
 KC01335,Sue Wright,F,,Sue Wright,1,1,1995,1995,27411,193,ok
 KC01336,Kevin Leatherby,M,,Kevin Leatherby,2,2,1995,1996,27007,131,ok
@@ -1137,7 +1137,7 @@ KC01338,Nickolai Titov,M,,Nickolai Titov,1,1,1995,1995,27735,204,ok
 KC01339,Alan Foote,M,,Alan Foote,2,2,1995,1997,27852,205,ok
 KC01340,Michael Phillips,M,,Michael Phillips,2,2,1995,1997,27858,194,ok
 KC01341,Neil Bolton,M,,Neil Bolton,6,6,1994,1999,27171,136,auto_merged
-KC01342,Peter Cook,M,1953,Peter Cook,15,15,1995,2011,24891,69,auto_merged
+KC01342,Peter Cook,M,1953,Peter Cook,15,15,1995,2011,25053,69,auto_merged
 KC01343,Gavin Udy,M,,Gavin Udy,2,2,1995,2002,28099,184,auto_merged
 KC01344,Phillip Stringer,M,1955,Phillip Stringer,6,6,1995,2000,26450,81,auto_merged
 KC01345,Paul Knight,M,,Paul Knight,1,1,1995,1995,28230,217,ok
@@ -1153,7 +1153,7 @@ KC01354,Mark Fletcher,M,1964,Mark Fletcher,20,20,1995,2023,26526,97,auto_merged
 KC01355,Robyn Anderson,F,,Robyn Anderson,2,2,1995,1996,28335,164,ok
 KC01356,Glenys Karran,F,,Glenys Karran,1,1,1995,1995,29327,240,ok
 KC01357,James Jeffrey,M,,James Jeffrey,1,1,1995,1995,29328,241,ok
-KC01358,Sue Carr,F,,Sue Carr,6,6,1994,1999,28339,169,auto_merged
+KC01358,Sue Carr,F,,Sue Carr,6,6,1994,1999,29032,169,auto_merged
 KC01359,Bryan Bloomfield,M,,Bryan Bloomfield,6,6,1994,2011,28035,159,auto_merged
 KC01360,Stuart Anderson,M,,Stuart Anderson,1,1,1995,1995,29520,245,ok
 KC01361,Alex Evans,M,,Alex Evans,1,1,1995,1995,29632,248,ok
@@ -1184,7 +1184,7 @@ KC01385,Barry Ellis,M,,Barry Ellis,2,2,1994,1995,30253,234,auto_merged
 KC01386,Robert Doughty,M,,Robert Doughty,1,1,1995,1995,32866,288,ok
 KC01387,Stephen Robertson,M,,Stephen Robertson,1,1,1995,1995,32866,288,ok
 KC01388,Joanna Attfield,F,,Joanna Attfield,2,2,1995,1996,30007,200,ok
-KC01389,Toni Green,F,1972,Toni Green,10,10,1995,2015,29505,200,auto_merged
+KC01389,Toni Green,F,1972,Toni Green,10,10,1995,2015,30573,200,auto_merged
 KC01390,Nicholas Deane,M,,Nicholas Deane,3,3,1994,1998,33293,281,auto_merged
 KC01391,Paul Ellwood,M,,Paul Ellwood,1,1,1995,1995,33489,295,ok
 KC01392,Wayne Jones,M,,Wayne Jones,2,2,1995,1996,34174,276,needs_review
@@ -1214,8 +1214,8 @@ KC01415,Bruce McLeod,M,,Bruce McLeod; Bruce Mcleod,2,2,1996,2011,23113,42,auto_m
 KC01416,Leonard Hannah,M,,Leonard Hannah,1,1,1996,1996,23126,43,ok
 KC01417,Jason Gerrie,M,,Jason Gerrie,1,1,1996,1996,23253,44,ok
 KC01418,Arthur Collins,M,1958,Arthur Collins,2,2,1996,2002,23461,32,auto_merged
-KC01419,Hamish Angus,M,,Hamish Angus,3,3,1996,1998,22181,33,ok
-KC01420,Peter Whitehead,M,,Peter Whitehead,2,2,1996,1997,22331,36,ok
+KC01419,Hamish Angus,M,,Hamish Angus,3,3,1996,1998,22886,33,ok
+KC01420,Peter Whitehead,M,,Peter Whitehead,2,2,1996,1997,23859,36,ok
 KC01421,Neil Chapman,M,,Neil Chapman,1,1,1996,1996,23877,55,ok
 KC01422,Allen Hansen,M,,Allen Hansen,1,1,1996,1996,24012,58,ok
 KC01423,John Duggan,M,,John Duggan,1,1,1996,1996,24176,63,ok
@@ -1223,11 +1223,11 @@ KC01424,Phil Stedman,M,,Phil Stedman; Phillip Stedman,3,3,1996,2017,22260,22,man
 KC01425,Greg Way,M,,Greg Way,1,1,1996,1996,24330,67,ok
 KC01426,Ross Hebblethwai,M,,Ross Hebblethwai,1,1,1996,1996,24358,69,ok
 KC01427,Graham Saunders,M,,Graham Saunders,2,2,1996,1998,24543,72,ok
-KC01428,Stephen Crowther,M,,Stephen Crowther,2,2,1996,1997,23891,62,ok
+KC01428,Stephen Crowther,M,,Stephen Crowther,2,2,1996,1997,24582,62,ok
 KC01429,Carl McKay,M,,Carl McKay,1,1,1996,1996,24597,75,ok
 KC01430,Tony Banbrook,M,,Tony Banbrook,1,1,1996,1996,24779,77,ok
 KC01431,Hamish Robb,M,,Hamish Robb,1,1,1996,1996,24801,79,needs_review
-KC01432,Rod Thornton,M,,Rod Thornton,2,2,1996,1997,24192,71,ok
+KC01432,Rod Thornton,M,,Rod Thornton,2,2,1996,1997,24926,71,ok
 KC01433,Robert Campbell,M,,Robert Campbell,1,1,1996,1996,24929,82,ok
 KC01434,Paul Fowler,M,1960,Paul Fowler,4,4,1996,2000,25020,88,auto_merged
 KC01435,Derek Brown,M,,Derek Brown,2,2,1996,1998,25070,89,ok
@@ -1237,7 +1237,7 @@ KC01438,Stephen Mark,M,,Stephen Mark,1,1,1996,1996,25317,94,ok
 KC01439,Naoki Ouchi,M,,Naoki Ouchi,1,1,1996,1996,25367,97,ok
 KC01440,Peter Ford,M,1950,Peter Ford,7,7,1996,2004,25213,56,needs_review
 KC01441,Steve Sanderson,M,,Steve Sanderson,1,1,1996,1996,25659,100,ok
-KC01442,Wayne Stachurski,M,,Wayne Stachurski,2,2,1996,1997,22959,48,ok
+KC01442,Wayne Stachurski,M,,Wayne Stachurski,2,2,1996,1997,25664,48,ok
 KC01443,Evan France,M,,Evan France,1,1,1996,1996,25960,107,ok
 KC01444,Jason Fiebig,M,1973,Jason Fiebig,2,2,1996,2000,25019,46,auto_merged
 KC01445,Andrew Goodger,M,,Andrew Goodger,1,1,1996,1996,25965,109,ok
@@ -1259,18 +1259,18 @@ KC01460,Ian Douglas,M,,Ian Douglas,1,1,1996,1996,27377,143,ok
 KC01461,Britta Christensen,F,,Britta Christensen,1,1,1996,1996,27460,146,ok
 KC01462,John Empson,M,,John Empson,1,1,1996,1996,27807,153,ok
 KC01463,Sally Greenwood,F,,Sally Greenwood,1,1,1996,1996,27820,155,ok
-KC01464,Craig Clark,M,,Craig Clark,2,2,1996,1997,26761,140,ok
-KC01465,Grant Bennett,M,1966,Grant Bennett,7,7,1996,2012,23451,43,auto_merged
+KC01464,Craig Clark,M,,Craig Clark,2,2,1996,1997,27850,140,ok
+KC01465,Grant Bennett,M,1966,Grant Bennett,7,7,1996,2012,24302,43,auto_merged
 KC01466,Jamie Robinson,M,,Jamie Robinson,1,1,1996,1996,28338,165,ok
 KC01467,Ross Davies,M,,Ross Davies,1,1,1996,1996,28693,171,ok
 KC01469,Jules Muir,M,,Jules Muir,1,1,1996,1996,28803,174,ok
-KC01470,Wade Taylor,M,1969,Wade Taylor,5,5,1996,2001,28223,126,auto_merged
+KC01470,Wade Taylor,M,1969,Wade Taylor,5,5,1996,2001,29020,126,auto_merged
 KC01471,Narito Sato,M,,Narito Sato,1,1,1996,1996,29073,180,ok
 KC01472,Mark Peters,M,,Mark Peters,2,2,1994,1996,24539,93,auto_merged
 KC01473,Joss Beadle,F,,Joss Beadle,1,1,1996,1996,29230,183,ok
 KC01474,James Tither,M,,James Tither,1,1,1996,1996,29341,185,ok
 KC01475,Miles Craighead,M,,Miles Craighead,2,2,1996,1999,26123,73,ok
-KC01476,Duncan Helm,M,,Duncan Helm,3,3,1996,1999,27552,137,ok
+KC01476,Duncan Helm,M,,Duncan Helm,3,3,1996,1999,29360,137,ok
 KC01477,Barry Neville,M,,Barry Neville,1,1,1996,1996,29718,192,ok
 KC01478,Dairne Poole,M,,Dairne Poole,1,1,1996,1996,29766,193,ok
 KC01479,Mark Duckworth,M,,Mark Duckworth,1,1,1996,1996,29895,195,ok
@@ -1285,11 +1285,11 @@ KC01487,Michelle Collie,F,,Michelle Collie,1,1,1996,1996,31102,217,ok
 KC01488,Noel Christensen,M,,Noel Christensen,1,1,1996,1996,31109,218,ok
 KC01489,Alastair McLean,M,,Alastair McLean,2,2,1996,2006,31114,220,auto_merged
 KC01490,Daniel Batchelor,M,1976,Daniel Batchelor; Dan Batchelor,2,2,1996,2016,31232,223,manual_merge
-KC01491,Graham Allison,M,,Graham Allison,2,2,1996,1997,28629,186,ok
+KC01491,Graham Allison,M,,Graham Allison,2,2,1996,1997,31248,186,ok
 KC01492,Jan MacKenzie,F,,Jan MacKenzie,1,1,1996,1996,31310,225,ok
 KC01493,Peter Ryan,M,,Peter Ryan,1,1,1996,1996,31834,230,ok
 KC01494,John Fogarty,M,,John Fogarty,1,1,1996,1996,31848,231,ok
-KC01495,Lesley Turner,F,,Lesley Turner,3,3,1996,1999,31495,218,ok
+KC01495,Lesley Turner,F,,Lesley Turner,3,3,1996,1999,31856,218,ok
 KC01496,Daniel Kemp,M,,Daniel Kemp,1,1,1996,1996,31896,234,ok
 KC01497,Valmai Breen,F,,Valmai Breen,1,1,1996,1996,31919,235,ok
 KC01498,Patricia Elliott,F,,Patricia Elliott,1,1,1996,1996,31936,236,ok
@@ -1306,7 +1306,7 @@ KC01508,Neil McNeil,M,,Neil McNeil,1,1,1996,1996,33784,250,ok
 KC01509,Joanne Baddeley,F,,Joanne Baddeley,1,1,1996,1996,33951,254,ok
 KC01510,Colin Horton,M,,Colin Horton,1,1,1996,1996,34112,257,ok
 KC01511,Sandra Wesley,F,,Sandra Wesley,5,5,1996,2000,32228,219,auto_merged
-KC01512,Pauline Gillan,F,1956,Pauline Gillan,9,9,1996,2008,33170,201,auto_merged
+KC01512,Pauline Gillan,F,1956,Pauline Gillan,9,9,1996,2008,33700,201,auto_merged
 KC01513,Evelyn Rodriguez,F,,Evelyn Rodriguez,1,1,1996,1996,34763,261,ok
 KC01514,Barrie Sheehy,M,1951,Barrie Sheehy,6,6,1996,2012,33889,252,auto_merged
 KC01515,Evan Vertue,M,,Evan Vertue,1,1,1996,1996,36440,270,ok
@@ -1314,148 +1314,148 @@ KC01516,Nicolette Finlayson,F,,Nicolette Finlayson,1,1,1996,1996,37156,273,ok
 KC01517,Hiroshi Yaku,M,,Hiroshi Yaku,1,1,1996,1996,37186,275,ok
 KC01518,Hiromi Yamada,M,,Hiromi Yamada,1,1,1996,1996,38875,280,ok
 KC01519,Kazutushi Saito,M,,Kazutushi Saito,1,1,1996,1996,40103,281,ok
-KC01520,Theresa Strachan,F,,Theresa Strachan,3,3,1996,1998,35970,282,ok
+KC01520,Theresa Strachan,F,,Theresa Strachan,3,3,1996,1998,38262,282,ok
 KC01521,James Sommerville,M,,James Sommerville,1,1,1996,1996,40569,285,ok
-KC01522,Annette Flewellen,F,1952,Annette Flewellen,5,5,1996,2005,36535,286,auto_merged
-KC01523,Peter Lohmann,M,,Peter Lohmann,2,2,1996,1997,32730,265,ok
-KC01524,Andriy Reyyer,M,1972,Andriy Reyyer; Andrey Reyer,3,3,1997,2000,17340,2,auto_merged
-KC01525,Bruce Henderson,M,,Bruce Henderson,1,1,1997,1997,19160,10,needs_review
-KC01526,Andrea Priestley,F,,Andrea Priestley,2,2,1997,1998,19236,11,ok
-KC01527,Paul King,M,,Paul King,2,2,1997,1998,19501,7,ok
+KC01522,Annette Flewellen,F,1952,Annette Flewellen,5,5,1996,2005,38713,286,auto_merged
+KC01523,Peter Lohmann,M,,Peter Lohmann,2,2,1996,1997,40965,265,ok
+KC01524,Andriy Reyyer,M,1972,Andriy Reyyer; Andrey Reyer,3,3,1997,2000,18170,2,auto_merged
+KC01525,Bruce Henderson,M,,Bruce Henderson,1,1,1997,1997,,10,needs_review
+KC01526,Andrea Priestley,F,,Andrea Priestley,2,2,1997,1998,22665,11,ok
+KC01527,Paul King,M,,Paul King,2,2,1997,1998,20182,7,ok
 KC01528,Martin Lukes,M,1971,Martin Lukes,12,12,1997,2013,17353,1,auto_merged
-KC01529,Ian Corson,M,,Ian Corson,1,1,1997,1997,20577,17,ok
-KC01530,Grant Winwood,M,,Grant Winwood,1,1,1997,1997,21031,21,ok
-KC01531,Christian Snoderegger,M,,Christian Snoderegger,1,1,1997,1997,21960,30,ok
-KC01532,Lachlan Ashton,M,,Lachlan Ashton,1,1,1997,1997,22054,31,ok
-KC01533,Scott Molina,M,1960,Scott Molina,2,2,1997,2009,22163,32,auto_merged
-KC01534,Tania Burtenshaw,F,,Tania Burtenshaw,1,1,1997,1997,22176,33,ok
-KC01535,Allister Leach,M,1956,Allister Leach; Alister Leach,2,2,1997,2002,22250,28,auto_merged
-KC01536,Jonathon Chambers,M,,Jonathon Chambers,1,1,1997,1997,22344,37,ok
-KC01537,Eric Wyss,M,,Eric Wyss,1,1,1997,1997,22362,38,ok
-KC01538,Dave Coleman,M,,Dave Coleman,1,1,1997,1997,22530,41,ok
-KC01539,Mike Richardson,M,1961,Mike Richardson,3,3,1997,2002,22563,43,auto_merged
-KC01540,Craig Dunnett,M,1974,Craig Dunnett,5,5,1997,2018,22829,44,auto_merged
-KC01542,Tim Strang,M,,Tim Strang,1,1,1997,1997,22909,46,ok
-KC01543,Anthony White,M,,Anthony White,1,1,1997,1997,23048,49,ok
-KC01544,Rob Wayne,M,,Rob Wayne,1,1,1997,1997,23154,50,ok
+KC01529,Ian Corson,M,,Ian Corson,1,1,1997,1997,,17,ok
+KC01530,Grant Winwood,M,,Grant Winwood,1,1,1997,1997,,21,ok
+KC01531,Christian Snoderegger,M,,Christian Snoderegger,1,1,1997,1997,,30,ok
+KC01532,Lachlan Ashton,M,,Lachlan Ashton,1,1,1997,1997,,31,ok
+KC01533,Scott Molina,M,1960,Scott Molina,2,2,1997,2009,29663,32,auto_merged
+KC01534,Tania Burtenshaw,F,,Tania Burtenshaw,1,1,1997,1997,,33,ok
+KC01535,Allister Leach,M,1956,Allister Leach; Alister Leach,2,2,1997,2002,22614,28,auto_merged
+KC01536,Jonathon Chambers,M,,Jonathon Chambers,1,1,1997,1997,,37,ok
+KC01537,Eric Wyss,M,,Eric Wyss,1,1,1997,1997,,38,ok
+KC01538,Dave Coleman,M,,Dave Coleman,1,1,1997,1997,,41,ok
+KC01539,Mike Richardson,M,1961,Mike Richardson,3,3,1997,2002,23773,43,auto_merged
+KC01540,Craig Dunnett,M,1974,Craig Dunnett,5,5,1997,2018,23924,44,auto_merged
+KC01542,Tim Strang,M,,Tim Strang,1,1,1997,1997,,46,ok
+KC01543,Anthony White,M,,Anthony White,1,1,1997,1997,,49,ok
+KC01544,Rob Wayne,M,,Rob Wayne,1,1,1997,1997,,50,ok
 KC01545,Albie Jane,M,1952,Albie Jane,2,2,1997,2001,22835,30,auto_merged
-KC01546,Brendan Daly,M,,Brendan Daly,1,1,1997,1997,23305,54,ok
-KC01547,Denise Higgison,F,,Denise Higgison,1,1,1997,1997,23707,58,ok
-KC01548,Peter Hoskinson,M,,Peter Hoskinson,1,1,1997,1997,23840,60,ok
-KC01549,Steve Prosser,M,1962,Steve Prosser,4,4,1997,2006,24143,67,auto_merged
+KC01546,Brendan Daly,M,,Brendan Daly,1,1,1997,1997,,54,ok
+KC01547,Denise Higgison,F,,Denise Higgison,1,1,1997,1997,,58,ok
+KC01548,Peter Hoskinson,M,,Peter Hoskinson,1,1,1997,1997,,60,ok
+KC01549,Steve Prosser,M,1962,Steve Prosser,4,4,1997,2006,31842,67,auto_merged
 KC01550,David King,M,,David King,3,3,1994,1998,24087,51,needs_review
 KC01551,John Williams,M,,John Williams,2,2,1997,1999,23062,25,ok
-KC01552,Bruce Loving,M,,Bruce Loving,2,2,1997,1998,24187,70,ok
-KC01553,Ian Staples,M,1952,Ian Staples,4,4,1997,2005,24379,65,auto_merged
-KC01554,Julie Wilson,F,,Julie Wilson,2,2,1997,1998,24399,76,ok
-KC01555,David Campbell,M,,David Campbell,3,3,1997,1999,24513,58,needs_review
-KC01556,Matthew Edwards,M,,Matthew Edwards,1,1,1997,1997,24625,80,ok
-KC01557,Travis Hughes,M,,Travis Hughes,1,1,1997,1997,24756,82,ok
-KC01558,Vicki Alexander,F,,Vicki Alexander,1,1,1997,1997,24849,85,ok
-KC01559,Allister Knox,M,,Allister Knox,1,1,1997,1997,25168,93,ok
-KC01560,Alan Western,M,1951,Alan Western,3,3,1997,2003,25415,96,auto_merged
-KC01561,Ian Baker,M,,Ian Baker,2,2,1997,1998,25443,98,ok
-KC01562,Ian Longman,M,,Ian Longman,1,1,1997,1997,25456,99,ok
-KC01563,Jeremy Peters,M,1961,Jeremy Peters,2,2,1997,2000,25531,100,auto_merged
-KC01564,Adrian Camm,M,,Adrian Camm,1,1,1997,1997,25610,101,ok
-KC01565,Brigitte Nimmo,F,,Brigitte Nimmo,1,1,1997,1997,25657,102,ok
-KC01566,Robyn Perrin,F,1954,Robyn Perrin,8,8,1997,2007,25999,94,auto_merged
-KC01567,Russell Williams,M,,Russell Williams,1,1,1997,1997,26069,112,ok
-KC01568,Ron Esplin,M,1945,Ron Esplin,5,5,1997,2001,26114,114,auto_merged
-KC01569,Mark Duncan,M,,Mark Duncan,1,1,1997,1997,26129,116,ok
-KC01570,Graham Jukes,M,,Graham Jukes,1,1,1997,1997,26222,120,ok
+KC01552,Bruce Loving,M,,Bruce Loving,2,2,1997,1998,26410,70,ok
+KC01553,Ian Staples,M,1952,Ian Staples,4,4,1997,2005,24921,65,auto_merged
+KC01554,Julie Wilson,F,,Julie Wilson,2,2,1997,1998,25392,76,ok
+KC01555,David Campbell,M,,David Campbell,3,3,1997,1999,24944,58,needs_review
+KC01556,Matthew Edwards,M,,Matthew Edwards,1,1,1997,1997,,80,ok
+KC01557,Travis Hughes,M,,Travis Hughes,1,1,1997,1997,,82,ok
+KC01558,Vicki Alexander,F,,Vicki Alexander,1,1,1997,1997,,85,ok
+KC01559,Allister Knox,M,,Allister Knox,1,1,1997,1997,,93,ok
+KC01560,Alan Western,M,1951,Alan Western,3,3,1997,2003,27882,96,auto_merged
+KC01561,Ian Baker,M,,Ian Baker,2,2,1997,1998,26248,98,ok
+KC01562,Ian Longman,M,,Ian Longman,1,1,1997,1997,,99,ok
+KC01563,Jeremy Peters,M,1961,Jeremy Peters,2,2,1997,2000,30984,100,auto_merged
+KC01564,Adrian Camm,M,,Adrian Camm,1,1,1997,1997,,101,ok
+KC01565,Brigitte Nimmo,F,,Brigitte Nimmo,1,1,1997,1997,,102,ok
+KC01566,Robyn Perrin,F,1954,Robyn Perrin,8,8,1997,2007,27424,94,auto_merged
+KC01567,Russell Williams,M,,Russell Williams,1,1,1997,1997,,112,ok
+KC01568,Ron Esplin,M,1945,Ron Esplin,5,5,1997,2001,28651,114,auto_merged
+KC01569,Mark Duncan,M,,Mark Duncan,1,1,1997,1997,,116,ok
+KC01570,Graham Jukes,M,,Graham Jukes,1,1,1997,1997,,120,ok
 KC01571,David Low,M,,David Low,3,3,1997,1999,24460,44,ok
-KC01572,Leonie Ryan,F,,Leonie Ryan,1,1,1997,1997,26324,123,ok
+KC01572,Leonie Ryan,F,,Leonie Ryan,1,1,1997,1997,,123,ok
 KC01573,Terry Duff,M,1963,Terry Duff,2,2,1997,2002,24844,58,auto_merged
-KC01574,Jenny Cossey,F,,Jenny Cossey,1,1,1997,1997,26496,132,ok
-KC01575,Harriette Carr,F,,Harriette Carr,2,2,1997,1998,26566,135,ok
-KC01576,Airini Caddick,F,,Airini Caddick,1,1,1997,1997,26633,137,ok
-KC01577,Jason Woolley,M,,Jason Woolley,1,1,1997,1997,26721,138,ok
-KC01578,Karen Hurley,F,,Karen Hurley,1,1,1997,1997,26748,139,ok
-KC01579,Gary Osborne,M,,Gary Osborne,1,1,1997,1997,26773,142,ok
+KC01574,Jenny Cossey,F,,Jenny Cossey,1,1,1997,1997,,132,ok
+KC01575,Harriette Carr,F,,Harriette Carr,2,2,1997,1998,27681,135,ok
+KC01576,Airini Caddick,F,,Airini Caddick,1,1,1997,1997,,137,ok
+KC01577,Jason Woolley,M,,Jason Woolley,1,1,1997,1997,,138,ok
+KC01578,Karen Hurley,F,,Karen Hurley,1,1,1997,1997,,139,ok
+KC01579,Gary Osborne,M,,Gary Osborne,1,1,1997,1997,,142,ok
 KC01580,Colin McGillivray,M,1957,Colin McGillivray,10,10,1997,2007,24843,44,auto_merged
-KC01581,Trevor Breen,M,,Trevor Breen,1,1,1997,1997,26857,145,ok
-KC01582,Allan Tulloch,M,,Allan Tulloch,1,1,1997,1997,26879,146,ok
-KC01583,Ross Buxton,M,1957,Ross Buxton,5,5,1997,2007,27019,147,auto_merged
-KC01584,Pauline Sidon,F,,Pauline Sidon,2,2,1997,2006,27162,148,auto_merged
+KC01581,Trevor Breen,M,,Trevor Breen,1,1,1997,1997,,145,ok
+KC01582,Allan Tulloch,M,,Allan Tulloch,1,1,1997,1997,,146,ok
+KC01583,Ross Buxton,M,1957,Ross Buxton,5,5,1997,2007,29011,147,auto_merged
+KC01584,Pauline Sidon,F,,Pauline Sidon,2,2,1997,2006,33116,148,auto_merged
 KC01585,Noel Eley,M,1950,Noel Eley,10,10,1997,2006,25517,62,auto_merged
-KC01586,Alwyn A Eade,F,,Alwyn A Eade,2,2,1997,1998,27264,150,ok
-KC01587,Paul Rogers,M,,Paul Rogers,1,1,1997,1997,27341,151,ok
+KC01586,Alwyn A Eade,F,,Alwyn A Eade,2,2,1997,1998,29938,150,ok
+KC01587,Paul Rogers,M,,Paul Rogers,1,1,1997,1997,,151,ok
 KC01588,Phil Flanagan,M,,Phil Flanagan,2,2,1997,1998,25383,75,ok
-KC01589,Shane Johnstone,M,,Shane Johnstone,1,1,1997,1997,27343,153,ok
-KC01590,Tim Oaks,M,,Tim Oaks,1,1,1997,1997,27550,157,ok
+KC01589,Shane Johnstone,M,,Shane Johnstone,1,1,1997,1997,,153,ok
+KC01590,Tim Oaks,M,,Tim Oaks,1,1,1997,1997,,157,ok
 KC01591,Malcolm Rae,M,1963,Malcolm Rae,4,4,1997,2004,26032,96,auto_merged
-KC01592,Lina Elliott,F,,Lina Elliott,1,1,1997,1997,27593,160,ok
-KC01593,Kim Forbes,F,,Kim Forbes,2,2,1997,1998,27654,161,ok
-KC01594,Simon Wilkinson,M,1958,Simon Wilkinson,8,8,1997,2006,27971,156,auto_merged
-KC01595,Robyn Skelton,F,,Robyn Skelton,2,2,1994,1997,27987,167,auto_merged
-KC01596,Wendy Farrow,F,,Wendy Farrow,1,1,1997,1997,28074,170,ok
+KC01592,Lina Elliott,F,,Lina Elliott,1,1,1997,1997,,160,ok
+KC01593,Kim Forbes,F,,Kim Forbes,2,2,1997,1998,31760,161,ok
+KC01594,Simon Wilkinson,M,1958,Simon Wilkinson,8,8,1997,2006,29207,156,auto_merged
+KC01595,Robyn Skelton,F,,Robyn Skelton,2,2,1994,1997,28465,167,auto_merged
+KC01596,Wendy Farrow,F,,Wendy Farrow,1,1,1997,1997,,170,ok
 KC01597,Barbara Mowat-Davies,F,,Barbara Mowat-Davies,3,3,1997,1999,26595,93,ok
-KC01598,Craig Donaldson,M,,Craig Donaldson,1,1,1997,1997,28078,172,ok
-KC01599,James Holborow,M,1974,James Holborow,3,3,1997,2001,28204,127,auto_merged
-KC01600,Sally Nicoll,F,1958,Sally Nicoll; Sally Mae Nicoll,24,24,1997,2024,28356,114,auto_merged
+KC01598,Craig Donaldson,M,,Craig Donaldson,1,1,1997,1997,,172,ok
+KC01599,James Holborow,M,1974,James Holborow,3,3,1997,2001,29358,127,auto_merged
+KC01600,Sally Nicoll,F,1958,Sally Nicoll; Sally Mae Nicoll,24,24,1997,2024,28453,114,auto_merged
 KC01601,Malcolm Thornton,M,,Malcolm Thornton,3,3,1997,2005,26037,70,auto_merged
-KC01602,Ellis Emmett,M,,Ellis Emmett,2,2,1997,1998,28513,176,ok
-KC01603,Peter McKenzie,M,,Peter McKenzie,2,2,1997,1998,28571,162,ok
-KC01604,Don Hurley,M,,Don Hurley,1,1,1997,1997,28665,187,ok
-KC01605,James McGruer,M,,James McGruer,1,1,1997,1997,28802,190,ok
+KC01602,Ellis Emmett,M,,Ellis Emmett,2,2,1997,1998,29440,176,ok
+KC01603,Peter McKenzie,M,,Peter McKenzie,2,2,1997,1998,28770,162,ok
+KC01604,Don Hurley,M,,Don Hurley,1,1,1997,1997,,187,ok
+KC01605,James McGruer,M,,James McGruer,1,1,1997,1997,,190,ok
 KC01606,Kathleen Page,F,,Kathleen Page,3,3,1997,2001,27202,127,auto_merged
 KC01607,Miriam Jones,F,1966,Miriam Jones,3,3,1997,2000,26957,87,auto_merged
-KC01608,Miyako Tsukamoto,M,,Miyako Tsukamoto,1,1,1997,1997,29477,199,ok
-KC01609,Catharina Tegels,F,,Catharina Tegels,1,1,1997,1997,29663,202,ok
-KC01610,Shona Niven,F,,Shona Niven,1,1,1997,1997,29735,203,ok
-KC01611,Christopher Johnson,M,,Christopher Johnson,1,1,1997,1997,29959,207,ok
-KC01612,Jessica Hurring,F,,Jessica Hurring,1,1,1997,1997,30167,208,ok
-KC01613,Keith Frankum,M,,Keith Frankum,1,1,1997,1997,30167,208,ok
+KC01608,Miyako Tsukamoto,M,,Miyako Tsukamoto,1,1,1997,1997,,199,ok
+KC01609,Catharina Tegels,F,,Catharina Tegels,1,1,1997,1997,,202,ok
+KC01610,Shona Niven,F,,Shona Niven,1,1,1997,1997,,203,ok
+KC01611,Christopher Johnson,M,,Christopher Johnson,1,1,1997,1997,,207,ok
+KC01612,Jessica Hurring,F,,Jessica Hurring,1,1,1997,1997,,208,ok
+KC01613,Keith Frankum,M,,Keith Frankum,1,1,1997,1997,,208,ok
 KC01614,Janice Thornton,F,,Janice Thornton,2,2,1997,1999,27717,95,ok
-KC01615,Nick Story,M,,Nick Story,1,1,1997,1997,30449,212,ok
-KC01616,Trevor Ward,M,1944,Trevor Ward,4,4,1997,2000,30500,174,auto_merged
+KC01615,Nick Story,M,,Nick Story,1,1,1997,1997,,212,ok
+KC01616,Trevor Ward,M,1944,Trevor Ward,4,4,1997,2000,31375,174,auto_merged
 KC01617,Denise Stewart-Jacks,F,,Denise Stewart-Jacks,2,2,1997,1998,30456,196,ok
 KC01618,Phillip Scott,M,,Phillip Scott,2,2,1997,1998,25802,89,ok
-KC01619,Colin Gilbert,M,1973,Colin Gilbert,3,3,1997,2007,30811,219,auto_merged
-KC01620,Jim McCormick,M,,Jim McCormick,2,2,1997,1998,30820,221,ok
+KC01619,Colin Gilbert,M,1973,Colin Gilbert,3,3,1997,2007,33860,219,auto_merged
+KC01620,Jim McCormick,M,,Jim McCormick,2,2,1997,1998,34417,221,ok
 KC01621,Susan McAllister,F,1961,Susan McAllister,4,4,1997,2000,25205,54,auto_merged
-KC01622,Robert Cunningham,M,,Robert Cunningham,1,1,1997,1997,31110,226,ok
-KC01623,Heather Hore,F,,Heather Hore,2,2,1997,1998,31172,228,ok
-KC01624,Carol Hand,F,,Carol Hand,2,2,1997,2018,31289,232,auto_merged
-KC01625,Ian Smith,M,,Ian Smith,1,1,1997,1997,31406,235,ok
-KC01626,Hiromi Komatsu,M,,Hiromi Komatsu,1,1,1997,1997,31539,239,ok
-KC01627,Jason MacDonald,M,,Jason MacDonald,1,1,1997,1997,31641,240,ok
-KC01628,Ian Buick,M,,Ian Buick,2,2,1997,1998,31737,242,ok
-KC01629,Tricia Foote,F,1951,Tricia Foote; Patricia Foote,3,3,1997,2000,31808,197,auto_merged
-KC01630,Jenny Harris,F,,Jenny Harris,2,2,1994,1997,32048,247,auto_merged
-KC01631,Anna Hancock,F,,Anna Hancock,1,1,1997,1997,32187,250,ok
-KC01632,Anne Dixon,F,1952,Anne Dixon,3,3,1997,2002,32187,250,auto_merged
+KC01622,Robert Cunningham,M,,Robert Cunningham,1,1,1997,1997,,226,ok
+KC01623,Heather Hore,F,,Heather Hore,2,2,1997,1998,32446,228,ok
+KC01624,Carol Hand,F,,Carol Hand,2,2,1997,2018,33351,232,auto_merged
+KC01625,Ian Smith,M,,Ian Smith,1,1,1997,1997,,235,ok
+KC01626,Hiromi Komatsu,M,,Hiromi Komatsu,1,1,1997,1997,,239,ok
+KC01627,Jason MacDonald,M,,Jason MacDonald,1,1,1997,1997,,240,ok
+KC01628,Ian Buick,M,,Ian Buick,2,2,1997,1998,33357,242,ok
+KC01629,Tricia Foote,F,1951,Tricia Foote; Patricia Foote,3,3,1997,2000,32773,197,auto_merged
+KC01630,Jenny Harris,F,,Jenny Harris,2,2,1994,1997,37875,247,auto_merged
+KC01631,Anna Hancock,F,,Anna Hancock,1,1,1997,1997,,250,ok
+KC01632,Anne Dixon,F,1952,Anne Dixon,3,3,1997,2002,34092,250,auto_merged
 KC01633,Helen Kraal,F,1960,Helen Kraal,4,4,1997,2003,27767,120,auto_merged
-KC01634,Sarah Redpath,F,1959,Sarah Redpath,3,3,1994,2002,32187,250,auto_merged
-KC01635,Trond Johansson,M,,Trond Johansson,1,1,1997,1997,32730,265,ok
-KC01636,Fiona Crear,F,,Fiona Crear,1,1,1997,1997,32800,267,ok
-KC01637,Sonja Sparrow,F,,Sonja Sparrow,1,1,1997,1997,32845,268,ok
-KC01638,Kerrin Tattersfield,F,1967,Kerrin Tattersfield,3,3,1994,2002,32940,270,auto_merged
+KC01634,Sarah Redpath,F,1959,Sarah Redpath,3,3,1994,2002,35122,250,auto_merged
+KC01635,Trond Johansson,M,,Trond Johansson,1,1,1997,1997,,265,ok
+KC01636,Fiona Crear,F,,Fiona Crear,1,1,1997,1997,,267,ok
+KC01637,Sonja Sparrow,F,,Sonja Sparrow,1,1,1997,1997,,268,ok
+KC01638,Kerrin Tattersfield,F,1967,Kerrin Tattersfield,3,3,1994,2002,34880,270,auto_merged
 KC01639,Pania Dalley,F,1966,Pania Dalley,7,7,1997,2003,27425,117,auto_merged
-KC01640,Sarah Lacy-Fisher,F,,Sarah Lacy-Fisher,1,1,1997,1997,33416,275,ok
-KC01641,Richard Byrne,M,1952,Richard Byrne,5,5,1997,2003,33571,265,auto_merged
-KC01642,John McCartney,M,,John McCartney,1,1,1997,1997,33718,278,ok
+KC01640,Sarah Lacy-Fisher,F,,Sarah Lacy-Fisher,1,1,1997,1997,,275,ok
+KC01641,Richard Byrne,M,1952,Richard Byrne,5,5,1997,2003,35179,265,auto_merged
+KC01642,John McCartney,M,,John McCartney,1,1,1997,1997,,278,ok
 KC01643,Leo van Boxtel,M,1957,Leo van Boxtel; Leo Van Boxtel,10,10,1997,2008,27481,90,auto_merged
-KC01644,Peter Kortegast,M,,Peter Kortegast,1,1,1997,1997,33763,279,ok
-KC01645,Ian Cornelius,M,1940,Ian Cornelius,2,2,1997,2000,33936,220,auto_merged
-KC01646,Jane Jackson,F,,Jane Jackson,1,1,1997,1997,33936,282,ok
-KC01647,Belinda Cochrane,F,,Belinda Cochrane,1,1,1997,1997,34295,284,ok
-KC01648,Peter Malthus,M,,Peter Malthus,1,1,1997,1997,34359,285,ok
+KC01644,Peter Kortegast,M,,Peter Kortegast,1,1,1997,1997,,279,ok
+KC01645,Ian Cornelius,M,1940,Ian Cornelius,2,2,1997,2000,37216,220,auto_merged
+KC01646,Jane Jackson,F,,Jane Jackson,1,1,1997,1997,,282,ok
+KC01647,Belinda Cochrane,F,,Belinda Cochrane,1,1,1997,1997,,284,ok
+KC01648,Peter Malthus,M,,Peter Malthus,1,1,1997,1997,,285,ok
 KC01649,Rowana Chapman,F,1961,Rowana Chapman,4,4,1997,2000,34017,196,auto_merged
-KC01650,Bernadette Farnan,F,,Bernadette Farnan,2,2,1997,1998,34440,272,ok
+KC01650,Bernadette Farnan,F,,Bernadette Farnan,2,2,1997,1998,35259,272,ok
 KC01651,Maureen Archer,F,,Maureen Archer,3,3,1997,2010,32307,231,auto_merged
-KC01652,Stuart Taylor,M,,Stuart Taylor,1,1,1997,1997,34494,289,needs_review
+KC01652,Stuart Taylor,M,,Stuart Taylor,1,1,1997,1997,,289,needs_review
 KC01653,Avis Healey,M,,Avis Healey,2,2,1997,1998,33755,249,ok
-KC01654,Lesley Meade,F,1945,Lesley Meade,10,10,1994,2008,35061,242,auto_merged
-KC01655,Shirley Ward,F,1946,Shirley Ward,6,6,1994,2001,35061,239,auto_merged
+KC01654,Lesley Meade,F,1945,Lesley Meade,10,10,1994,2008,35975,242,auto_merged
+KC01655,Shirley Ward,F,1946,Shirley Ward,6,6,1994,2001,35641,239,auto_merged
 KC01656,Catherine Moran,F,1966,Catherine Moran,5,5,1997,2002,33148,209,auto_merged
-KC01657,Pamela Rogers,F,,Pamela Rogers,2,2,1997,1998,35250,296,ok
+KC01657,Pamela Rogers,F,,Pamela Rogers,2,2,1997,1998,38440,296,ok
 KC01658,Wendy Byrne,F,1956,Wendy Byrne,5,5,1997,2003,31282,210,auto_merged
-KC01659,Roz Dowland,F,,Roz Dowland,1,1,1997,1997,35906,298,ok
-KC01660,Nuttall,M,,Nuttall,1,1,1997,1997,36289,300,ok
+KC01659,Roz Dowland,F,,Roz Dowland,1,1,1997,1997,,298,ok
+KC01660,Nuttall,M,,Nuttall,1,1,1997,1997,,300,ok
 KC01661,John Beckham,M,1953,John Beckham,3,3,1997,2004,36354,287,auto_merged
-KC01662,Carolyn Eddleston,F,,Carolyn Eddleston,1,1,1997,1997,39020,306,ok
+KC01662,Carolyn Eddleston,F,,Carolyn Eddleston,1,1,1997,1997,,306,ok
 KC01663,Russell Miller,M,1935,Russell Miller,5,5,1997,2004,38626,303,auto_merged
 KC01664,Ian Sussex,M,1963,Ian Sussex,3,3,1998,2003,19108,6,auto_merged
 KC01665,Jonathon Hattrell,M,,Jonathon Hattrell,1,1,1998,1998,20327,9,ok
@@ -1539,7 +1539,7 @@ KC01742,Rodney North,M,,Rodney North,2,2,1998,1999,30477,159,ok
 KC01743,Scott Norman,M,,Scott Norman,4,4,1998,2017,29926,159,auto_merged
 KC01744,Vanessa Lukes,F,,Vanessa Lukes,1,1,1998,1998,30737,202,ok
 KC01745,Brian Sheppard,M,,Brian Sheppard,2,2,1998,1999,30920,192,needs_review
-KC01746,Nicholas Humphries,M,,Nicholas Humphries,2,1,1998,2017,31008,205,needs_review
+KC01746,Nicholas Humphries,M,,Nicholas Humphries,2,1,1998,1998,31008,205,needs_review
 KC01747,Helen Fox,F,,Helen Fox,1,1,1998,1998,31079,206,ok
 KC01748,Colin Lindsay,M,1954,Colin Lindsay,5,5,1998,2010,31109,191,auto_merged
 KC01749,Colleen Duggan,F,1958,Colleen Duggan,5,5,1998,2002,30221,149,auto_merged
@@ -1576,7 +1576,7 @@ KC01779,Jaine Cronin,F,,Jaine Cronin,1,1,1998,1998,35968,282,ok
 KC01780,Maxwell Garden,M,,Maxwell Garden,2,2,1998,1999,35529,236,ok
 KC01781,Koki Kitamura,M,,Koki Kitamura,2,2,1998,1999,37043,250,ok
 KC01782,Ian Kennedy,M,,Ian Kennedy,1,1,1998,1998,37302,294,ok
-KC01783,Kevin Mcaleer,M,1962,Kevin Mcaleer; Kevin McAleer,7,7,1998,2021,28856,122,auto_merged
+KC01783,Kevin Mcaleer,M,1962,Kevin Mcaleer; Kevin McAleer,7,7,1998,2014,28856,122,auto_merged
 KC01784,Diane Sommerville,F,1949,Diane Sommerville,5,5,1998,2002,32744,191,auto_merged
 KC01785,Allan Sinclair,M,1955,Allan Sinclair,4,4,1999,2002,18595,2,auto_merged
 KC01786,Stuart Cottam,M,1965,Stuart Cottam,5,5,1999,2004,19324,6,auto_merged
@@ -1662,7 +1662,7 @@ KC01865,Bruce Collins,M,1953,Bruce Collins,4,4,1999,2002,27946,133,auto_merged
 KC01866,Pam Fairbairn,F,,Pam Fairbairn,1,1,1999,1999,33355,217,ok
 KC01867,Jeff Turner,M,,Jeff Turner,1,1,1999,1999,33380,219,ok
 KC01868,Wendy Robb,F,,Wendy Robb,1,1,1999,1999,33635,222,ok
-KC01869,Philip Crozier,M,1947,Philip Crozier,4,3,1999,2018,33292,183,auto_merged
+KC01869,Philip Crozier,M,1947,Philip Crozier,4,3,1999,2007,33292,183,auto_merged
 KC01870,Alan Kirby,M,1955,Alan Kirby,3,3,1999,2001,33492,193,auto_merged
 KC01871,Mike Paterson,M,,Mike Paterson,1,1,1999,1999,34050,226,ok
 KC01872,Evan MacIntosh,M,,Evan MacIntosh; Evan Macintosh,2,2,1999,2013,34082,228,auto_merged
@@ -1731,7 +1731,7 @@ KC01934,Diane Talanoa,F,1960,Diane Talanoa,1,1,2000,2000,29953,128,ok
 KC01935,Jason Caulton,M,1969,Jason Caulton,1,1,2000,2000,30087,130,ok
 KC01936,Tim Anderson,M,1951,Tim Anderson,1,1,2000,2000,30099,132,needs_review
 KC01937,Bridget Rayward,F,1971,Bridget Rayward,2,2,2000,2001,27149,108,ok
-KC01938,Blair Fieldes,M,1958,Blair Fieldes,14,13,2000,2015,30754,141,auto_merged
+KC01938,Blair Fieldes,M,1958,Blair Fieldes,14,13,2000,2013,30754,141,auto_merged
 KC01939,Herbert Chandler,M,1952,Herbert Chandler,1,1,2000,2000,30756,143,ok
 KC01940,Richard Jackman,M,1977,Richard Jackman,1,1,2000,2000,30986,146,ok
 KC01941,Greg Cormack,M,1961,Greg Cormack,1,1,2000,2000,30992,147,ok
@@ -2258,7 +2258,7 @@ KC02464,Richard Darrow,M,1975,Richard Darrow,1,1,2003,2003,33914,305,ok
 KC02465,Andrew Brydon,M,1967,Andrew Brydon,1,1,2003,2003,34005,306,ok
 KC02466,Richard Hopkins,M,1957,Richard Hopkins,3,3,2003,2005,29707,211,ok
 KC02467,Geoff Dickson,M,1971,Geoff Dickson,2,2,2003,2010,33932,303,ok
-KC02468,Phil Everest,M,1959,Phil Everest; Phillip Everest; Philip Everest,9,8,2003,2018,32926,265,auto_merged
+KC02468,Phil Everest,M,1959,Phil Everest; Phillip Everest; Philip Everest,9,8,2003,2015,32926,265,auto_merged
 KC02469,Robert Boeder,M,1942,Robert Boeder,1,1,2003,2003,34221,311,ok
 KC02470,Peter Payne,M,1967,Peter Payne,2,2,2003,2004,34282,281,ok
 KC02471,Annabel Smith,F,1980,Annabel Smith,1,1,2003,2003,34433,315,ok
@@ -2334,7 +2334,7 @@ KC02540,Paul Billinghurst,M,1972,Paul Billinghurst,1,1,2004,2004,,83,ok
 KC02541,Ben Taylor,M,1974,Ben Taylor,2,2,2004,2008,26337,85,needs_review
 KC02542,Mark Wattie,M,1963,Mark Wattie,1,1,2004,2004,,88,ok
 KC02543,Daniel Gay,M,1975,Daniel Gay,1,1,2004,2004,,89,ok
-KC02544,Scott Johnson,M,1966,Scott Johnson,2,1,2004,2016,,90,auto_merged
+KC02544,Scott Johnson,M,1966,Scott Johnson,2,1,2004,2004,,90,auto_merged
 KC02545,Brendan Kerr,M,1975,Brendan Kerr,5,5,2004,2010,23226,32,ok
 KC02546,Dan Rushton,M,1968,Dan Rushton,1,1,2004,2004,,94,ok
 KC02547,Phil Forde,M,1958,Phil Forde,2,2,2004,2007,27341,98,ok
@@ -2554,7 +2554,7 @@ KC02761,Paul Scales,M,,Paul Scales,1,1,2005,2005,27367,135,ok
 KC02762,George Batchelor,M,1974,George Batchelor,1,1,2005,2005,27384,136,ok
 KC02763,Hamish McMillan,M,,Hamish McMillan,1,1,2005,2005,27422,138,ok
 KC02764,Anton Marsden,M,1976,Anton Marsden,6,6,2005,2024,24790,65,ok
-KC02765,Keith Brinkworth,M,,Keith Brinkworth,7,6,2005,2015,27524,143,auto_merged
+KC02765,Keith Brinkworth,M,,Keith Brinkworth,7,6,2005,2013,27524,143,auto_merged
 KC02766,Ian MacLennan,M,,Ian MacLennan; Ian Maclennan,1,1,2005,2005,27535,144,ok
 KC02767,Charles Moore,M,,Charles Moore,1,1,2005,2005,27599,146,ok
 KC02768,Robbie Mitchell,M,1987,Robbie Mitchell,3,3,2005,2024,24033,49,ok
@@ -2837,7 +2837,7 @@ KC03044,Matthew Reid,M,,Matthew Reid; Matt Reid,5,4,2006,2022,30951,194,auto_mer
 KC03045,Sophia Pegg,F,,Sophia Pegg,1,1,2006,2006,35787,296,ok
 KC03046,Bridget Pears,F,,Bridget Pears; Bidget Pears,1,1,2006,2006,35789,297,ok
 KC03047,Terry Parks,M,1956,Terry Parks,1,1,2006,2006,36508,301,ok
-KC03048,Marian Hanson,F,,Marian Hanson,2,1,2006,2018,36731,305,auto_merged
+KC03048,Marian Hanson,F,,Marian Hanson,2,1,2006,2006,36731,305,auto_merged
 KC03049,John O'Connell,M,,John O'Connell,1,1,2006,2006,36867,308,needs_review
 KC03050,Christine Olsen,F,,Christine Olsen,1,1,2006,2006,36907,309,ok
 KC03051,Jane Mossman,F,,Jane Mossman,1,1,2006,2006,36981,310,ok
@@ -2908,7 +2908,7 @@ KC03115,Colin Hancock,M,,Colin Hancock,1,1,2007,2007,26882,106,ok
 KC03116,Simon Charlie Bartlett,M,,Simon Charlie Bartlett,1,1,2007,2007,26916,107,ok
 KC03117,Reagan Pattison,M,,Reagan Pattison,2,2,2007,2010,26427,85,ok
 KC03118,John Eshuis,M,,John Eshuis,1,1,2007,2007,26950,110,ok
-KC03119,Jason Edkins,M,,Jason Edkins,3,2,2007,2013,23488,48,auto_merged
+KC03119,Jason Edkins,M,,Jason Edkins,3,2,2007,2011,23488,48,auto_merged
 KC03120,Tess Bunny,F,,Tess Bunny,1,1,2007,2007,27192,112,ok
 KC03121,Vaughan Allison,M,,Vaughan Allison,1,1,2007,2007,27397,117,ok
 KC03122,Richard Law,M,1963,Richard Law,6,6,2007,2013,24968,83,ok
@@ -3001,7 +3001,7 @@ KC03209,Valerie Meyer,F,,Valerie Meyer,4,3,2007,2015,34308,311,auto_merged
 KC03210,Craig Thomas,M,,Craig Thomas,1,1,2007,2007,34354,313,ok
 KC03211,Ilke Gers,F,,Ilke Gers,1,1,2007,2007,34469,315,ok
 KC03212,Alisdair Eddie,M,,Alisdair Eddie,3,3,2007,2011,31620,230,ok
-KC03213,Glenn Marvin,M,1973,Glenn Marvin,5,4,2007,2020,29770,209,auto_merged
+KC03213,Glenn Marvin,M,1973,Glenn Marvin,5,4,2007,2014,29770,209,auto_merged
 KC03214,Kevin Harvey,M,1956,Kevin Harvey,15,15,2007,2022,32325,255,ok
 KC03215,Naomi Hasegawa,F,1965,Naomi Hasegawa,1,1,2007,2007,34691,320,ok
 KC03216,Sonya Baker,F,,Sonya Baker,1,1,2007,2007,34732,321,ok
@@ -3013,7 +3013,7 @@ KC03221,Craig Ross,M,,Craig Ross,2,2,2007,2019,34950,329,ok
 KC03222,Georgie McLean,F,,Georgie McLean; Georgie Mclean,4,4,2007,2023,30771,233,ok
 KC03223,Anke de Jong,F,,Anke de Jong; Anke De Jong,2,2,2007,2008,34956,331,ok
 KC03224,Chris Jones,M,,Chris Jones,1,1,2007,2007,34962,332,needs_review
-KC03225,Ruth Bellew,F,,Ruth Bellew,12,10,2007,2020,31379,245,auto_merged
+KC03225,Ruth Bellew,F,,Ruth Bellew,12,10,2007,2018,31379,245,auto_merged
 KC03226,Janelle Morgan,F,,Janelle Morgan,1,1,2007,2007,35026,334,ok
 KC03227,Bruce Morgan,M,,Bruce Morgan,1,1,2007,2007,35027,335,ok
 KC03228,Christina Woods,F,1987,Christina Woods,1,1,2007,2007,35141,338,ok
@@ -3042,7 +3042,7 @@ KC03250,Blair Masters,M,,Blair Masters,1,1,2007,2007,40711,389,ok
 KC03251,Jane Manthorpe,F,1965,Jane Manthorpe,2,2,2007,2009,34553,318,ok
 KC03252,Stephen Killeen,M,,Stephen Killeen,1,1,2007,2007,43200,396,ok
 KC03253,Claudia Schneider,F,1956,Claudia Schneider,11,8,2007,2020,39601,389,auto_merged
-KC03254,Heather Hackett,F,,Heather Hackett,2,1,2007,2012,43606,397,auto_merged
+KC03254,Heather Hackett,F,,Heather Hackett,2,1,2007,2007,43606,397,auto_merged
 KC03255,Sam Wreford,M,,Sam Wreford,1,1,2008,2008,18184,2,ok
 KC03256,Hiroki Ishikawa,M,1975,Hiroki Ishikawa,1,1,2008,2008,19078,5,ok
 KC03257,Terence Bell,M,1979,Terence Bell,3,2,2008,2011,19823,6,auto_merged
@@ -3236,7 +3236,7 @@ KC03446,Patrick O'Keeffe,M,,Patrick O'Keeffe; Patrick O'Keefe,1,1,2008,2008,3899
 KC03447,Brenda Strang,F,,Brenda Strang,1,1,2008,2008,39164,376,ok
 KC03448,Mark Causer,M,1966,Mark Causer,1,1,2008,2008,39186,377,ok
 KC03449,Genevieve Leech,F,,Genevieve Leech,1,1,2008,2008,39334,378,ok
-KC03450,John Warrington,M,,John Warrington,3,2,2008,2011,39403,379,auto_merged
+KC03450,John Warrington,M,,John Warrington,3,2,2008,2009,39403,379,auto_merged
 KC03452,Shiree Gillespie,F,,Shiree Gillespie,3,3,2008,2011,37313,367,ok
 KC03453,Peter Thomson,M,,Peter Thomson,1,1,2008,2008,40112,385,ok
 KC03454,Benjamin Williams,M,,Benjamin Williams,1,1,2008,2008,40917,389,ok
@@ -3246,15 +3246,15 @@ KC03457,Sue Hawker,F,,Sue Hawker,1,1,2008,2008,42654,398,ok
 KC03458,Aaron Winter,M,,Aaron Winter,1,1,2008,2008,43772,400,ok
 KC03459,Nicola Reid,F,,Nicola Reid; Nikki Reid,6,6,2008,2014,38182,375,manual_merge
 KC03460,Neil Walsh,M,1986,Neil Walsh,1,1,2008,2008,43911,402,ok
-KC03461,Alvin Cameron,M,,Alvin Cameron,1,0,2008,2008,,,ok
-KC03462,Brian Sheppard,M,,Brian Sheppard,0,0,2008,2008,,,needs_review
-KC03463,Clark Todd,M,,Clark Todd,0,0,2008,2008,,,needs_review
-KC03464,Gabriella Guy,F,,Gabriella Guy,0,0,2008,2008,,,needs_review
-KC03465,Karen Willcox,F,,Karen Willcox,1,0,2008,2008,,,needs_review
-KC03466,Karen Willcox,F,,Karen Willcox,1,0,2008,2008,,,needs_review
-KC03467,Karinne Gillespie,F,,Karinne Gillespie,0,0,2008,2008,,,needs_review
-KC03468,Michael Caird,M,,Michael Caird,0,0,2008,2008,,,needs_review
-KC03469,Natalie Hogg,F,,Natalie Hogg,0,0,2008,2008,,,needs_review
+KC03461,Alvin Cameron,M,,Alvin Cameron,1,0,,,,,ok
+KC03462,Brian Sheppard,M,,Brian Sheppard,0,0,,,,,needs_review
+KC03463,Clark Todd,M,,Clark Todd,0,0,,,,,needs_review
+KC03464,Gabriella Guy,F,,Gabriella Guy,0,0,,,,,needs_review
+KC03465,Karen Willcox,F,,Karen Willcox,1,0,,,,,needs_review
+KC03466,Karen Willcox,F,,Karen Willcox,1,0,,,,,needs_review
+KC03467,Karinne Gillespie,F,,Karinne Gillespie,0,0,,,,,needs_review
+KC03468,Michael Caird,M,,Michael Caird,0,0,,,,,needs_review
+KC03469,Natalie Hogg,F,,Natalie Hogg,0,0,,,,,needs_review
 KC03470,Norman Dunroy,M,,Norman Dunroy,2,2,2009,2010,18296,2,ok
 KC03471,Galen Burrell,M,1979,Galen Burrell,1,1,2009,2009,19060,3,ok
 KC03472,Ross Rotherham,M,,Ross Rotherham,1,1,2009,2009,19456,5,ok
@@ -3484,14 +3484,14 @@ KC03695,Katy Facer,F,,Katy Facer,1,1,2009,2009,41087,396,ok
 KC03696,Richard Brownjohn,M,1953,Richard Brownjohn,1,1,2009,2009,41114,397,ok
 KC03697,Chaz Cameron,M,,Chaz Cameron,1,1,2009,2009,42380,400,ok
 KC03698,Sandra Napper,F,,Sandra Napper,1,1,2009,2009,42828,401,ok
-KC03699,Brendan Meredith,M,,Brendan Meredith,1,0,2009,2009,,,ok
-KC03700,Dezma Mcgregor,F,,Dezma Mcgregor,1,0,2009,2009,,,ok
-KC03701,Gabriella Guy,F,,Gabriella Guy,1,0,2009,2009,,,needs_review
-KC03702,Graeme Hill,M,,Graeme Hill,1,0,2009,2009,,,ok
-KC03703,Harvey Griggs,M,,Harvey Griggs,1,0,2009,2009,,,ok
-KC03704,Oringa Barach,F,,Oringa Barach,1,0,2009,2009,,,ok
-KC03705,Robyn Laidlaw,F,,Robyn Laidlaw,1,0,2009,2009,,,ok
-KC03706,Whitney Dagg,F,,Whitney Dagg,4,3,2009,2013,21785,24,auto_merged
+KC03699,Brendan Meredith,M,,Brendan Meredith,1,0,,,,,ok
+KC03700,Dezma Mcgregor,F,,Dezma Mcgregor,1,0,,,,,ok
+KC03701,Gabriella Guy,F,,Gabriella Guy,1,0,,,,,needs_review
+KC03702,Graeme Hill,M,,Graeme Hill,1,0,,,,,ok
+KC03703,Harvey Griggs,M,,Harvey Griggs,1,0,,,,,ok
+KC03704,Oringa Barach,F,,Oringa Barach,1,0,,,,,ok
+KC03705,Robyn Laidlaw,F,,Robyn Laidlaw,1,0,,,,,ok
+KC03706,Whitney Dagg,F,,Whitney Dagg,4,3,2011,2013,21785,24,auto_merged
 KC03707,Vajin Luke Armstrong,M,1980,Vajin Luke Armstrong; Vajin Armstrong,12,10,2010,2022,17717,1,auto_merged
 KC03708,Grant Guise,M,1980,Grant Guise,7,7,2010,2019,19640,4,ok
 KC03709,James Greenslade-Yeats,M,1984,James Greenslade-Yeats,3,3,2010,2017,20395,7,ok
@@ -3689,7 +3689,7 @@ KC03900,Lisa Carroll,F,1969,Lisa Carroll,1,1,2010,2010,35746,344,ok
 KC03901,Steven Mansell,M,,Steven Mansell,1,1,2010,2010,35750,345,ok
 KC03902,Les Scown,M,,Les Scown,5,5,2010,2020,33163,333,ok
 KC03903,Natalie Calder,F,,Natalie Calder,1,1,2010,2010,35851,348,ok
-KC03904,Chris Andrews,F,,Chris Andrews,3,2,2010,2012,35865,349,auto_merged
+KC03904,Chris Andrews,F,,Chris Andrews,3,2,2010,2011,35865,349,auto_merged
 KC03905,Peter Mitchell,M,1967,Peter Mitchell,7,7,2010,2017,28280,168,ok
 KC03906,Shona Carruthers,F,,Shona Carruthers,1,1,2010,2010,36201,355,ok
 KC03907,Brad Foote,M,,Brad Foote,1,1,2010,2010,36581,357,ok
@@ -3723,7 +3723,7 @@ KC03935,Craig Ferguson,M,1966,Craig Ferguson,1,1,2010,2010,42560,406,ok
 KC03936,Richard Wall,M,1974,Richard Wall,1,1,2010,2010,42753,407,ok
 KC03937,Angelina Hamilton,F,,Angelina Hamilton,1,1,2010,2010,42773,408,ok
 KC03938,Stephan Elser,M,1968,Stephan Elser,1,1,2010,2010,42788,409,ok
-KC03939,Allister Macgregor,M,,Allister Macgregor,1,0,2010,2010,,,ok
+KC03939,Allister Macgregor,M,,Allister Macgregor,1,0,,,,,ok
 KC03940,Daniel Clendon,M,,Daniel Clendon,1,1,2011,2011,19066,3,ok
 KC03941,Nathan Bell,M,1990,Nathan Bell,1,1,2011,2011,21067,12,ok
 KC03942,Victoria Beck,F,,Victoria Beck,2,2,2011,2012,21088,14,ok
@@ -3902,7 +3902,7 @@ KC04116,Steffan Crausaz,M,1976,Steffan Crausaz,2,2,2011,2013,29952,218,ok
 KC04117,David Hallqvist,M,,David Hallqvist,1,1,2011,2011,32884,328,ok
 KC04118,Shane Fellowes,M,1969,Shane Fellowes,6,6,2011,2018,28290,163,ok
 KC04119,Angela Williams,F,,Angela Williams,1,1,2011,2011,32925,330,ok
-KC04120,Letty Walmsley,F,1973,Letty Walmsley,6,5,2011,2020,33043,331,auto_merged
+KC04120,Letty Walmsley,F,1973,Letty Walmsley,6,5,2011,2018,33043,331,auto_merged
 KC04121,Paula Kay-Rogers,F,,Paula Kay-Rogers,1,1,2011,2011,33078,332,ok
 KC04122,Maurice Tua,M,,Maurice Tua,1,1,2011,2011,33295,336,ok
 KC04123,David Thomas,M,1970,David Thomas; Dave Thomas,3,3,2011,2018,31190,274,auto_merged
@@ -3926,7 +3926,7 @@ KC04140,Stephen Collins,M,,Stephen Collins,1,1,2011,2011,34315,363,ok
 KC04141,Jan McFadzien,F,1975,Jan McFadzien; Jan Mcfadzien,11,11,2011,2025,30629,237,ok
 KC04142,Megan Copeland,F,1968,Megan Copeland,4,4,2011,2016,34414,367,ok
 KC04143,Anthony Lloyd,M,,Anthony Lloyd,1,1,2011,2011,34503,370,ok
-KC04144,Maurice Lloyd,M,,Maurice Lloyd,2,1,2011,2020,34503,370,auto_merged
+KC04144,Maurice Lloyd,M,,Maurice Lloyd,2,1,2011,2011,34503,370,auto_merged
 KC04145,Antonio Cala,M,,Antonio Cala,1,1,2011,2011,34846,377,ok
 KC04146,Amy Sutherland,F,,Amy Sutherland,4,4,2011,2022,34970,326,ok
 KC04147,Alan Connolly,M,1984,Alan Connolly,1,1,2011,2011,35127,380,ok
@@ -3954,7 +3954,7 @@ KC04168,Josh Smith,M,,Josh Smith,1,1,2011,2011,37848,425,ok
 KC04169,Satomi Ohira,F,1962,Satomi Ohira,1,1,2011,2011,38501,429,ok
 KC04170,Stevie Matthews,F,1951,Stevie Matthews,1,1,2011,2011,38536,430,ok
 KC04171,James McMahon,M,1952,James McMahon; James Mcmahon,1,1,2011,2011,38621,431,ok
-KC04172,Yvonne Kitchingman,F,,Yvonne Kitchingman,3,1,2011,2015,38987,432,auto_merged
+KC04172,Yvonne Kitchingman,F,,Yvonne Kitchingman,3,1,2011,2011,38987,432,auto_merged
 KC04173,Paul Jurasin,M,1962,Paul Jurasin,1,1,2011,2011,39567,433,ok
 KC04174,Megan Gibbs,F,,Megan Gibbs,2,2,2011,2012,38981,436,ok
 KC04175,Jacinda Baker,F,,Jacinda Baker,1,1,2011,2011,39786,438,ok
@@ -3965,13 +3965,13 @@ KC04179,Pam Wilkins,F,,Pam Wilkins,1,1,2011,2011,41233,444,ok
 KC04180,Yuichi Ohira,M,,Yuichi Ohira,1,1,2011,2011,41255,445,ok
 KC04181,Michael Geers,M,,Michael Geers; Mike Geers,6,5,2011,2020,37204,398,auto_merged
 KC04182,Martin Tolich,M,,Martin Tolich,1,1,2011,2011,42332,447,ok
-KC04183,Darlene Richardson,F,,Darlene Richardson,2,1,2011,2015,43101,449,auto_merged
-KC04184,Jan Taylor,F,1964,Jan Taylor,4,1,2011,2016,43101,449,auto_merged
+KC04183,Darlene Richardson,F,,Darlene Richardson,2,1,2011,2011,43101,449,auto_merged
+KC04184,Jan Taylor,F,1964,Jan Taylor,4,1,2011,2011,43101,449,auto_merged
 KC04185,Piilani Akina,F,,Piilani Akina,1,1,2011,2011,43101,449,ok
 KC04186,Craig Dalton,M,,Craig Dalton,1,1,2011,2011,44025,454,ok
-KC04187,Gavin Lambert,M,1967,Gavin Lambert,6,5,2011,2024,28474,163,auto_merged
-KC04188,Pam Webb,F,,Pam Webb,1,0,2011,2011,,,ok
-KC04189,Sherry Ludlam,F,,Sherry Ludlam,1,0,2011,2011,,,ok
+KC04187,Gavin Lambert,M,1967,Gavin Lambert,6,5,2012,2024,28474,163,auto_merged
+KC04188,Pam Webb,F,,Pam Webb,1,0,,,,,ok
+KC04189,Sherry Ludlam,F,,Sherry Ludlam,1,0,,,,,ok
 KC04190,Jason Schlarb,M,1978,Jason Schlarb,1,1,2012,2012,18306,4,ok
 KC04191,Andrew Tuckey,M,1976,Andrew Tuckey,1,1,2012,2012,18901,5,ok
 KC04192,Nick Hirschfeld,M,,Nick Hirschfeld,1,1,2012,2012,19967,8,ok
@@ -4116,7 +4116,7 @@ KC04330,Mark Williams,M,,Mark Williams,1,1,2012,2012,31368,279,ok
 KC04331,Kristen Wilson,F,1989,Kristen Wilson,1,1,2012,2012,31370,280,ok
 KC04332,David McLeod,M,,David McLeod; David Mcleod,1,1,2012,2012,31413,281,ok
 KC04333,Mark Ambridge,M,1968,Mark Ambridge,1,1,2012,2012,31435,282,ok
-KC04334,Deborah Blomfield,F,1961,Deborah Blomfield,6,5,2012,2021,31481,283,auto_merged
+KC04334,Deborah Blomfield,F,1961,Deborah Blomfield,6,5,2012,2017,31481,283,auto_merged
 KC04335,Carlene Staines,F,,Carlene Staines,1,1,2012,2012,31489,284,ok
 KC04336,Simon Dearsly,M,,Simon Dearsly,1,1,2012,2012,31489,284,ok
 KC04337,Steve Platt,M,,Steve Platt,1,1,2012,2012,31489,284,ok
@@ -4196,7 +4196,7 @@ KC04410,Dalia Frei,F,1956,Dalia Frei; Dalila Frei,1,1,2012,2012,38338,433,ok
 KC04411,Emma Nicholl,F,,Emma Nicholl,1,1,2012,2012,38985,437,ok
 KC04412,Nicholas O'Flaherty,M,,Nicholas O'Flaherty; Nicholas Oflaherty,1,1,2012,2012,39335,439,ok
 KC04413,Ben Herlihy,M,,Ben Herlihy,1,1,2012,2012,39582,441,ok
-KC04414,Phillip Hansen,M,1954,Phillip Hansen,4,1,2012,2015,39620,443,auto_merged
+KC04414,Phillip Hansen,M,1954,Phillip Hansen,4,1,2012,2012,39620,443,auto_merged
 KC04415,Hiroto Ariyoshi,M,,Hiroto Ariyoshi,1,1,2012,2012,40284,444,ok
 KC04416,Jillian Rae,F,,Jillian Rae,1,1,2012,2012,40302,446,ok
 KC04417,Rachel Salhi,F,1970,Rachel Salhi,1,1,2012,2012,40398,448,ok
@@ -4207,15 +4207,15 @@ KC04421,Stephen Baptist,M,,Stephen Baptist,1,1,2012,2012,41217,454,ok
 KC04422,Sunita Tummalapalli,F,1968,Sunita Tummalapalli,1,1,2012,2012,41969,458,ok
 KC04423,Graeme Judson,M,,Graeme Judson,1,1,2012,2012,42152,459,ok
 KC04424,Klaus Westphal,M,1958,Klaus Westphal,1,1,2012,2012,42490,462,ok
-KC04425,Darren Blackwell,M,,Darren Blackwell,1,0,2012,2012,,,ok
-KC04426,Dianne Judson,F,,Dianne Judson,1,0,2012,2012,,,ok
-KC04427,Geoff Hardy,M,,Geoff Hardy,2,0,2012,2015,,,ok
-KC04428,Laura Updegraff,F,,Laura Updegraff,1,0,2012,2012,,,ok
-KC04429,Patricia Mccarthy,F,,Patricia Mccarthy,1,0,2012,2012,,,ok
-KC04430,Robert Scown,M,,Robert Scown,1,0,2012,2012,,,ok
-KC04431,Sarah Biss,F,,Sarah Biss,1,0,2012,2012,,,ok
-KC04432,Sherron Tamatea,F,,Sherron Tamatea,1,0,2012,2012,,,ok
-KC04433,Yoshie Sinclair,F,,Yoshie Sinclair,1,0,2012,2012,,,ok
+KC04425,Darren Blackwell,M,,Darren Blackwell,1,0,,,,,ok
+KC04426,Dianne Judson,F,,Dianne Judson,1,0,,,,,ok
+KC04427,Geoff Hardy,M,,Geoff Hardy,2,0,,,,,ok
+KC04428,Laura Updegraff,F,,Laura Updegraff,1,0,,,,,ok
+KC04429,Patricia Mccarthy,F,,Patricia Mccarthy,1,0,,,,,ok
+KC04430,Robert Scown,M,,Robert Scown,1,0,,,,,ok
+KC04431,Sarah Biss,F,,Sarah Biss,1,0,,,,,ok
+KC04432,Sherron Tamatea,F,,Sherron Tamatea,1,0,,,,,ok
+KC04433,Yoshie Sinclair,F,,Yoshie Sinclair,1,0,,,,,ok
 KC04434,Martin Dent,M,1979,Martin Dent,3,3,2013,2015,16417,1,ok
 KC04435,Rowan Walker,M,1970,Rowan Walker,1,1,2013,2013,18571,3,ok
 KC04436,Mark Green,M,1973,Mark Green,3,3,2013,2015,18254,2,needs_review
@@ -4280,7 +4280,7 @@ KC04494,Ken McDonald,M,,Ken McDonald; Ken Mcdonald,1,1,2013,2013,26579,114,ok
 KC04495,Wayne Gillard,M,,Wayne Gillard,1,1,2013,2013,26697,115,ok
 KC04496,Tony Preston,M,,Tony Preston,1,1,2013,2013,26750,117,ok
 KC04497,Daniel Redmond,M,1992,Daniel Redmond,2,2,2013,2016,23847,38,ok
-KC04498,Keri Houston,F,1967,Keri Houston,2,1,2013,2020,26795,120,auto_merged
+KC04498,Keri Houston,F,1967,Keri Houston,2,1,2013,2013,26795,120,auto_merged
 KC04499,Sally Overton,F,1982,Sally Overton,1,1,2013,2013,26807,121,ok
 KC04500,Brett Coradine,M,1979,Brett Coradine,1,1,2013,2013,26828,122,ok
 KC04501,Ashley Walker,M,1974,Ashley Walker,1,1,2013,2013,26871,124,ok
@@ -4424,7 +4424,7 @@ KC04639,Roger Canton,M,1969,Roger Canton,1,1,2013,2013,35433,383,ok
 KC04640,Sarah MacNish,F,1978,Sarah MacNish; Sarah Macnish,1,1,2013,2013,35586,384,ok
 KC04641,Kay Schrader,F,1956,Kay Schrader,3,3,2013,2016,33866,353,ok
 KC04642,Tresta Russell,F,,Tresta Russell,1,1,2013,2013,35696,387,ok
-KC04643,Janette Frier,F,,Janette Frier,2,1,2013,2015,35833,389,auto_merged
+KC04643,Janette Frier,F,,Janette Frier,2,1,2013,2013,35833,389,auto_merged
 KC04644,Hillary Kearns,F,,Hillary Kearns; Hilary Kearns,1,1,2013,2013,35888,390,ok
 KC04645,Nicola Kearns,F,,Nicola Kearns,1,1,2013,2013,35888,390,ok
 KC04646,Amie Manning,F,,Amie Manning,1,1,2013,2013,36330,393,ok
@@ -4456,12 +4456,12 @@ KC04671,Andrew Sutherland,M,1971,Andrew Sutherland,1,1,2013,2013,40524,441,ok
 KC04672,Courtney Molloy,F,1986,Courtney Molloy,4,4,2013,2024,32554,263,ok
 KC04673,Brendon Hamill,M,,Brendon Hamill,1,1,2013,2013,41307,444,ok
 KC04674,Allison Bishop,F,,Allison Bishop,2,2,2013,2025,41470,438,ok
-KC04675,Alex Cunninghame,M,,Alex Cunninghame,1,0,2013,2013,,,ok
-KC04676,Angie Funtanilla,F,,Angie Funtanilla,1,0,2013,2013,,,ok
-KC04677,Darrell Thomson,M,1966,Darrell Thomson,5,4,2013,2021,41239,349,auto_merged
-KC04678,Greg Walton,F,,Greg Walton,1,0,2013,2013,,,ok
-KC04679,Neroli Harvey,F,,Neroli Harvey,1,0,2013,2013,,,ok
-KC04680,Tracey Cullen,F,,Tracey Cullen,1,0,2013,2013,,,ok
+KC04675,Alex Cunninghame,M,,Alex Cunninghame,1,0,,,,,ok
+KC04676,Angie Funtanilla,F,,Angie Funtanilla,1,0,,,,,ok
+KC04677,Darrell Thomson,M,1966,Darrell Thomson,5,4,2014,2021,41239,349,auto_merged
+KC04678,Greg Walton,F,,Greg Walton,1,0,,,,,ok
+KC04679,Neroli Harvey,F,,Neroli Harvey,1,0,,,,,ok
+KC04680,Tracey Cullen,F,,Tracey Cullen,1,0,,,,,ok
 KC04681,Stafford Thompson,M,,Stafford Thompson,2,2,2014,2015,18497,3,ok
 KC04682,Danny Garrett,M,1990,Danny Garrett,3,3,2014,2016,19550,5,ok
 KC04683,Darron Jones,M,1979,Darron Jones,1,1,2014,2014,21006,8,needs_review
@@ -4516,7 +4516,7 @@ KC04731,Kenji Kitamura,M,1967,Kenji Kitamura,1,1,2014,2014,25919,96,ok
 KC04732,Randolphe White,M,1950,Randolphe White,1,1,2014,2014,25946,97,ok
 KC04733,David Kys,M,,David Kys,1,1,2014,2014,25954,99,ok
 KC04734,Caralyn Purvis,F,,Caralyn Purvis,1,1,2014,2014,26110,100,ok
-KC04735,Gavin Murphy,M,1974,Gavin Murphy,2,2,2014,2020,24092,52,auto_merged
+KC04735,Gavin Murphy,M,1974,Gavin Murphy,2,2,2014,2015,24092,52,auto_merged
 KC04736,Padraic Kenny,M,1985,Padraic Kenny,1,1,2014,2014,26243,103,ok
 KC04737,Jodi Currie,F,,Jodi Currie,1,1,2014,2014,26248,104,ok
 KC04738,Kim Hughes,M,1972,Kim Hughes,1,1,2014,2014,26409,109,needs_review
@@ -4571,12 +4571,12 @@ KC04786,Jonno Kingsford,M,,Jonno Kingsford,2,2,2014,2015,28878,170,ok
 KC04787,Gareth Shaw,M,,Gareth Shaw,1,1,2014,2014,28928,188,ok
 KC04788,Mark Leone,M,1968,Mark Leone,1,1,2014,2014,29001,189,ok
 KC04789,Steve Mosley,M,1983,Steve Mosley,2,2,2014,2017,27671,144,ok
-KC04790,Joel Thomas,M,1981,Joel Thomas,3,3,2014,2020,24846,65,auto_merged
+KC04790,Joel Thomas,M,1981,Joel Thomas,3,3,2014,2016,24846,65,auto_merged
 KC04791,Viv Campbell,F,,Viv Campbell,1,1,2014,2014,29074,192,ok
 KC04792,Warwick Davis,M,1957,Warwick Davis,3,3,2014,2016,29192,194,ok
 KC04793,Bryce Gibson,M,1964,Bryce Gibson,5,5,2014,2018,28358,155,ok
 KC04794,Graeme Wall,M,1970,Graeme Wall,1,1,2014,2014,29279,196,ok
-KC04795,Steven Pleciak,M,,Steven Pleciak,1,1,2014,2020,29317,198,auto_merged
+KC04795,Steven Pleciak,M,,Steven Pleciak,1,1,2014,2014,29317,198,auto_merged
 KC04796,Jeremy Cox,M,,Jeremy Cox,2,2,2014,2024,25156,53,ok
 KC04797,Hamish Chan,M,,Hamish Chan,2,2,2014,2018,29367,200,ok
 KC04798,Mark Smith,M,,Mark Smith,1,1,2014,2014,29486,201,needs_review
@@ -4711,11 +4711,11 @@ KC04926,Robert Koslow,M,,Robert Koslow,1,1,2014,2014,41957,441,ok
 KC04927,Leanne Erceg,F,,Leanne Erceg,1,1,2014,2014,41981,443,ok
 KC04928,Lester Burton,M,,Lester Burton,1,1,2014,2014,42000,444,ok
 KC04929,Sarah Thorne,F,,Sarah Thorne,1,1,2014,2014,42000,444,ok
-KC04930,Angela Black,F,,Angela Black,1,0,2014,2014,,,ok
-KC04931,Craig Chudleigh,M,,Craig Chudleigh,1,0,2014,2014,,,ok
-KC04932,Juliet Lichtenstein,F,,Juliet Lichtenstein,2,1,2014,2015,41331,419,auto_merged
-KC04933,Junki Iwasaki,M,,Junki Iwasaki,1,0,2014,2014,,,ok
-KC04934,Melvin Trundley,M,,Melvin Trundley,1,0,2014,2014,,,ok
+KC04930,Angela Black,F,,Angela Black,1,0,,,,,ok
+KC04931,Craig Chudleigh,M,,Craig Chudleigh,1,0,,,,,ok
+KC04932,Juliet Lichtenstein,F,,Juliet Lichtenstein,2,1,2015,2015,41331,419,auto_merged
+KC04933,Junki Iwasaki,M,,Junki Iwasaki,1,0,,,,,ok
+KC04934,Melvin Trundley,M,,Melvin Trundley,1,0,,,,,ok
 KC04935,David Byrne,M,1981,David Byrne,1,1,2015,2015,18107,2,ok
 KC04936,Sam McCutcheon,M,1989,Sam McCutcheon; Sam Mccutcheon,4,4,2015,2022,17399,1,ok
 KC04937,Dominic Channon,M,1989,Dominic Channon,3,3,2015,2017,18144,3,ok
@@ -4762,7 +4762,7 @@ KC04977,Mark Henwood,M,,Mark Henwood,1,1,2015,2015,26441,101,ok
 KC04978,Sakkie Meyer,M,1974,Sakkie Meyer,1,1,2015,2015,26538,104,ok
 KC04979,Hamish Ranken,M,1969,Hamish Ranken,3,3,2015,2025,26356,92,ok
 KC04980,Sam James,M,1979,Sam James,4,4,2015,2023,24848,59,ok
-KC04981,Mark Greig,M,1969,Mark Greig,1,1,2015,2021,26600,108,auto_merged
+KC04981,Mark Greig,M,1969,Mark Greig,1,1,2015,2015,26600,108,auto_merged
 KC04982,Cameron Stevens,M,1995,Cameron Stevens,1,1,2015,2015,26709,109,ok
 KC04983,Libby Crum,F,1990,Libby Crum,1,1,2015,2015,26741,110,ok
 KC04984,Emma Bassett,F,1983,Emma Bassett,1,1,2015,2015,26932,111,ok
@@ -4785,7 +4785,7 @@ KC05000,Eru Tini,M,,Eru Tini,1,1,2015,2015,28075,141,ok
 KC05001,Edwin Read,M,,Edwin Read,1,1,2015,2015,28082,142,ok
 KC05002,Ted van Geldermalsen,M,1954,Ted van Geldermalsen; Ted Van Geldermalsen,2,2,2015,2016,28082,142,ok
 KC05003,Andrew Royle,M,,Andrew Royle,1,1,2015,2015,28241,146,ok
-KC05004,Ruby Morgan,F,1987,Ruby Morgan,2,1,2015,2018,28252,147,auto_merged
+KC05004,Ruby Morgan,F,1987,Ruby Morgan,2,1,2015,2015,28252,147,auto_merged
 KC05005,Carla Moriarty,F,1975,Carla Moriarty,1,1,2015,2015,28257,148,ok
 KC05006,Josh Hammond,M,,Josh Hammond,1,1,2015,2015,28274,149,ok
 KC05007,Andy Matthews,M,,Andy Matthews,1,1,2015,2015,28278,150,ok
@@ -4936,14 +4936,14 @@ KC05151,Louise Martin,F,,Louise Martin,1,1,2015,2015,42101,426,ok
 KC05152,Glenda Feldman,F,1955,Glenda Feldman,1,1,2015,2015,42276,427,ok
 KC05153,Jo McLeod,F,,Jo McLeod; Jo Mcleod,1,1,2015,2015,42276,427,ok
 KC05154,Richard Graham,M,,Richard Graham,1,1,2015,2015,42417,429,ok
-KC05155,Jenni Topliss,F,,Jenni Topliss,2,0,2015,2016,,,ok
-KC05156,Julia Mcfadzien,F,,Julia Mcfadzien,1,0,2015,2015,,,ok
-KC05157,Margaret Reynolds,F,,Margaret Reynolds,1,0,2015,2015,,,ok
-KC05158,Megumi Yamamoto,F,,Megumi Yamamoto,1,0,2015,2015,,,ok
-KC05159,Pamela Oleas,F,,Pamela Oleas,1,0,2015,2015,,,ok
-KC05160,Sally Judson-Obrien,F,,Sally Judson-Obrien,1,0,2015,2015,,,ok
-KC05161,Tanya Robinson,F,,Tanya Robinson,1,0,2015,2015,,,ok
-KC05162,Yoshiaki Yamamoto,M,,Yoshiaki Yamamoto,1,0,2015,2015,,,ok
+KC05155,Jenni Topliss,F,,Jenni Topliss,2,0,,,,,ok
+KC05156,Julia Mcfadzien,F,,Julia Mcfadzien,1,0,,,,,ok
+KC05157,Margaret Reynolds,F,,Margaret Reynolds,1,0,,,,,ok
+KC05158,Megumi Yamamoto,F,,Megumi Yamamoto,1,0,,,,,ok
+KC05159,Pamela Oleas,F,,Pamela Oleas,1,0,,,,,ok
+KC05160,Sally Judson-Obrien,F,,Sally Judson-Obrien,1,0,,,,,ok
+KC05161,Tanya Robinson,F,,Tanya Robinson,1,0,,,,,ok
+KC05162,Yoshiaki Yamamoto,M,,Yoshiaki Yamamoto,1,0,,,,,ok
 KC05163,Andrius Ramonas,M,1982,Andrius Ramonas,1,1,2016,2016,19033,4,ok
 KC05164,Robert Rawles,M,1985,Robert Rawles,5,5,2016,2023,18828,4,ok
 KC05165,Matthew Carroll,M,1985,Matthew Carroll; Matt Carroll,1,1,2016,2016,20558,8,ok
@@ -4958,7 +4958,7 @@ KC05173,Anna Heather Frost,F,1981,Anna Heather Frost; Anna Frost,1,1,2016,2016,2
 KC05174,Matthew Judd,M,1983,Matthew Judd,1,1,2016,2016,22052,25,ok
 KC05175,Tim Kerr,M,1969,Tim Kerr,3,3,2016,2025,22801,28,ok
 KC05176,Melanie Aitken,F,1977,Melanie Aitken,1,1,2016,2016,23003,31,ok
-KC05177,Emma Perron,F,1989,Emma Perron,3,2,2016,2020,23125,32,auto_merged
+KC05177,Emma Perron,F,1989,Emma Perron,3,2,2016,2017,23125,32,auto_merged
 KC05178,Julia Grant,F,1985,Julia Grant,1,1,2016,2016,23134,33,ok
 KC05179,Will Hand,M,1994,Will Hand,1,1,2016,2016,23141,34,ok
 KC05180,Marc Scott,M,1969,Marc Scott,1,1,2016,2016,23566,36,ok
@@ -5061,7 +5061,7 @@ KC05276,Jane Parrett,F,1970,Jane Parrett,1,1,2016,2016,30389,216,ok
 KC05277,Sean Chan,M,1977,Sean Chan,1,1,2016,2016,30431,218,ok
 KC05278,Jen Riley,F,1976,Jen Riley,1,1,2016,2016,30470,219,ok
 KC05279,Kris Vermeir,M,1966,Kris Vermeir,3,3,2016,2019,30474,193,ok
-KC05280,Sarah Dallas,F,1991,Sarah Dallas,2,1,2016,2017,30479,221,auto_merged
+KC05280,Sarah Dallas,F,1991,Sarah Dallas,2,1,2016,2016,30479,221,auto_merged
 KC05281,Richard Thomas,M,1973,Richard Thomas,1,1,2016,2016,30505,222,ok
 KC05282,Hamish Robb,M,1976,Hamish Robb,1,1,2016,2016,30565,223,needs_review
 KC05283,Hayden Slee,M,1977,Hayden Slee,1,1,2016,2016,30574,224,ok
@@ -5106,7 +5106,7 @@ KC05321,Kay Temple,F,1973,Kay Temple,1,1,2016,2016,32511,291,ok
 KC05322,Dominique Papoutsou,F,1975,Dominique Papoutsou,4,4,2016,2024,32620,294,ok
 KC05323,Darren Rowe,M,1975,Darren Rowe,1,1,2016,2016,32781,298,ok
 KC05324,Dominique Ablir,M,1979,Dominique Ablir,1,1,2016,2016,32877,300,ok
-KC05325,Michelle Haynes,F,1970,Michelle Haynes,3,3,2016,2020,31060,212,auto_merged
+KC05325,Michelle Haynes,F,1970,Michelle Haynes,3,3,2016,2018,31060,212,auto_merged
 KC05326,Paul Coggan,M,1972,Paul Coggan,1,1,2016,2016,33003,303,ok
 KC05327,Aiden Toder,M,1995,Aiden Toder,1,1,2016,2016,33055,305,ok
 KC05328,Andrew Pratley,M,1982,Andrew Pratley,2,2,2016,2019,33119,239,ok
@@ -5173,13 +5173,13 @@ KC05389,Kim MacKay-Wallace,F,1993,Kim MacKay-Wallace; Kim Mackay-Wallace,3,3,201
 KC05390,Brogan Ramsay,F,1991,Brogan Ramsay,1,1,2016,2016,42015,431,ok
 KC05391,Sandra Skudder,F,1980,Sandra Skudder,1,1,2016,2016,42017,432,ok
 KC05392,Ingrid McClymont,F,1971,Ingrid McClymont; Ingrid Mcclymont,1,1,2016,2016,42697,434,ok
-KC05393,Debbie Elliman,F,,Debbie Elliman,1,0,2016,2016,,,ok
-KC05394,Jamie Vunivesilevu,F,,Jamie Vunivesilevu,1,0,2016,2016,,,ok
-KC05395,Karen Walker,F,,Karen Walker,1,0,2016,2016,,,ok
-KC05396,Liz Goer,F,,Liz Goer,1,0,2016,2016,,,needs_review
-KC05397,Matt Nolan,M,,Matt Nolan,1,0,2016,2016,,,ok
-KC05398,Pauline Carruthers,F,,Pauline Carruthers,2,1,2016,2017,42286,447,auto_merged
-KC05399,Thomas Yee,M,,Thomas Yee,1,0,2016,2016,,,ok
+KC05393,Debbie Elliman,F,,Debbie Elliman,1,0,,,,,ok
+KC05394,Jamie Vunivesilevu,F,,Jamie Vunivesilevu,1,0,,,,,ok
+KC05395,Karen Walker,F,,Karen Walker,1,0,,,,,ok
+KC05396,Liz Goer,F,,Liz Goer,1,0,,,,,needs_review
+KC05397,Matt Nolan,M,,Matt Nolan,1,0,,,,,ok
+KC05398,Pauline Carruthers,F,,Pauline Carruthers,2,1,2017,2017,42286,447,auto_merged
+KC05399,Thomas Yee,M,,Thomas Yee,1,0,,,,,ok
 KC05400,Stuart Gibson,M,1977,Stuart Gibson,1,1,2017,2017,18622,2,ok
 KC05401,Gene Beveridge,M,,Gene Beveridge,5,5,2017,2025,18702,3,ok
 KC05402,Andy Good,M,1987,Andy Good,2,2,2017,2021,18324,3,ok
@@ -5230,7 +5230,7 @@ KC05446,Henry Ritchie,M,,Henry Ritchie,1,1,2017,2017,26328,96,ok
 KC05447,Glen Burnett,M,,Glen Burnett,1,1,2017,2017,26352,97,ok
 KC05448,Max Millett,M,,Max Millett,1,1,2017,2017,26366,98,ok
 KC05449,Scott Illingworth,M,,Scott Illingworth,1,1,2017,2017,26394,99,ok
-KC05450,Travis Kane,M,,Travis Kane,2,1,2017,2020,26408,100,auto_merged
+KC05450,Travis Kane,M,,Travis Kane,2,1,2017,2017,26408,100,auto_merged
 KC05451,Henry Barfoot,M,1973,Henry Barfoot,5,5,2017,2025,26096,70,ok
 KC05452,Ayako Nakazawa,F,1982,Ayako Nakazawa,1,1,2017,2017,26468,103,ok
 KC05453,Peter Coates,M,1983,Peter Coates,1,1,2017,2017,26477,104,ok
@@ -5238,7 +5238,7 @@ KC05454,Robin Brown,M,1961,Robin Brown,2,2,2017,2019,26571,106,ok
 KC05455,Alison Campbell,F,1990,Alison Campbell,1,1,2017,2017,26687,108,ok
 KC05456,Andy Smith,M,1974,Andy Smith,1,1,2017,2017,26717,110,ok
 KC05457,Hilary Totty,F,,Hilary Totty,1,1,2017,2017,26774,111,ok
-KC05458,Riki Russell,M,,Riki Russell,3,3,2017,2021,26403,75,auto_merged
+KC05458,Riki Russell,M,,Riki Russell,3,3,2017,2020,26403,75,auto_merged
 KC05459,Angela Hawkes,F,1976,Angela Hawkes,1,1,2017,2017,26898,114,ok
 KC05460,Martijn Quax,M,1969,Martijn Quax,1,1,2017,2017,26906,115,ok
 KC05461,Hamish Tyson,M,,Hamish Tyson,2,2,2017,2018,26912,116,ok
@@ -5270,7 +5270,7 @@ KC05486,Amy Blair,F,1974,Amy Blair,5,5,2017,2025,28305,154,ok
 KC05487,Bruce Wilson,M,1956,Bruce Wilson,1,1,2017,2017,28315,166,ok
 KC05488,Sebastien Petit,M,1971,Sebastien Petit,1,1,2017,2017,28330,167,ok
 KC05489,Christopher McIntee,M,1977,Christopher McIntee; Chris Mcintee,1,1,2017,2017,28450,171,ok
-KC05490,Tim Wixon,M,,Tim Wixon,1,1,2017,2021,28455,172,auto_merged
+KC05490,Tim Wixon,M,,Tim Wixon,1,1,2017,2017,28455,172,auto_merged
 KC05491,Wayne Campbell,M,1962,Wayne Campbell,7,7,2017,2025,28196,114,ok
 KC05492,Sara Jones-Hogan,F,1975,Sara Jones-Hogan,1,1,2017,2017,28638,178,ok
 KC05493,Lydia McLean,F,,Lydia McLean; Lydia Mclean,3,3,2017,2020,28657,179,ok
@@ -5295,7 +5295,7 @@ KC05511,Yohei Ike,M,1984,Yohei Ike,1,1,2017,2017,29926,207,ok
 KC05512,Anthony Potts,M,1977,Anthony Potts,1,1,2017,2017,29986,210,ok
 KC05513,Neil Campbell,M,,Neil Campbell,2,2,2017,2025,30000,211,ok
 KC05514,Katie Bryan,F,,Katie Bryan,1,1,2017,2017,30001,212,ok
-KC05515,Steve Lloyd,M,1960,Steve Lloyd,2,1,2017,2018,30071,213,auto_merged
+KC05515,Steve Lloyd,M,1960,Steve Lloyd,2,1,2017,2017,30071,213,auto_merged
 KC05516,Julian MacLaren,M,1981,Julian MacLaren; Julian Maclaren,1,1,2017,2017,30077,214,ok
 KC05517,Ivan Oborozhniy,M,,Ivan Oborozhniy,1,1,2017,2017,30122,215,ok
 KC05518,Crystal Wilkinson,F,,Crystal Wilkinson,2,2,2017,2018,29918,179,ok
@@ -5389,10 +5389,10 @@ KC05606,David Bond,M,,David Bond,1,1,2017,2017,34808,359,ok
 KC05607,Colin Jordan,M,,Colin Jordan,1,1,2017,2017,34977,360,ok
 KC05608,Matthew Whittaker,M,1964,Matthew Whittaker,1,1,2017,2017,35058,361,ok
 KC05609,Tony Laing,M,,Tony Laing,1,1,2017,2017,35113,363,ok
-KC05610,Tania Fairbairn,F,1976,Tania Fairbairn,2,1,2017,2018,35123,364,auto_merged
+KC05610,Tania Fairbairn,F,1976,Tania Fairbairn,2,1,2017,2017,35123,364,auto_merged
 KC05611,Mark Westphall,M,,Mark Westphall,1,1,2017,2017,35154,365,ok
 KC05612,Kathryn Menpes,F,1977,Kathryn Menpes,2,2,2017,2020,35264,366,ok
-KC05613,Kylie Broxton,F,1974,Kylie Broxton,2,1,2017,2020,35461,369,auto_merged
+KC05613,Kylie Broxton,F,1974,Kylie Broxton,2,1,2017,2017,35461,369,auto_merged
 KC05614,Mike Hall,M,,Mike Hall,1,1,2017,2017,35525,370,ok
 KC05615,Aaron Eyles,M,,Aaron Eyles,2,2,2017,2018,27462,111,ok
 KC05616,Kristy Eyles,F,,Kristy Eyles,7,7,2017,2024,24001,40,ok
@@ -5437,10 +5437,10 @@ KC05654,Clare Fitzpatrick,F,1961,Clare Fitzpatrick,1,1,2017,2017,41540,439,ok
 KC05655,Chris Price,M,1964,Chris Price,3,3,2017,2020,41828,384,ok
 KC05656,Martin Feeney,M,,Martin Feeney,1,1,2017,2017,41829,442,ok
 KC05657,Dean Clark,M,,Dean Clark,2,2,2017,2019,41902,355,ok
-KC05658,Blue Tangiora,M,,Blue Tangiora,1,0,2017,2017,,,ok
-KC05659,Marisa Holman,F,,Marisa Holman,1,0,2017,2017,,,ok
-KC05660,Tanida Poffley,F,,Tanida Poffley,1,0,2017,2017,,,ok
-KC05661,Victoria Howden,F,,Victoria Howden,1,0,2017,2017,,,ok
+KC05658,Blue Tangiora,M,,Blue Tangiora,1,0,,,,,ok
+KC05659,Marisa Holman,F,,Marisa Holman,1,0,,,,,ok
+KC05660,Tanida Poffley,F,,Tanida Poffley,1,0,,,,,ok
+KC05661,Victoria Howden,F,,Victoria Howden,1,0,,,,,ok
 KC05662,Daniel Jones,M,1990,Daniel Jones,7,7,2018,2025,16657,1,manual_merge
 KC05663,Blake Hose,M,1992,Blake Hose,1,1,2018,2018,18689,2,ok
 KC05664,Silas Carey,M,1988,Silas Carey,5,5,2018,2025,20332,4,ok
@@ -5463,7 +5463,7 @@ KC05680,Sophie Amy Grant,F,1983,Sophie Amy Grant; Sophie Grant,2,2,2018,2022,226
 KC05681,James Mogridge,M,,James Mogridge,1,1,2018,2018,23891,38,ok
 KC05682,Jason Hall,M,1984,Jason Hall,1,1,2018,2018,23998,39,ok
 KC05683,Philip Taylor,M,1980,Philip Taylor,1,1,2018,2018,24123,41,ok
-KC05684,Imogene Scott,F,1989,Imogene Scott,3,2,2018,2020,24171,30,auto_merged
+KC05684,Imogene Scott,F,1989,Imogene Scott,3,2,2018,2019,24171,30,auto_merged
 KC05685,Johnny Atkins,M,1988,Johnny Atkins,1,1,2018,2018,24220,43,ok
 KC05686,Odelios Ruegg,M,,Odelios Ruegg,2,2,2018,2020,24351,33,ok
 KC05687,Jon Richardson,M,1983,Jon Richardson,1,1,2018,2018,24557,45,ok
@@ -5510,7 +5510,7 @@ KC05727,Minami Amano,F,1985,Minami Amano,1,1,2018,2018,27415,110,ok
 KC05728,Richard McGill,M,1979,Richard McGill; Richard Mcgill,2,2,2018,2019,27550,115,ok
 KC05729,Sam Clouston,M,1980,Sam Clouston,1,1,2018,2018,27659,118,ok
 KC05730,Dirk Wallace,M,,Dirk Wallace,1,1,2018,2018,27745,119,ok
-KC05731,Luke Mcewan,M,,Luke Mcewan; Luke McEwan,3,2,2018,2020,27789,57,auto_merged
+KC05731,Luke Mcewan,M,,Luke Mcewan; Luke McEwan,3,2,2018,2019,27789,57,auto_merged
 KC05732,Layne Morresey,M,,Layne Morresey,1,1,2018,2018,27888,121,ok
 KC05733,William Shaw Baker,M,,William Shaw Baker,1,1,2018,2018,27967,123,needs_review
 KC05734,Simon Schneider,M,,Simon Schneider,1,1,2018,2018,28006,124,ok
@@ -5641,7 +5641,7 @@ KC05858,Tim Bennett,M,,Tim Bennett,1,1,2018,2018,35625,336,ok
 KC05859,Norishige Hayakawa,M,,Norishige Hayakawa,1,1,2018,2018,35691,339,ok
 KC05860,Sam Zagarella,M,1964,Sam Zagarella,1,1,2018,2018,35842,340,ok
 KC05861,Aaron Smart,M,,Aaron Smart,1,1,2018,2018,35875,341,ok
-KC05862,John White,M,1968,John White,2,1,2018,2020,36038,344,auto_merged
+KC05862,John White,M,1968,John White,2,1,2018,2018,36038,344,auto_merged
 KC05863,Anna Dalton,F,,Anna Dalton,1,1,2018,2018,36106,345,ok
 KC05864,Tim Andersen,M,,Tim Andersen,1,1,2018,2018,36135,346,needs_review
 KC05865,Matthias Reif,M,,Matthias Reif,1,1,2018,2018,36148,347,ok
@@ -5690,23 +5690,23 @@ KC05907,Sylvia Blood,F,,Sylvia Blood,1,1,2018,2018,41864,424,ok
 KC05908,Lyla Belesky,F,,Lyla Belesky,1,1,2018,2018,41875,425,ok
 KC05909,Mike Ryan,M,,Mike Ryan,1,1,2018,2018,42292,429,ok
 KC05910,George Collier,M,,George Collier,1,1,2018,2018,43419,431,ok
-KC05911,Aaron Smith,M,,Aaron Smith,1,0,2018,2018,,,ok
-KC05912,Annette Hunter,F,,Annette Hunter,2,1,2018,2020,,461,auto_merged
-KC05913,Carlin Lawrence,M,,Carlin Lawrence,1,0,2018,2021,,,ok
-KC05914,Carolyn Wood,F,,Carolyn Wood,1,0,2018,2018,,,ok
-KC05915,Doug Bull,M,1984,Doug Bull; Douglas Bull,2,1,2018,2019,,116,auto_merged
-KC05916,Hannah Hunsche,F,,Hannah Hunsche,1,0,2018,2018,,,ok
-KC05917,Jicinta Mcbain,F,,Jicinta Mcbain,1,0,2018,2018,,,ok
-KC05918,Justin Hoani,M,,Justin Hoani,1,0,2018,2018,,,ok
-KC05919,Kristina Arthur,F,,Kristina Arthur,1,0,2018,2018,,,ok
-KC05920,Louise Oliver,F,,Louise Oliver,1,0,2018,2018,,,ok
-KC05921,Margaret Costello,F,,Margaret Costello,1,0,2018,2018,,,ok
-KC05922,Marta Lapini,F,,Marta Lapini,1,0,2018,2018,,,ok
-KC05923,Martin Walker,M,,Martin Walker,1,0,2018,2018,,,ok
-KC05924,Michael Summerell,M,1965,Michael Summerell,3,1,2018,2021,,437,auto_merged
-KC05925,Mitsutoshi Takasaki,M,,Mitsutoshi Takasaki,1,0,2018,2018,,,ok
-KC05927,Tania Seward,F,,Tania Seward,1,0,2018,2018,,,ok
-KC05928,Tanya Copeland,F,,Tanya Copeland,1,0,2018,2018,,,ok
+KC05911,Aaron Smith,M,,Aaron Smith,1,0,,,,,ok
+KC05912,Annette Hunter,F,,Annette Hunter,2,1,2020,2020,,461,auto_merged
+KC05913,Carlin Lawrence,M,,Carlin Lawrence,1,0,,,,,ok
+KC05914,Carolyn Wood,F,,Carolyn Wood,1,0,,,,,ok
+KC05915,Doug Bull,M,1984,Doug Bull; Douglas Bull,2,1,2019,2019,,116,auto_merged
+KC05916,Hannah Hunsche,F,,Hannah Hunsche,1,0,,,,,ok
+KC05917,Jicinta Mcbain,F,,Jicinta Mcbain,1,0,,,,,ok
+KC05918,Justin Hoani,M,,Justin Hoani,1,0,,,,,ok
+KC05919,Kristina Arthur,F,,Kristina Arthur,1,0,,,,,ok
+KC05920,Louise Oliver,F,,Louise Oliver,1,0,,,,,ok
+KC05921,Margaret Costello,F,,Margaret Costello,1,0,,,,,ok
+KC05922,Marta Lapini,F,,Marta Lapini,1,0,,,,,ok
+KC05923,Martin Walker,M,,Martin Walker,1,0,,,,,ok
+KC05924,Michael Summerell,M,1965,Michael Summerell,3,1,2019,2019,,437,auto_merged
+KC05925,Mitsutoshi Takasaki,M,,Mitsutoshi Takasaki,1,0,,,,,ok
+KC05927,Tania Seward,F,,Tania Seward,1,0,,,,,ok
+KC05928,Tanya Copeland,F,,Tanya Copeland,1,0,,,,,ok
 KC05929,Alex Hunt,M,1985,Alex Hunt,1,1,2019,2019,,2,ok
 KC05930,Graeme Taylor,M,,Graeme Taylor,1,1,2019,2019,,7,ok
 KC05931,Dominic Perry,M,1989,Dominic Perry,1,1,2019,2019,,11,ok
@@ -5811,7 +5811,7 @@ KC06029,Craig Rawson,M,1969,Craig Rawson,2,2,2019,2022,30932,182,ok
 KC06030,Grant Hibbert,M,1972,Grant Hibbert,1,1,2019,2019,,184,ok
 KC06031,Shanon Stallard,M,,Shanon Stallard,1,1,2019,2019,,185,ok
 KC06032,Tom Merrall,M,,Tom Merrall; Thomas Merrall,3,3,2019,2022,28629,144,ok
-KC06033,Josh Tattley,M,,Josh Tattley,2,1,2019,2020,,188,auto_merged
+KC06033,Josh Tattley,M,,Josh Tattley,2,1,2019,2019,,188,auto_merged
 KC06034,Nicola Wallis,F,,Nicola Wallis,1,1,2019,2019,,189,ok
 KC06035,Andrew McManus,M,1990,Andrew McManus; Andrew Mcmanus,6,6,2019,2025,28749,159,ok
 KC06036,Gregory Gimenez,M,,Gregory Gimenez,1,1,2019,2019,,192,ok
@@ -5908,12 +5908,12 @@ KC06126,Inge Bahle,F,,Inge Bahle,1,1,2019,2019,,334,ok
 KC06127,Michael Hyde,M,,Michael Hyde,3,3,2019,2025,33768,308,ok
 KC06128,Kyla Welsh,F,,Kyla Welsh,1,1,2019,2019,,338,ok
 KC06129,Andrew Fleming,M,,Andrew Fleming,1,1,2019,2019,,340,ok
-KC06130,Marco Wilkins,M,1992,Marco Wilkins,1,1,2019,2020,,343,auto_merged
+KC06130,Marco Wilkins,M,1992,Marco Wilkins,1,1,2019,2019,,343,auto_merged
 KC06131,Tadhg Walker,M,,Tadhg Walker,2,2,2019,2020,,195,ok
 KC06132,Heather Francis,F,,Heather Francis,1,1,2019,2019,,345,ok
 KC06133,Marianne Wood,F,1956,Marianne Wood,1,1,2019,2019,,348,ok
 KC06134,Jonathan Weaver,M,,Jonathan Weaver,1,1,2019,2019,,350,ok
-KC06135,Ben Kenny,M,1986,Ben Kenny; Ben Keny,2,1,2019,2021,,351,auto_merged
+KC06135,Ben Kenny,M,1986,Ben Kenny; Ben Keny,2,1,2019,2019,,351,auto_merged
 KC06136,Dan Simmons-Weakley,M,,Dan Simmons-Weakley,4,4,2019,2024,33878,295,ok
 KC06137,Tom Scanlon,M,,Tom Scanlon,1,1,2019,2019,,356,ok
 KC06138,Sway Lively,F,,Sway Lively,1,1,2019,2019,,361,ok
@@ -5954,7 +5954,7 @@ KC06172,Ricky Hull,F,1987,Ricky Hull,5,5,2019,2024,31022,205,ok
 KC06173,Carolyn Knights,F,1940,Carolyn Knights,1,1,2019,2019,,417,ok
 KC06174,Shannon Hale,F,,Shannon Hale,1,1,2019,2019,,418,ok
 KC06175,Keli Dean,F,,Keli Dean,1,1,2019,2019,,419,ok
-KC06176,Rosie Hoyt,F,,Rosie Hoyt,2,1,2019,2021,,420,auto_merged
+KC06176,Rosie Hoyt,F,,Rosie Hoyt,2,1,2019,2019,,420,auto_merged
 KC06177,Jim George,M,,Jim George,1,1,2019,2019,,422,ok
 KC06178,Jerry Varghese,M,1969,Jerry Varghese,1,1,2019,2019,,425,ok
 KC06179,Claire Kaplan,F,,Claire Kaplan,1,1,2019,2019,,426,ok
@@ -6121,7 +6121,7 @@ KC06341,Isabelle Ritchie,F,,Isabelle Ritchie,1,1,2020,2020,,280,ok
 KC06342,Tom Scully,M,1986,Tom Scully,1,1,2020,2020,,281,ok
 KC06343,Zachary Moaveni,M,,Zachary Moaveni,2,2,2020,2022,29593,161,ok
 KC06344,Josh Dondertman,M,,Josh Dondertman,2,2,2020,2021,33465,262,ok
-KC06345,Bernd Pummer,M,,Bernd Pummer,1,1,2020,2021,,286,auto_merged
+KC06345,Bernd Pummer,M,,Bernd Pummer,1,1,2020,2020,,286,auto_merged
 KC06346,Gerardo Luna,M,,Gerardo Luna,1,1,2020,2020,,287,ok
 KC06347,Matt Hall-White,M,,Matt Hall-White,1,1,2020,2020,,288,ok
 KC06348,Duncan McAllister,M,,Duncan McAllister; Duncan Mcallister,1,1,2020,2020,,289,ok
@@ -6212,28 +6212,28 @@ KC06432,Matt Welson,M,,Matt Welson,2,2,2020,2021,39401,357,ok
 KC06433,Catherine Brown,F,,Catherine Brown,1,1,2020,2020,,452,ok
 KC06434,Paul Bennison,M,,Paul Bennison,1,1,2020,2020,,457,ok
 KC06435,Ella Priest Forsyth,F,,Ella Priest Forsyth,1,1,2020,2020,,458,ok
-KC06436,Lo Hughes,F,1994,Lo Hughes,2,1,2020,2021,,459,auto_merged
+KC06436,Lo Hughes,F,1994,Lo Hughes,2,1,2020,2020,,459,auto_merged
 KC06437,Tony Balme,M,,Tony Balme,1,1,2020,2020,,460,ok
 KC06438,Rachel Shaw,F,,Rachel Shaw,1,1,2020,2020,,462,ok
 KC06439,Toni Durham,F,,Toni Durham,1,1,2020,2020,,464,ok
-KC06440,Poh Turner,F,1964,Poh Turner,2,1,2020,2021,,465,auto_merged
-KC06441,Angus Johnston,M,,Angus Johnston,0,0,2020,2020,,,ok
-KC06442,Arie Mconie,M,,Arie Mconie,1,0,2020,2020,,,ok
-KC06443,Brendon Martyn,M,,Brendon Martyn,1,0,2020,2020,,,ok
-KC06444,David Henley,M,,David Henley,0,0,2020,2020,,,ok
-KC06445,Gordon Ricketts,M,1961,Gordon Ricketts,6,5,2020,2025,31730,215,auto_merged
-KC06446,John Davies,M,,John Davies,0,0,2020,2020,,,ok
-KC06447,Matt Burgess,M,,Matt Burgess,2,2,2020,2023,23929,39,auto_merged
-KC06448,Matt Sumpter,M,,Matt Sumpter,0,0,2020,2020,,,needs_review
-KC06449,Michael White,M,,Michael White,1,0,2020,2020,,,needs_review
-KC06450,Oliver Bixley,M,,Oliver Bixley,2,1,2020,2024,38032,405,auto_merged
-KC06451,Paul Brown,M,,Paul Brown,0,0,2020,2020,,,ok
-KC06452,Robbie Ford,M,,Robbie Ford,0,0,2020,2020,,,ok
-KC06453,Ron Braselton,M,,Ron Braselton,1,0,2020,2020,,,ok
-KC06454,Sarah O'Grady,F,,Sarah O'Grady,1,0,2020,2020,,,ok
-KC06455,Sia Svendsen,F,,Sia Svendsen,1,0,2020,2020,,,needs_review
-KC06456,Tim Gould,M,,Tim Gould,1,0,2020,2020,,,ok
-KC06457,William Styles,M,,William Styles,0,0,2020,2020,,,needs_review
+KC06440,Poh Turner,F,1964,Poh Turner,2,1,2020,2020,,465,auto_merged
+KC06441,Angus Johnston,M,,Angus Johnston,0,0,,,,,ok
+KC06442,Arie Mconie,M,,Arie Mconie,1,0,,,,,ok
+KC06443,Brendon Martyn,M,,Brendon Martyn,1,0,,,,,ok
+KC06444,David Henley,M,,David Henley,0,0,,,,,ok
+KC06445,Gordon Ricketts,M,1961,Gordon Ricketts,6,5,2021,2025,31730,215,auto_merged
+KC06446,John Davies,M,,John Davies,0,0,,,,,ok
+KC06447,Matt Burgess,M,,Matt Burgess,2,2,2022,2023,23929,39,auto_merged
+KC06448,Matt Sumpter,M,,Matt Sumpter,0,0,,,,,needs_review
+KC06449,Michael White,M,,Michael White,1,0,,,,,needs_review
+KC06450,Oliver Bixley,M,,Oliver Bixley,2,1,2024,2024,38032,405,auto_merged
+KC06451,Paul Brown,M,,Paul Brown,0,0,,,,,ok
+KC06452,Robbie Ford,M,,Robbie Ford,0,0,,,,,ok
+KC06453,Ron Braselton,M,,Ron Braselton,1,0,,,,,ok
+KC06454,Sarah O'Grady,F,,Sarah O'Grady,1,0,,,,,ok
+KC06455,Sia Svendsen,F,,Sia Svendsen,1,0,,,,,needs_review
+KC06456,Tim Gould,M,,Tim Gould,1,0,,,,,ok
+KC06457,William Styles,M,,William Styles,0,0,,,,,needs_review
 KC06458,David Haunschmidt,M,1989,David Haunschmidt,3,3,2021,2023,17112,2,ok
 KC06459,Ruth Charlotte Croft,F,1989,Ruth Charlotte Croft; Ruth Croft,1,1,2021,2021,19589,6,ok
 KC06460,Gavin Dale,M,1994,Gavin Dale,1,1,2021,2021,19993,7,ok
@@ -6447,25 +6447,25 @@ KC06667,Tracey Marvin,F,,Tracey Marvin,1,1,2021,2021,41183,371,ok
 KC06668,Rachel Little,F,,Rachel Little,1,1,2021,2021,41331,372,ok
 KC06669,Zoe Hollander,F,,Zoe Hollander,1,1,2021,2021,41708,373,ok
 KC06670,Steve Carrie,M,,Steve Carrie,1,1,2021,2021,42021,375,ok
-KC06671,Abigail Nimmo,F,,Abigail Nimmo,1,0,2021,2021,,,ok
-KC06672,Andrea Lebreton,F,,Andrea Lebreton,2,1,2021,2022,39087,384,auto_merged
-KC06673,Antonio Stanley,M,,Antonio Stanley,0,0,2021,2021,,,ok
-KC06674,Brendon Thornley,M,,Brendon Thornley,0,0,2021,2021,,,ok
-KC06675,Chanelle Brock,F,,Chanelle Brock,1,0,2021,2021,,,ok
-KC06676,Clementine Mcgregor,F,,Clementine Mcgregor,1,0,2021,2021,,,ok
-KC06677,James Rees,M,,James Rees,0,0,2021,2021,,,needs_review
-KC06678,Kris Milne,M,,Kris Milne,1,0,2021,2021,,,ok
-KC06679,Liam Mcnamara,M,,Liam Mcnamara,0,0,2021,2021,,,ok
-KC06680,Lotte Williams,F,,Lotte Williams,1,0,2021,2021,,,ok
-KC06681,Louisa Huse,F,1980,Louisa Huse,1,1,2021,2025,25574,72,auto_merged
-KC06682,Mal Winnie,M,,Mal Winnie,0,0,2021,2021,,,ok
-KC06683,Mark Le Masurier,M,,Mark Le Masurier,0,0,2021,2021,,,ok
-KC06684,Nicki Carter,F,1969,Nicki Carter,2,1,2021,2022,41324,412,auto_merged
-KC06685,Oscar Allen,M,,Oscar Allen,2,2,2021,2025,31394,229,auto_merged
-KC06686,Patricia Carden,F,,Patricia Carden,1,0,2021,2021,,,ok
-KC06687,Patrick Rousseau,M,,Patrick Rousseau,1,0,2021,2021,,,ok
-KC06688,Paul Huxen,M,,Paul Huxen,1,0,2021,2021,,,ok
-KC06689,Robyn Slade,F,,Robyn Slade,1,0,2021,2021,,,ok
+KC06671,Abigail Nimmo,F,,Abigail Nimmo,1,0,,,,,ok
+KC06672,Andrea Lebreton,F,,Andrea Lebreton,2,1,2022,2022,39087,384,auto_merged
+KC06673,Antonio Stanley,M,,Antonio Stanley,0,0,,,,,ok
+KC06674,Brendon Thornley,M,,Brendon Thornley,0,0,,,,,ok
+KC06675,Chanelle Brock,F,,Chanelle Brock,1,0,,,,,ok
+KC06676,Clementine Mcgregor,F,,Clementine Mcgregor,1,0,,,,,ok
+KC06677,James Rees,M,,James Rees,0,0,,,,,needs_review
+KC06678,Kris Milne,M,,Kris Milne,1,0,,,,,ok
+KC06679,Liam Mcnamara,M,,Liam Mcnamara,0,0,,,,,ok
+KC06680,Lotte Williams,F,,Lotte Williams,1,0,,,,,ok
+KC06681,Louisa Huse,F,1980,Louisa Huse,1,1,2025,2025,25574,72,auto_merged
+KC06682,Mal Winnie,M,,Mal Winnie,0,0,,,,,ok
+KC06683,Mark Le Masurier,M,,Mark Le Masurier,0,0,,,,,ok
+KC06684,Nicki Carter,F,1969,Nicki Carter,2,1,2022,2022,41324,412,auto_merged
+KC06685,Oscar Allen,M,,Oscar Allen,2,2,2023,2025,31394,229,auto_merged
+KC06686,Patricia Carden,F,,Patricia Carden,1,0,,,,,ok
+KC06687,Patrick Rousseau,M,,Patrick Rousseau,1,0,,,,,ok
+KC06688,Paul Huxen,M,,Paul Huxen,1,0,,,,,ok
+KC06689,Robyn Slade,F,,Robyn Slade,1,0,,,,,ok
 KC06690,Dai Lawson,M,1994,Dai Lawson,1,1,2022,2022,21058,8,ok
 KC06691,Hamish Cropper,M,1982,Hamish Cropper,1,1,2022,2022,21315,10,ok
 KC06692,Oliver Linscott,M,1997,Oliver Linscott,1,1,2022,2022,21633,12,ok

@@ -80,7 +80,7 @@ ui <- page_navbar(
       selectInput("fast_sex", "Field", c("Everyone" = "all", "Women" = "F", "Men" = "M")),
       checkboxInput("best_only", "One result per runner", TRUE)
     ),
-    p("Standard course only. The course was changed in 2004, 2019, 2020 and 2026."),
+    p("Standard course only. A different course was used in 1997, 2004, 2019, 2020 and 2026."),
     DTOutput("fast_table")
   )
 )
@@ -90,8 +90,12 @@ server <- function(input, output, session) {
     e <- filter(editions, season == input$season)
     p(
       class = "mt-4",
-      sprintf("%s: %s finishers.", format(e$race_date, "%d %B %Y"), format(e$finishers, big.mark = ",")),
-      if (e$course == "adjusted") strong("Adjusted course: times are not comparable with other years.")
+      sprintf("%s: %d finishers%s.", format(e$race_date, "%d %B %Y"), e$finishers,
+        if (e$dnf > 0) sprintf(" from %d known starters", e$starters) else ""),
+      if (e$course == "adjusted") strong(sprintf(
+        "Adjusted course%s: times are not comparable with other years.",
+        if (is.na(e$course_note)) "" else paste0(" (", e$course_note, ")")
+      ))
     )
   })
 
@@ -112,7 +116,7 @@ server <- function(input, output, session) {
   people_view <- people |>
     arrange(desc(finishes), name) |>
     transmute(
-      `Runner ID` = person_id, Name = name, Sex = sex, Born = yob, Finishes = finishes,
+      `Runner ID` = person_id, Name = name, Sex = sex, Born = yob, Starts = starts, Finishes = finishes,
       First = first_season, Last = last_season, `Best time` = best_time_s,
       `Best place` = best_position, `Identity check` = unname(status_labels[id_status])
     )

@@ -56,3 +56,26 @@ test_that("age is race year minus birth year, including the postponed 2021 race"
   known <- filter(results, !is.na(yob))
   expect_equal(known$age, known$season - known$yob)
 })
+
+test_that("standard-course records match the race's official records", {
+  # https://keplerchallenge.co.nz/prizes-records-results/
+  record <- results |>
+    filter(course == "standard", !is.na(time_s)) |>
+    slice_min(time_s, by = sex) |>
+    arrange(sex)
+  expect_equal(record$name, c("Zelah Morrall", "Martin Dent"))
+  expect_equal(record$time_s, c(5 * 3600 + 23 * 60 + 34, 4 * 3600 + 33 * 60 + 37))
+})
+
+test_that("finish counts include only runs with a finish time", {
+  timed <- results |>
+    filter(status == "finished", !is.na(time_s)) |>
+    summarise(n = n(), first = min(season), last = max(season), .by = person_id)
+  check <- left_join(people, timed, by = "person_id")
+  expect_equal(check$finishes, coalesce(check$n, 0))
+  started <- results |> filter(status != "DNS") |> count(person_id, name = "started")
+  check <- left_join(check, started, by = "person_id")
+  expect_equal(check$starts, coalesce(check$started, 0))
+  expect_equal(check$first_season, check$first)
+  expect_equal(check$last_season, check$last)
+})

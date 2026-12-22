@@ -49,7 +49,7 @@ veterans |>
 
 ::: {.callout-note}
 ## These lists have gaps
-Age comes from year of birth, which is missing for `r scales::percent(mean(is.na(finished$age)), accuracy = 1)` of standard-course finishes, so some fast veterans will not appear. Someone born late in December can be listed one year too old. The adjusted courses of 2004, 2019 and 2020 are left out. If you know of a missing time, please [open an issue](https://github.com/MattBixley/kepler/issues).
+Age comes from year of birth, which is missing for `r scales::percent(mean(is.na(finished$age)), accuracy = 1)` of standard-course finishes, so some fast veterans will not appear. Someone born late in December can be listed one year too old. The adjusted courses of 1997, 2004, 2019 and 2020 are left out. If you know of a missing time, please [open an issue](https://github.com/MattBixley/kepler/issues).
 :::
 
 Each runner appears once per age group, with their best time.

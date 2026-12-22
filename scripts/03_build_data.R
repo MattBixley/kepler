@@ -11,8 +11,11 @@ suppressPackageStartupMessages({
 walk(c("R/names.R", "R/parse.R", "R/identity.R"), source)
 
 # Years when the race used a different course, so times are not comparable.
-# Source: the race's own list of champions ("Adjusted Course Run this event").
-adjusted_seasons <- c(2004, 2019, 2020, 2026)
+# Source: the race's own list of champions ("Adjusted Course Run this event"),
+# except 1997, which Matt Bixley reported: it went to Iris Burn and back. That
+# fits the race's records, which leave out the faster 1997 women's time.
+adjusted_seasons <- c(1997, 2004, 2019, 2020, 2026)
+course_notes <- c("1997" = "Iris Burn and back")
 
 # First names in the race's 1994 sheet are wrong: about 5% are distinct (other
 # years about 50%) and women have men's names. No second source covers 1994, so
@@ -163,7 +166,8 @@ editions <- full_join(
     date_conflict = coalesce(date_official != date_duv, FALSE),
     distance_km = coalesce(distance_km_duv, 60),
     course = if_else(season %in% adjusted_seasons, "adjusted", "standard"),
-    finishers = finished, dnf = DNF, dns = DNS, duv_event_id
+    course_note = unname(course_notes[as.character(season)]),
+    starters = finished + DNF, finishers = finished, dnf = DNF, dns = DNS, duv_event_id
   )
 
 results <- records |>
@@ -187,8 +191,11 @@ people <- results |>
   summarise(
     name = first(name), sex = first(na.omit(sex)), yob = first(yob),
     name_variants = str_flatten(unique(na.omit(c(name, name_official[!name_conflict & !name_unreliable]))), "; "),
-    starts = sum(status != "DNS"), finishes = sum(status == "finished"),
-    first_season = min(season), last_season = max(season),
+    # Starts include DNF but not DNS. A finish needs a finish time.
+    starts = sum(status %in% c("finished", "DNF")),
+    finishes = sum(status == "finished" & !is.na(time_s)),
+    first_season = if (finishes > 0) min(season[!is.na(time_s)]) else NA,
+    last_season = if (finishes > 0) max(season[!is.na(time_s)]) else NA,
     best_time_s = if (any(course == "standard" & !is.na(time_s))) min(time_s[course == "standard"], na.rm = TRUE) else NA,
     best_position = if (any(!is.na(position))) min(position, na.rm = TRUE) else NA,
     .by = person_id

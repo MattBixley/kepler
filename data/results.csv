@@ -2371,313 +2371,313 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,age,cit
 1996,KC01521,James Sommerville,M,finished,285,241,40569,standard,,,Frankton,,,,official,,James Sommerville,FALSE,FALSE,FALSE,FALSE,name:james sommerville|M
 1996,KC01522,Annette Flewellen,F,finished,286,45,40813,standard,1952,44,Te Anau,,,,official,,Annette Flewellen,FALSE,FALSE,FALSE,FALSE,name:annette flewellen|F
 1996,KC01523,Peter Lohmann,M,finished,287,242,40965,standard,,,Queenstown,,,,official,,Peter Lohmann,FALSE,FALSE,FALSE,FALSE,name:peter lohmann|M
-1997,KC00455,Keith Murray,M,finished,1,1,16770,standard,1961,36,Christchurch,,,,official,,Keith Murray,FALSE,FALSE,FALSE,FALSE,name:keith murray|M
-1997,KC01524,Andrey Reyer,M,finished,2,2,17340,standard,1972,25,Ukraine,,,,official,,Andrey Reyer,FALSE,FALSE,FALSE,FALSE,name:andrey reyer|M
-1997,KC00645,Mark Green,M,finished,3,3,17382,standard,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
-1997,KC01237,Greg Mitchell,M,finished,4,4,17575,standard,,,Christchurch,,,,official,,Greg Mitchell,FALSE,FALSE,FALSE,FALSE,name:greg mitchell|M
-1997,KC00323,Roland Meyer,M,finished,5,5,17739,standard,1962,35,Queenstown,,,,official,,Roland Meyer,FALSE,FALSE,FALSE,FALSE,name:roland meyer|M
-1997,KC00320,Russell Hurring,M,finished,6,6,17907,standard,1954,43,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M
-1997,KC00780,Colin Rolfe,M,finished,7,7,18249,standard,1960,37,Wellington,,,,official,,Colin Rolfe,FALSE,FALSE,FALSE,FALSE,name:colin rolfe|M
-1997,KC00001,Russell Prince,M,finished,8,8,18349,standard,1955,42,Christchurch,,,,official,,Russell Prince,FALSE,FALSE,FALSE,FALSE,name:russell prince|M
-1997,KC00463,Tony Page,M,finished,9,9,18880,standard,1960,37,Christchurch,,,,official,,Tony Page,FALSE,FALSE,FALSE,FALSE,name:tony page|M
-1997,KC01525,Bruce Henderson,M,finished,10,10,19160,standard,,,Ashburton,,,,official,,Bruce Henderson,FALSE,FALSE,FALSE,FALSE,name:bruce henderson|M
-1997,KC01526,Andrea Priestley,F,finished,11,1,19236,standard,,,Christchurch,,,,official,,Andrea Priestley,FALSE,FALSE,FALSE,FALSE,name:andrea priestley|F
-1997,KC01527,Paul King,M,finished,12,11,19501,standard,,,Dunedin,,,,official,,Paul King,FALSE,FALSE,FALSE,FALSE,name:paul king|M
-1997,KC01528,Martin Lukes,M,finished,13,12,19523,standard,1971,26,Christchurch,,,,official,,Martin Lukes,FALSE,FALSE,FALSE,FALSE,name:martin lukes|M
-1997,KC01234,Nick Boyes,M,finished,14,13,19552,standard,1976,21,Christchurch,,,,official,,Nick Boyes,FALSE,FALSE,FALSE,FALSE,name:nick boyes|M
-1997,KC01243,Nigel Winder,M,finished,15,14,20331,standard,,,Invercargill,,,,official,,Nigel Winder,FALSE,FALSE,FALSE,FALSE,name:nigel winder|M
-1997,KC01281,Bruce Winter,M,finished,16,15,20491,standard,,,Invercargill,,,,official,,Bruce Winter,FALSE,FALSE,FALSE,FALSE,name:bruce winter|M
-1997,KC01529,Ian Corson,M,finished,17,16,20577,standard,,,Dunedin,,,,official,,Ian Corson,FALSE,FALSE,FALSE,FALSE,name:ian corson|M
-1997,KC00696,Kynan Bazley,M,finished,18,17,20720,standard,1970,27,Christchurch,,,,official,,Kynan Bazley,FALSE,FALSE,FALSE,FALSE,name:kynan bazley|M
-1997,KC01245,Nicholas Church,M,finished,19,18,20839,standard,,,Dunedin,,,,official,,Nicholas Church,FALSE,FALSE,FALSE,FALSE,name:nicholas church|M
-1997,KC00959,Sandra Mewett,F,finished,20,2,20858,standard,,,Bermuda,,,,official,,Sandra Mewett,FALSE,FALSE,FALSE,FALSE,name:sandra mewett|F
-1997,KC01530,Grant Winwood,M,finished,21,19,21031,standard,,,Blenheim,,,,official,,Grant Winwood,FALSE,FALSE,FALSE,FALSE,name:grant winwood|M
-1997,KC01235,Murray Guise,M,finished,22,20,21091,standard,,,Invercargill,,,,official,,Murray Guise,FALSE,FALSE,FALSE,FALSE,name:murray guise|M
-1997,KC00647,Peter Tutty,M,finished,23,21,21323,standard,1965,32,Dunedin,,,,official,,Peter Tutty,FALSE,FALSE,FALSE,FALSE,name:peter tutty|M
-1997,KC01268,Barry Stewart,M,finished,24,22,21556,standard,1954,43,Invercargill,,,,official,,Barry Stewart,FALSE,FALSE,FALSE,FALSE,name:barry stewart|M
-1997,KC01249,Owen Rowse,M,finished,25,23,21689,standard,1950,47,Lower Hutt,,,,official,,Owen Rowse,FALSE,FALSE,FALSE,FALSE,name:owen rowse|M
-1997,KC01283,Andrea Murray,F,finished,26,3,21708,standard,,,Invercargill,,,,official,,Andrea Murray,FALSE,FALSE,FALSE,FALSE,name:andrea murray|F
-1997,KC01238,Bruce Chisnall,M,finished,27,24,21729,standard,,,Dunedin,,,,official,,Bruce Chisnall,FALSE,FALSE,FALSE,FALSE,name:bruce chisnall|M
-1997,KC00808,Jeff Richardson,M,finished,28,25,21750,standard,,,Dunedin,,,,official,,Jeff Richardson,FALSE,FALSE,FALSE,FALSE,name:jeff richardson|M
-1997,KC00789,Jim Hargest,M,finished,29,26,21809,standard,,,Invercargill,,,,official,,Jim Hargest,FALSE,FALSE,FALSE,FALSE,name:jim hargest|M
-1997,KC01531,Christian Snoderegger,M,finished,30,27,21960,standard,,,Switerland,,,,official,,Christian Snoderegger,FALSE,FALSE,FALSE,FALSE,name:christian snoderegger|M
-1997,KC01532,Lachlan Ashton,M,finished,31,28,22054,standard,,,Ashburton,,,,official,,Lachlan Ashton,FALSE,FALSE,FALSE,FALSE,name:lachlan ashton|M
-1997,KC01533,Scott Molina,M,finished,32,29,22163,standard,1960,37,Christchurch,,,,official,,Scott Molina,FALSE,FALSE,FALSE,FALSE,name:scott molina|M
-1997,KC01534,Tania Burtenshaw,F,finished,33,4,22176,standard,,,Dunedin,,,,official,,Tania Burtenshaw,FALSE,FALSE,FALSE,FALSE,name:tania burtenshaw|F
-1997,KC01419,Hamish Angus,M,finished,34,30,22181,standard,,,Te Anau,,,,official,,Hamish Angus,FALSE,FALSE,FALSE,FALSE,name:hamish angus|M
-1997,KC01535,Alister Leach,M,finished,35,31,22250,standard,1956,41,Blenheim,,,,official,,Alister Leach,FALSE,FALSE,FALSE,FALSE,name:alister leach|M
-1997,KC01420,Peter Whitehead,M,finished,36,32,22331,standard,,,Nelson,,,,official,,Peter Whitehead,FALSE,FALSE,FALSE,FALSE,name:peter whitehead|M
-1997,KC01536,Jonathon Chambers,M,finished,37,33,22344,standard,,,Lyttleton,,,,official,,Jonathon Chambers,FALSE,FALSE,FALSE,FALSE,name:jonathon chambers|M
-1997,KC01537,Eric Wyss,M,finished,38,34,22362,standard,,,Switzerland,,,,official,,Eric Wyss,FALSE,FALSE,FALSE,FALSE,name:eric wyss|M
-1997,KC00785,Neil Burrow,M,finished,39,35,22393,standard,1962,35,Dunedin,,,,official,,Neil Burrow,FALSE,FALSE,FALSE,FALSE,name:neil burrow|M
-1997,KC00108,Murray Thomas,M,finished,40,36,22466,standard,1962,35,Alexandra,,,,official,,Murray Thomas,FALSE,FALSE,FALSE,FALSE,name:murray thomas|M
-1997,KC01538,Dave Coleman,M,finished,41,37,22530,standard,,,Christchurch,,,,official,,Dave Coleman,FALSE,FALSE,FALSE,FALSE,name:dave coleman|M
-1997,KC00805,Garth Fairbairn,M,finished,42,38,22555,standard,1953,44,Invercargill,,,,official,,Garth Fairbairn,FALSE,FALSE,FALSE,FALSE,name:garth fairbairn|M
-1997,KC01539,Mike Richardson,M,finished,43,39,22563,standard,1961,36,Christchurch,,,,official,,Mike Richardson,FALSE,FALSE,FALSE,FALSE,name:mike richardson|M
-1997,KC01540,Craig Dunnett,M,finished,44,40,22829,standard,1974,23,Christchurch,,,,official,,Craig Dunnett,FALSE,FALSE,FALSE,FALSE,name:craig dunnett|M
-1997,KC00343,Guy De Lacy,M,finished,45,41,22860,standard,1955,42,Christchurch,,,,official,,Guy De Lacy,FALSE,FALSE,FALSE,FALSE,name:guy de lacy|M
-1997,KC01542,Tim Strang,M,finished,46,42,22909,standard,,,Christchurch,,,,official,,Tim Strang,FALSE,FALSE,FALSE,FALSE,name:tim strang|M
-1997,KC00474,Phil Ferris,M,finished,47,43,22916,standard,1948,49,Cromwell,,,,official,,Phil Ferris,FALSE,FALSE,FALSE,FALSE,name:phil ferris|M
-1997,KC01442,Wayne Stachurski,M,finished,48,44,22959,standard,,,Leeston,,,,official,,Wayne Stachurski,FALSE,FALSE,FALSE,FALSE,name:wayne stachurski|M
-1997,KC01543,Anthony White,M,finished,49,45,23048,standard,,,Queenstown,,,,official,,Anthony White,FALSE,FALSE,FALSE,FALSE,name:anthony white|M
-1997,KC01544,Rob Wayne,M,finished,50,46,23154,standard,,,Christchurch,,,,official,,Rob Wayne,FALSE,FALSE,FALSE,FALSE,name:rob wayne|M
-1997,KC00670,Herbie Brown,M,finished,51,47,23188,standard,,,Invercargill,,,,official,,Herbie Brown,FALSE,FALSE,FALSE,FALSE,name:herbie brown|M
-1997,KC01264,Stephen Dyer,M,finished,51,47,23188,standard,,,Otautau,,,,official,,Stephen Dyer,FALSE,FALSE,FALSE,FALSE,name:stephen dyer|M
-1997,KC01545,Albie Jane,M,finished,53,49,23223,standard,1952,45,Stratford,,,,official,,Albie Jane,FALSE,FALSE,FALSE,FALSE,name:albie jane|M
-1997,KC01546,Brendan Daly,M,finished,54,50,23305,standard,,,Mosgiel,,,,official,,Brendan Daly,FALSE,FALSE,FALSE,FALSE,name:brendan daly|M
-1997,KC00788,Judy Knight,F,finished,55,5,23317,standard,,,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
-1997,KC01465,Grant Bennett,M,finished,56,51,23451,standard,1966,31,Timaru,,,,official,,Grant Bennett,FALSE,FALSE,FALSE,FALSE,name:grant bennett|M
-1997,KC00501,Ron Cardno,M,finished,57,52,23612,standard,1948,49,Invercargill,,,,official,,Ron Cardno,FALSE,FALSE,FALSE,FALSE,name:ron cardno|M
-1997,KC01547,Denise Higgison,F,finished,58,6,23707,standard,,,Queenstown,,,,official,,Denise Higgison,FALSE,FALSE,FALSE,FALSE,name:denise higgison|F
-1997,KC00732,Carol Foote,F,finished,59,7,23773,standard,1958,39,Dunedin,,,,official,,Carol Foote,FALSE,FALSE,FALSE,FALSE,name:carol foote|F
-1997,KC01548,Peter Hoskinson,M,finished,60,53,23840,standard,,,Australia,,,,official,,Peter Hoskinson,FALSE,FALSE,FALSE,FALSE,name:peter hoskinson|M
-1997,KC00052,Bob Hopkins,M,finished,61,54,23856,standard,1942,55,Wyndham,,,,official,,Bob Hopkins,FALSE,FALSE,FALSE,FALSE,name:bob hopkins|M
-1997,KC01428,Stephen Crowther,M,finished,62,55,23891,standard,,,Invercargill,,,,official,,Stephen Crowther,FALSE,FALSE,FALSE,FALSE,name:stephen crowther|M
-1997,KC00673,Denis Woods,M,finished,63,56,23916,standard,,,Winton,,,,official,,Denis Woods,FALSE,FALSE,FALSE,FALSE,name:denis woods|M
-1997,KC01267,John Archer,M,finished,64,57,23966,standard,,,Invercargill,,,,official,,John Archer,FALSE,FALSE,FALSE,FALSE,name:john archer|M
-1997,KC00341,Tony Henry,M,finished,65,58,24080,standard,1960,37,Masterton,,,,official,,Tony Henry,FALSE,FALSE,FALSE,FALSE,name:tony henry|M
-1997,KC01347,Richard Crean,M,finished,66,59,24135,standard,1962,35,Invercargill,,,,official,,Richard Crean,FALSE,FALSE,FALSE,FALSE,name:richard crean|M
-1997,KC01549,Steve Prosser,M,finished,67,60,24143,standard,1962,35,Blenheim,,,,official,,Steve Prosser,FALSE,FALSE,FALSE,FALSE,name:steve prosser|M
-1997,KC01550,David King,M,finished,68,61,24168,standard,,,Wellington,,,,official,,David King,FALSE,FALSE,FALSE,FALSE,name:david king|M
-1997,KC01551,John Williams,M,finished,69,62,24179,standard,,,Dunedin,,,,official,,John Williams,FALSE,FALSE,FALSE,FALSE,name:john williams|M
-1997,KC01552,Bruce Loving,M,finished,70,63,24187,standard,,,New Plymouth,,,,official,,Bruce Loving,FALSE,FALSE,FALSE,FALSE,name:bruce loving|M
-1997,KC01432,Rod Thornton,M,finished,71,64,24192,standard,,,Dunedin,,,,official,,Rod Thornton,FALSE,FALSE,FALSE,FALSE,name:rod thornton|M
-1997,KC00494,Ben Winders,M,finished,72,65,24215,standard,1966,31,Invercargill,,,,official,,Ben Winders,FALSE,FALSE,FALSE,FALSE,name:ben winders|M
-1997,KC01312,Nevan Trotter,M,finished,73,66,24231,standard,,,Dunedin,,,,official,,Nevan Trotter,FALSE,FALSE,FALSE,FALSE,name:nevan trotter|M
-1997,KC00848,Stephen Petty,M,finished,74,67,24258,standard,1949,48,Christchurch,,,,official,,Stephen Petty,FALSE,FALSE,FALSE,FALSE,name:stephen petty|M
-1997,KC01412,Mike Baxter,M,finished,75,68,24369,standard,1953,44,Christchurch,,,,official,,Mike Baxter,FALSE,FALSE,FALSE,FALSE,name:mike baxter|M
-1997,KC01553,Ian Staples,M,finished,76,69,24379,standard,1952,45,Auckland,,,,official,,Ian Staples,FALSE,FALSE,FALSE,FALSE,name:ian staples|M
-1997,KC01554,Julie Wilson,F,finished,77,8,24399,standard,,,Dunedin,,,,official,,Julie Wilson,FALSE,FALSE,FALSE,FALSE,name:julie wilson|F
-1997,KC00695,Paul Kelliher,M,finished,77,70,24399,standard,1965,32,Pleasant Point,,,,official,,Paul Kelliher,FALSE,FALSE,FALSE,FALSE,name:paul kelliher|M
-1997,KC01555,David Campbell,M,finished,79,71,24513,standard,,,Dunedin,,,,official,,David Campbell,FALSE,FALSE,FALSE,FALSE,name:david campbell|M
-1997,KC01556,Matthew Edwards,M,finished,80,72,24625,standard,,,Invercargill,,,,official,,Matthew Edwards,FALSE,FALSE,FALSE,FALSE,name:matthew edwards|M
-1997,KC00804,Paul Helm,M,finished,81,73,24690,standard,1962,35,Wellington,,,,official,,Paul Helm,FALSE,FALSE,FALSE,FALSE,name:paul helm|M
-1997,KC01557,Travis Hughes,M,finished,82,74,24756,standard,,,Queenstown,,,,official,,Travis Hughes,FALSE,FALSE,FALSE,FALSE,name:travis hughes|M
-1997,KC01291,Allan Sutherland,M,finished,83,75,24823,standard,,,Dunedin,,,,official,,Allan Sutherland,FALSE,FALSE,FALSE,FALSE,name:allan sutherland|M
-1997,KC01261,Geoff Plunket,M,finished,83,75,24823,standard,,,Dunedin,,,,official,,Geoff Plunket,FALSE,FALSE,FALSE,FALSE,name:geoff plunket|M
-1997,KC01558,Vicki Alexander,F,finished,85,9,24849,standard,,,Christchurch,,,,official,,Vicki Alexander,FALSE,FALSE,FALSE,FALSE,name:vicki alexander|F
-1997,KC00871,Susan Lazar,F,finished,86,10,24850,standard,,,Christchurch,,,,official,,Susan Lazar,FALSE,FALSE,FALSE,FALSE,name:susan lazar|F
-1997,KC01342,Peter Cook,M,finished,87,77,24891,standard,1953,44,Christchurch,,,,official,,Peter Cook,FALSE,FALSE,FALSE,FALSE,name:peter cook|M
-1997,KC00364,Selwyn Yeoman,M,finished,88,78,24916,standard,1951,46,Mosgiel,,,,official,,Selwyn Yeoman,FALSE,FALSE,FALSE,FALSE,name:selwyn yeoman|M
-1997,KC00829,Chris Daglish,M,finished,89,79,25041,standard,,,Wellington,,,,official,,Chris Daglish,FALSE,FALSE,FALSE,FALSE,name:chris daglish|M
-1997,KC00256,Rosalie Thompson,F,finished,89,11,25041,standard,1961,36,Queenstown,,,,official,,Rosalie Thompson,FALSE,FALSE,FALSE,FALSE,name:rosalie thompson|F
-1997,KC01455,Graham Sullivan,M,finished,91,80,25044,standard,,,Timaru,,,,official,,Graham Sullivan,FALSE,FALSE,FALSE,FALSE,name:graham sullivan|M
-1997,KC00887,Dale Rudman,M,finished,92,81,25052,standard,,,New Plymouth,,,,official,,Dale Rudman,FALSE,FALSE,FALSE,FALSE,name:dale rudman|M
-1997,KC01559,Allister Knox,M,finished,93,82,25168,standard,,,Mosgiel,,,,official,,Allister Knox,FALSE,FALSE,FALSE,FALSE,name:allister knox|M
-1997,KC01456,Lindsay Anderson,M,finished,94,83,25251,standard,,,Timaru,,,,official,,Lindsay Anderson,FALSE,FALSE,FALSE,FALSE,name:lindsay anderson|M
-1997,KC00054,Ian Thorne,M,finished,95,84,25263,standard,1949,48,Te Anau,,,,official,,Ian Thorne,FALSE,FALSE,FALSE,FALSE,name:ian thorne|M
-1997,KC01560,Alan Western,M,finished,96,85,25415,standard,1951,46,New Plymouth,,,,official,,Alan Western,FALSE,FALSE,FALSE,FALSE,name:alan western|M
-1997,KC00821,Patrick Heslin,M,finished,97,86,25429,standard,1954,43,Dunedin,,,,official,,Patrick Heslin,FALSE,FALSE,FALSE,FALSE,name:patrick heslin|M
-1997,KC01561,Ian Baker,M,finished,98,87,25443,standard,,,Gore,,,,official,,Ian Baker,FALSE,FALSE,FALSE,FALSE,name:ian baker|M
-1997,KC01562,Ian Longman,M,finished,99,88,25456,standard,,,Wallacetown,,,,official,,Ian Longman,FALSE,FALSE,FALSE,FALSE,name:ian longman|M
-1997,KC01563,Jeremy Peters,M,finished,100,89,25531,standard,1961,36,Invercargill,,,,official,,Jeremy Peters,FALSE,FALSE,FALSE,FALSE,name:jeremy peters|M
-1997,KC01564,Adrian Camm,M,finished,101,90,25610,standard,,,Gore,,,,official,,Adrian Camm,FALSE,FALSE,FALSE,FALSE,name:adrian camm|M
-1997,KC01565,Brigitte Nimmo,F,finished,102,12,25657,standard,,,Wellington,,,,official,,Brigitte Nimmo,FALSE,FALSE,FALSE,FALSE,name:brigitte nimmo|F
-1997,KC00499,Trevor McEwan,M,finished,103,91,25767,standard,1957,40,Wyndham,,,,official,,Trevor McEwan,FALSE,FALSE,FALSE,FALSE,name:trevor mcewan|M
-1997,KC00822,Phillip Rudman,M,finished,104,92,25818,standard,,,New Plymouth,,,,official,,Phillip Rudman,FALSE,FALSE,FALSE,FALSE,name:phillip rudman|M
-1997,KC01451,Peter Davidson,M,finished,105,93,25950,standard,1954,43,Christchurch,,,,official,,Peter Davidson,FALSE,FALSE,FALSE,FALSE,name:peter davidson|M
-1997,KC00243,Steven Lyttle,M,finished,106,94,25965,standard,1951,46,Greytown,,,,official,,Steven Lyttle,FALSE,FALSE,FALSE,FALSE,name:steven lyttle|M
-1997,KC01566,Robyn Perrin,F,finished,107,13,25999,standard,1954,43,Christchurch,,,,official,,Robyn Perrin,FALSE,FALSE,FALSE,FALSE,name:robyn perrin|F
-1997,KC00222,Morris Hall,M,finished,108,95,26011,standard,1948,49,Dunedin,,,,official,,Morris Hall,FALSE,FALSE,FALSE,FALSE,name:morris hall|M
-1997,KC00847,Margo Peart,F,finished,109,14,26018,standard,,,Palm nth,,,,official,,Margo Peart,FALSE,FALSE,FALSE,FALSE,name:margo peart|F
-1997,KC00542,Martin Jagers,M,finished,110,96,26041,standard,1956,41,Christchurch,,,,official,,Martin Jagers,FALSE,FALSE,FALSE,FALSE,name:martin jagers|M
-1997,KC01440,Peter Ford,M,finished,111,97,26054,standard,1950,47,Dunedin,,,,official,,Peter Ford,FALSE,FALSE,FALSE,FALSE,name:peter ford|M
-1997,KC01567,Russell Williams,M,finished,112,98,26069,standard,,,Invercargill,,,,official,,Russell Williams,FALSE,FALSE,FALSE,FALSE,name:russell williams|M
-1997,KC00710,David Burnett,M,finished,113,99,26080,standard,,,Invercargill,,,,official,,David Burnett,FALSE,FALSE,FALSE,FALSE,name:david burnett|M
-1997,KC00667,Mark Sanders,M,finished,114,100,26114,standard,,,Christchurch,,,,official,,Mark Sanders,FALSE,FALSE,FALSE,FALSE,name:mark sanders|M
-1997,KC01568,Ron Esplin,M,finished,114,100,26114,standard,1945,52,Dunedin,,,,official,,Ron Esplin,FALSE,FALSE,FALSE,FALSE,name:ron esplin|M
-1997,KC01569,Mark Duncan,M,finished,116,102,26129,standard,,,Tapanui,,,,official,,Mark Duncan,FALSE,FALSE,FALSE,FALSE,name:mark duncan|M
-1997,KC00691,Wayne Green,M,finished,117,103,26179,standard,,,Invercargill,,,,official,,Wayne Green,FALSE,FALSE,FALSE,FALSE,name:wayne green|M
-1997,KC00841,Ian Strachan,M,finished,118,104,26189,standard,,,Taranaki,,,,official,,Ian Strachan,FALSE,FALSE,FALSE,FALSE,name:ian strachan|M
-1997,KC00859,Ross Tangney,M,finished,119,105,26215,standard,1957,40,Invercargill,,,,official,,Ross Tangney,FALSE,FALSE,FALSE,FALSE,name:ross tangney|M
-1997,KC01570,Graham Jukes,M,finished,120,106,26222,standard,,,Wanaka,,,,official,,Graham Jukes,FALSE,FALSE,FALSE,FALSE,name:graham jukes|M
-1997,KC00644,Bruce Robb,M,finished,121,107,26286,standard,1952,45,Balclutha,,,,official,,Bruce Robb,FALSE,FALSE,FALSE,FALSE,name:bruce robb|M
-1997,KC01571,David Low,M,finished,122,108,26304,standard,,,Dunedin,,,,official,,David Low,FALSE,FALSE,FALSE,FALSE,name:david low|M
-1997,KC01572,Leonie Ryan,F,finished,123,15,26324,standard,,,Christchurch,,,,official,,Leonie Ryan,FALSE,FALSE,FALSE,FALSE,name:leonie ryan|F
-1997,KC01298,Jane Alloway,F,finished,124,16,26347,standard,,,Christchurch,,,,official,,Jane Alloway,FALSE,FALSE,FALSE,FALSE,name:jane alloway|F
-1997,KC01434,Paul Fowler,M,finished,125,109,26405,standard,1960,37,Christchurch,,,,official,,Paul Fowler,FALSE,FALSE,FALSE,FALSE,name:paul fowler|M
-1997,KC00091,David McDiarmid,M,finished,126,110,26410,standard,1948,49,Invercargill,,,,official,,David McDiarmid,FALSE,FALSE,FALSE,FALSE,name:david mcdiarmid|M
-1997,KC01300,Carolyn Taylor,F,finished,127,17,26427,standard,1960,37,Dunedin,,,,official,,Carolyn Taylor,FALSE,FALSE,FALSE,FALSE,name:carolyn taylor|F
-1997,KC01301,Raymond Currie,M,finished,127,111,26427,standard,1955,42,Dunedin,,,,official,,Raymond Currie,FALSE,FALSE,FALSE,FALSE,name:raymond currie|M
-1997,KC01573,Terry Duff,M,finished,129,112,26432,standard,1963,34,Christchurch,,,,official,,Terry Duff,FALSE,FALSE,FALSE,FALSE,name:terry duff|M
-1997,KC00260,Mark D Howard,M,finished,130,113,26453,standard,1969,28,Dunedin,,,,official,,Mark D Howard,FALSE,FALSE,FALSE,FALSE,name:mark d howard|M
-1997,KC01327,Scot Duffton,M,finished,131,114,26454,standard,,,Lyttelton,,,,official,,Scot Duffton,FALSE,FALSE,FALSE,FALSE,name:scot duffton|M
-1997,KC01574,Jenny Cossey,F,finished,132,18,26496,standard,,,Wellington,,,,official,,Jenny Cossey,FALSE,FALSE,FALSE,FALSE,name:jenny cossey|F
-1997,KC00568,Gill Rutherford,F,finished,133,19,26504,standard,1959,38,Balclutha,,,,official,,Gill Rutherford,FALSE,FALSE,FALSE,FALSE,name:gill rutherford|F
-1997,KC00407,Ken Wylie,M,finished,134,115,26522,standard,1950,47,Invercargill,,,,official,,Ken Wylie,FALSE,FALSE,FALSE,FALSE,name:ken wylie|M
-1997,KC01575,Harriette Carr,F,finished,135,20,26566,standard,,,Wellington,,,,official,,Harriette Carr,FALSE,FALSE,FALSE,FALSE,name:harriette carr|F
-1997,KC01333,Terry Egerton,M,finished,136,116,26574,standard,,,Invercargill,,,,official,,Terry Egerton,FALSE,FALSE,FALSE,FALSE,name:terry egerton|M
-1997,KC01576,Airini Caddick,F,finished,137,21,26633,standard,,,Christchurch,,,,official,,Airini Caddick,FALSE,FALSE,FALSE,FALSE,name:airini caddick|F
-1997,KC01577,Jason Woolley,M,finished,138,117,26721,standard,,,Wellington,,,,official,,Jason Woolley,FALSE,FALSE,FALSE,FALSE,name:jason woolley|M
-1997,KC01578,Karen Hurley,F,finished,139,22,26748,standard,,,Christchurch,,,,official,,Karen Hurley,FALSE,FALSE,FALSE,FALSE,name:karen hurley|F
-1997,KC01464,Craig Clark,M,finished,140,118,26761,standard,,,Invercargill,,,,official,,Craig Clark,FALSE,FALSE,FALSE,FALSE,name:craig clark|M
-1997,KC01324,Peter Dilks,M,finished,141,119,26762,standard,1950,47,Christchurch,,,,official,,Peter Dilks,FALSE,FALSE,FALSE,FALSE,name:peter dilks|M
-1997,KC01579,Gary Osborne,M,finished,142,120,26773,standard,,,Dunedin,,,,official,,Gary Osborne,FALSE,FALSE,FALSE,FALSE,name:gary osborne|M
-1997,KC00869,Marion Rhodes,F,finished,143,23,26807,standard,,,Dunedin,,,,official,,Marion Rhodes,FALSE,FALSE,FALSE,FALSE,name:marion rhodes|F
-1997,KC01580,Colin McGillivray,M,finished,144,121,26842,standard,1957,40,Alexandra,,,,official,,Colin McGillivray,FALSE,FALSE,FALSE,FALSE,name:colin mcgillivray|M
-1997,KC01581,Trevor Breen,M,finished,145,122,26857,standard,,,Alexandra,,,,official,,Trevor Breen,FALSE,FALSE,FALSE,FALSE,name:trevor breen|M
-1997,KC01582,Allan Tulloch,M,finished,146,123,26879,standard,,,Christchurch,,,,official,,Allan Tulloch,FALSE,FALSE,FALSE,FALSE,name:allan tulloch|M
-1997,KC01583,Ross Buxton,M,finished,147,124,27019,standard,1957,40,Invercargill,,,,official,,Ross Buxton,FALSE,FALSE,FALSE,FALSE,name:ross buxton|M
-1997,KC01584,Pauline Sidon,F,finished,148,24,27162,standard,,,Hamner Springs,,,,official,,Pauline Sidon,FALSE,FALSE,FALSE,FALSE,name:pauline sidon|F
-1997,KC01585,Noel Eley,M,finished,149,125,27170,standard,1950,47,Dunedin,,,,official,,Noel Eley,FALSE,FALSE,FALSE,FALSE,name:noel eley|M
-1997,KC01586,Alwyn A Eade,F,finished,150,25,27264,standard,,,Invercargill,,,,official,,Alwyn A Eade,FALSE,FALSE,FALSE,FALSE,name:alwyn a eade|F
-1997,KC01587,Paul Rogers,M,finished,151,126,27341,standard,,,Queenstown,,,,official,,Paul Rogers,FALSE,FALSE,FALSE,FALSE,name:paul rogers|M
-1997,KC01588,Phil Flanagan,M,finished,152,127,27342,standard,,,Arrowtown,,,,official,,Phil Flanagan,FALSE,FALSE,FALSE,FALSE,name:phil flanagan|M
-1997,KC01589,Shane Johnstone,M,finished,153,128,27343,standard,,,Arrowtown,,,,official,,Shane Johnstone,FALSE,FALSE,FALSE,FALSE,name:shane johnstone|M
-1997,KC01279,Jamie Sinclair,M,finished,154,129,27461,standard,1955,42,Dunedin,,,,official,,Jamie Sinclair,FALSE,FALSE,FALSE,FALSE,name:jamie sinclair|M
-1997,KC01344,Phillip Stringer,M,finished,155,130,27509,standard,1955,42,Timaru,,,,official,,Phillip Stringer,FALSE,FALSE,FALSE,FALSE,name:phillip stringer|M
-1997,KC00858,Neville Tomlins,M,finished,156,131,27526,standard,1961,36,Invercargill,,,,official,,Neville Tomlins,FALSE,FALSE,FALSE,FALSE,name:neville tomlins|M
-1997,KC01590,Tim Oaks,M,finished,157,132,27550,standard,,,Dunedin,,,,official,,Tim Oaks,FALSE,FALSE,FALSE,FALSE,name:tim oaks|M
-1997,KC01476,Duncan Helm,M,finished,158,133,27552,standard,,,Ranfurly,,,,official,,Duncan Helm,FALSE,FALSE,FALSE,FALSE,name:duncan helm|M
-1997,KC01591,Malcolm Rae,M,finished,159,134,27560,standard,1963,34,Invercargill,,,,official,,Malcolm Rae,FALSE,FALSE,FALSE,FALSE,name:malcolm rae|M
-1997,KC01592,Lina Elliott,F,finished,160,26,27593,standard,,,Christchurch,,,,official,,Lina Elliott,FALSE,FALSE,FALSE,FALSE,name:lina elliott|F
-1997,KC01593,Kim Forbes,F,finished,161,27,27654,standard,,,Nelson,,,,official,,Kim Forbes,FALSE,FALSE,FALSE,FALSE,name:kim forbes|F
-1997,KC00435,Trevor Warr,M,finished,162,135,27659,standard,1951,46,Christchurch,,,,official,,Trevor Warr,FALSE,FALSE,FALSE,FALSE,name:trevor warr|M
-1997,KC00610,Pamela Greenslade,F,finished,163,28,27789,standard,1945,52,Christchurch,,,,official,,Pamela Greenslade,FALSE,FALSE,FALSE,FALSE,name:pamela greenslade|F
-1997,KC00878,Phillipa Murdoch,F,finished,163,28,27789,standard,,,Christchurch,,,,official,,Phillipa Murdoch,FALSE,FALSE,FALSE,FALSE,name:phillipa murdoch|F
-1997,KC00286,Jerry Hoffman,M,finished,165,136,27839,standard,1950,47,Invercargill,,,,official,,Jerry Hoffman,FALSE,FALSE,FALSE,FALSE,name:jerry hoffman|M
-1997,KC01594,Simon Wilkinson,M,finished,166,137,27971,standard,1958,39,Whangarei,,,,official,,Simon Wilkinson,FALSE,FALSE,FALSE,FALSE,name:simon wilkinson|M
-1997,KC01595,Robyn Skelton,F,finished,167,30,27987,standard,,,Rotorua,,,,official,,Robyn Skelton,FALSE,FALSE,FALSE,FALSE,name:robyn skelton|F
-1997,KC00530,Brent Davies,M,finished,168,138,28056,standard,1954,43,Christchurch,,,,official,,Brent Davies,FALSE,FALSE,FALSE,FALSE,name:brent davies|M
-1997,KC00373,Glenn Haszard,M,finished,169,139,28064,standard,1946,51,Christchurch,,,,official,,Glenn Haszard,FALSE,FALSE,FALSE,FALSE,name:glenn haszard|M
-1997,KC01596,Wendy Farrow,F,finished,170,31,28074,standard,,,Christchurch,,,,official,,Wendy Farrow,FALSE,FALSE,FALSE,FALSE,name:wendy farrow|F
-1997,KC01597,Barbara Mowat-Davies,F,finished,171,32,28075,standard,,,Christchurch,,,,official,,Barbara Mowat-Davies,FALSE,FALSE,FALSE,FALSE,name:barbara mowat davies|F
-1997,KC01598,Craig Donaldson,M,finished,172,140,28078,standard,,,Invercargill,,,,official,,Craig Donaldson,FALSE,FALSE,FALSE,FALSE,name:craig donaldson|M
-1997,KC00756,Jane Pauley,F,finished,173,33,28081,standard,,,Cromwell,,,,official,,Jane Pauley,FALSE,FALSE,FALSE,FALSE,name:jane pauley|F
-1997,KC00028,Robert Park,M,finished,174,141,28149,standard,1948,49,Mosgiel,,,,official,,Robert Park,FALSE,FALSE,FALSE,FALSE,name:robert park|M
-1997,KC01599,James Holborow,M,finished,175,142,28204,standard,1974,23,Dunedin,,,,official,,James Holborow,FALSE,FALSE,FALSE,FALSE,name:james holborow|M
-1997,KC01470,Wade Taylor,M,finished,176,143,28223,standard,1969,28,Dunedin,,,,official,,Wade Taylor,FALSE,FALSE,FALSE,FALSE,name:wade taylor|M
-1997,KC00885,Liz Murray,F,finished,177,34,28339,standard,1951,46,Twizel,,,,official,,Liz Murray,FALSE,FALSE,FALSE,FALSE,name:liz murray|F
-1997,KC01358,Sue Carr,F,finished,177,34,28339,standard,,,Twizel,,,,official,,Sue Carr,FALSE,FALSE,FALSE,FALSE,name:sue carr|F
-1997,KC00531,Neil Cowie,M,finished,179,144,28355,standard,1945,52,Invercargill,,,,official,,Neil Cowie,FALSE,FALSE,FALSE,FALSE,name:neil cowie|M
-1997,KC01600,Sally Mae Nicoll,F,finished,180,36,28356,standard,1958,39,Waitati,,,,official,,Sally Mae Nicoll,FALSE,FALSE,FALSE,FALSE,name:sally mae nicoll|F
-1997,KC01601,Malcolm Thornton,M,finished,181,145,28451,standard,,,Christchurch,,,,official,,Malcolm Thornton,FALSE,FALSE,FALSE,FALSE,name:malcolm thornton|M
-1997,KC00399,Alan Kerr,M,finished,182,146,28502,standard,1942,55,Dunedin,,,,official,,Alan Kerr,FALSE,FALSE,FALSE,FALSE,name:alan kerr|M
-1997,KC01602,Ellis Emmett,M,finished,183,147,28513,standard,,,Cheviot,,,,official,,Ellis Emmett,FALSE,FALSE,FALSE,FALSE,name:ellis emmett|M
-1997,KC00868,Marie Connor,F,finished,184,37,28552,standard,,,Dunedin,,,,official,,Marie Connor,FALSE,FALSE,FALSE,FALSE,name:marie connor|F
-1997,KC01603,Peter McKenzie,M,finished,185,148,28571,standard,,,Nelson,,,,official,,Peter McKenzie,FALSE,FALSE,FALSE,FALSE,name:peter mckenzie|M
-1997,KC01491,Graham Allison,M,finished,186,149,28629,standard,,,Riverton,,,,official,,Graham Allison,FALSE,FALSE,FALSE,FALSE,name:graham allison|M
-1997,KC01604,Don Hurley,M,finished,187,150,28665,standard,,,Christchurch,,,,official,,Don Hurley,FALSE,FALSE,FALSE,FALSE,name:don hurley|M
-1997,KC00862,Richard Fogarty,M,finished,187,150,28665,standard,1965,32,Dunedin,,,,official,,Richard Fogarty,FALSE,FALSE,FALSE,FALSE,name:richard fogarty|M
-1997,KC01309,Mark Douglas,M,finished,189,152,28687,standard,1950,47,Queenstown,,,,official,,Mark Douglas,FALSE,FALSE,FALSE,FALSE,name:mark douglas|M
-1997,KC01605,James McGruer,M,finished,190,153,28802,standard,,,Auckland,,,,official,,James McGruer,FALSE,FALSE,FALSE,FALSE,name:james mcgruer|M
-1997,KC01606,Kathleen Page,F,finished,191,38,28855,standard,,,Christchurch,,,,official,,Kathleen Page,FALSE,FALSE,FALSE,FALSE,name:kathleen page|F
-1997,KC00037,Neil Coaley,M,finished,192,154,28954,standard,1956,41,Invercargill,,,,official,,Neil Coaley,FALSE,FALSE,FALSE,FALSE,name:neil coaley|M
-1997,KC01436,David Fletcher,M,finished,193,155,29003,standard,,,Christchurch,,,,official,,David Fletcher,FALSE,FALSE,FALSE,FALSE,name:david fletcher|M
-1997,KC01340,Michael Phillips,M,finished,194,156,29238,standard,,,Dunedin,,,,official,,Michael Phillips,FALSE,FALSE,FALSE,FALSE,name:michael phillips|M
-1997,KC00810,Peter Adamski,M,finished,195,157,29265,standard,,,Taranaki,,,,official,,Peter Adamski,FALSE,FALSE,FALSE,FALSE,name:peter adamski|M
-1997,KC00711,Roger Taylor,M,finished,195,157,29265,standard,,,Queenstown,,,,official,,Roger Taylor,FALSE,FALSE,FALSE,FALSE,name:roger taylor|M
-1997,KC01607,Miriam Jones,F,finished,197,39,29426,standard,1966,31,Wellington,,,,official,,Miriam Jones,FALSE,FALSE,FALSE,FALSE,name:miriam jones|F
-1997,KC00857,Raymond King,M,finished,198,159,29441,standard,1953,44,Invercargill,,,,official,,Raymond King,FALSE,FALSE,FALSE,FALSE,name:raymond king|M
-1997,KC01608,Miyako Tsukamoto,M,finished,199,160,29477,standard,,,Japan,,,,official,,Miyako Tsukamoto,FALSE,FALSE,FALSE,FALSE,name:miyako tsukamoto|M
-1997,KC01389,Toni Green,F,finished,200,40,29505,standard,1972,25,Invercargill,,,,official,,Toni Green,FALSE,FALSE,FALSE,FALSE,name:toni green|F
-1997,KC00077,Bev Thorne,F,finished,201,41,29572,standard,1959,38,Te Anau,,,,official,,Bev Thorne,FALSE,FALSE,FALSE,FALSE,name:bev thorne|F
-1997,KC01609,Catharina Tegels,F,finished,202,42,29663,standard,,,Christchurch,,,,official,,Catharina Tegels,FALSE,FALSE,FALSE,FALSE,name:catharina tegels|F
-1997,KC01610,Shona Niven,F,finished,203,43,29735,standard,,,Greymouth,,,,official,,Shona Niven,FALSE,FALSE,FALSE,FALSE,name:shona niven|F
-1997,KC00593,Mike Nelmes,M,finished,204,161,29891,standard,1960,37,Gore,,,,official,,Mike Nelmes,FALSE,FALSE,FALSE,FALSE,name:mike nelmes|M
-1997,KC00311,Victor Sharrock,M,finished,204,161,29891,standard,1953,44,Wyndham,,,,official,,Victor Sharrock,FALSE,FALSE,FALSE,FALSE,name:victor sharrock|M
-1997,KC01350,John Wood,M,finished,206,163,29921,standard,1956,41,Dunedin,,,,official,,John Wood,FALSE,FALSE,FALSE,FALSE,name:john wood|M
-1997,KC01611,Christopher Johnson,M,finished,207,164,29959,standard,,,Christchurch,,,,official,,Christopher Johnson,FALSE,FALSE,FALSE,FALSE,name:christopher johnson|M
-1997,KC01612,Jessica Hurring,F,finished,208,44,30167,standard,,,Dunedin,,,,official,,Jessica Hurring,FALSE,FALSE,FALSE,FALSE,name:jessica hurring|F
-1997,KC01613,Keith Frankum,M,finished,208,165,30167,standard,,,Hastings,,,,official,,Keith Frankum,FALSE,FALSE,FALSE,FALSE,name:keith frankum|M
-1997,KC01614,Janice Thornton,F,finished,210,45,30185,standard,,,Dunedin,,,,official,,Janice Thornton,FALSE,FALSE,FALSE,FALSE,name:janice thornton|F
-1997,KC01382,Shirley Rolston,F,finished,211,46,30284,standard,1949,48,Christchurch,,,,official,,Shirley Rolston,FALSE,FALSE,FALSE,FALSE,name:shirley rolston|F
-1997,KC01615,Nick Story,M,finished,212,166,30449,standard,,,Invercargill,,,,official,,Nick Story,FALSE,FALSE,FALSE,FALSE,name:nick story|M
-1997,KC01359,Bryan Bloomfield,M,finished,213,167,30482,standard,,,Te Anau,,,,official,,Bryan Bloomfield,FALSE,FALSE,FALSE,FALSE,name:bryan bloomfield|M
-1997,KC01616,Trevor Ward,M,finished,214,168,30500,standard,1944,53,Dunedin,,,,official,,Trevor Ward,FALSE,FALSE,FALSE,FALSE,name:trevor ward|M
-1997,KC01617,Denise Stewart-Jacks,F,finished,215,47,30507,standard,,,Ingelwood,,,,official,,Denise Stewart-Jacks,FALSE,FALSE,FALSE,FALSE,name:denise stewart jacks|F
-1997,KC00421,John R Wilson,M,finished,216,169,30602,standard,1948,49,Dunedin,,,,official,,John R Wilson,FALSE,FALSE,FALSE,FALSE,name:john r wilson|M
-1997,KC00733,Robert Scott,M,finished,217,170,30652,standard,1965,32,Mangawai Heads,,,,official,,Robert Scott,FALSE,FALSE,FALSE,FALSE,name:robert scott|M
-1997,KC01618,Phillip Scott,M,finished,218,171,30771,standard,,,Christchurch,,,,official,,Phillip Scott,FALSE,FALSE,FALSE,FALSE,name:phillip scott|M
-1997,KC01619,Colin Gilbert,M,finished,219,172,30811,standard,1973,24,Christchurch,,,,official,,Colin Gilbert,FALSE,FALSE,FALSE,FALSE,name:colin gilbert|M
-1997,KC00189,Mervyn Gilbert,M,finished,219,172,30811,standard,1946,51,Ashburton,,,,official,,Mervyn Gilbert,FALSE,FALSE,FALSE,FALSE,name:mervyn gilbert|M
-1997,KC01620,Jim McCormick,M,finished,221,174,30820,standard,,,Auckland,,,,official,,Jim McCormick,FALSE,FALSE,FALSE,FALSE,name:jim mccormick|M
-1997,KC00690,Neil Sutherland,M,finished,222,175,30858,standard,1955,42,Bluff,,,,official,,Neil Sutherland,FALSE,FALSE,FALSE,FALSE,name:neil sutherland|M
-1997,KC00609,Gerry Ward,M,finished,223,176,30972,standard,1960,37,Invercargill,,,,official,,Gerry Ward,FALSE,FALSE,FALSE,FALSE,name:gerry ward|M
-1997,KC01341,Neil Bolton,M,finished,224,177,31013,standard,,,Twizel,,,,official,,Neil Bolton,FALSE,FALSE,FALSE,FALSE,name:neil bolton|M
-1997,KC01621,Susan McAllister,F,finished,225,48,31087,standard,1961,36,Matarua,,,,official,,Susan McAllister,FALSE,FALSE,FALSE,FALSE,name:susan mcallister|F
-1997,KC01622,Robert Cunningham,M,finished,226,178,31110,standard,,,Dunedin,,,,official,,Robert Cunningham,FALSE,FALSE,FALSE,FALSE,name:robert cunningham|M
-1997,KC00906,Susan Wales,F,finished,227,49,31139,standard,,,Te Anau,,,,official,,Susan Wales,FALSE,FALSE,FALSE,FALSE,name:susan wales|F
-1997,KC01623,Heather Hore,F,finished,228,50,31172,standard,,,Ranfurly,,,,official,,Heather Hore,FALSE,FALSE,FALSE,FALSE,name:heather hore|F
-1997,KC01339,Alan Foote,M,finished,229,179,31196,standard,,,Invercargill,,,,official,,Alan Foote,FALSE,FALSE,FALSE,FALSE,name:alan foote|M
-1997,KC01239,Louise Fairfax,F,finished,230,51,31228,standard,,,Australia,,,,official,,Louise Fairfax,FALSE,FALSE,FALSE,FALSE,name:louise fairfax|F
-1997,KC00902,Kate Hobsley,F,finished,231,52,31279,standard,,,Christchurch,,,,official,,Kate Hobsley,FALSE,FALSE,FALSE,FALSE,name:kate hobsley|F
-1997,KC01624,Carol Hand,F,finished,232,53,31289,standard,,,Christchurch,,,,official,,Carol Hand,FALSE,FALSE,FALSE,FALSE,name:carol hand|F
-1997,KC01373,Garry Stanley,M,finished,233,180,31301,standard,,,Washdyke,,,,official,,Garry Stanley,FALSE,FALSE,FALSE,FALSE,name:garry stanley|M
-1997,KC00582,David Sutherland,M,finished,234,181,31385,standard,1958,39,Invercargill,,,,official,,David Sutherland,FALSE,FALSE,FALSE,FALSE,name:david sutherland|M
-1997,KC01625,Ian Smith,M,finished,235,182,31406,standard,,,Queenstown,,,,official,,Ian Smith,FALSE,FALSE,FALSE,FALSE,name:ian smith|M
-1997,KC00892,Dave Murray,M,finished,236,183,31425,standard,,,Twizel,,,,official,,Dave Murray,FALSE,FALSE,FALSE,FALSE,name:dave murray|M
-1997,KC01495,Lesley Turner,F,finished,237,54,31495,standard,,,Queenstown,,,,official,,Lesley Turner,FALSE,FALSE,FALSE,FALSE,name:lesley turner|F
-1997,KC00590,Lindsay Eunson,M,finished,238,184,31506,standard,1961,36,Invercargill,,,,official,,Lindsay Eunson,FALSE,FALSE,FALSE,FALSE,name:lindsay eunson|M
-1997,KC01626,Hiromi Komatsu,M,finished,239,185,31539,standard,,,Japan,,,,official,,Hiromi Komatsu,FALSE,FALSE,FALSE,FALSE,name:hiromi komatsu|M
-1997,KC01627,Jason MacDonald,M,finished,240,186,31641,standard,,,Christchurch,,,,official,,Jason MacDonald,FALSE,FALSE,FALSE,FALSE,name:jason macdonald|M
-1997,KC01371,Stewart Hill,M,finished,241,187,31700,standard,,,Christchurch,,,,official,,Stewart Hill,FALSE,FALSE,FALSE,FALSE,name:stewart hill|M
-1997,KC01628,Ian Buick,M,finished,242,188,31737,standard,,,Te Anau,,,,official,,Ian Buick,FALSE,FALSE,FALSE,FALSE,name:ian buick|M
-1997,KC00059,Ray Willett,M,finished,242,188,31737,standard,1936,61,Te Anau,,,,official,,Ray Willett,FALSE,FALSE,FALSE,FALSE,name:ray willett|M
-1997,KC01374,Dene MacKenzie,M,finished,244,190,31794,standard,,,Dunedin,,,,official,,Dene MacKenzie,FALSE,FALSE,FALSE,FALSE,name:dene mackenzie|M
-1997,KC01629,Patricia Foote,F,finished,245,55,31808,standard,1951,46,Invercargill,,,,official,,Patricia Foote,FALSE,FALSE,FALSE,FALSE,name:patricia foote|F
-1997,KC01365,Frank Wells,M,finished,246,191,31848,standard,1962,35,Invercargill,,,,official,,Frank Wells,FALSE,FALSE,FALSE,FALSE,name:frank wells|M
-1997,KC01630,Jenny Harris,F,finished,247,56,32048,standard,,,Auckland,,,,official,,Jenny Harris,FALSE,FALSE,FALSE,FALSE,name:jenny harris|F
-1997,KC01499,David Collinson,M,finished,248,192,32081,standard,1949,48,Invercargill,,,,official,,David Collinson,FALSE,FALSE,FALSE,FALSE,name:david collinson|M
-1997,KC01377,Stephen Gray,M,finished,249,193,32163,standard,,,Dunedin,,,,official,,Stephen Gray,FALSE,FALSE,FALSE,FALSE,name:stephen gray|M
-1997,KC01631,Anna Hancock,F,finished,250,57,32187,standard,,,Christchurch,,,,official,,Anna Hancock,FALSE,FALSE,FALSE,FALSE,name:anna hancock|F
-1997,KC01632,Anne Dixon,F,finished,250,57,32187,standard,1952,45,Christchurch,,,,official,,Anne Dixon,FALSE,FALSE,FALSE,FALSE,name:anne dixon|F
-1997,KC00913,Brett Naylor,M,finished,250,194,32187,standard,1957,40,Christchurch,,,,official,,Brett Naylor,FALSE,FALSE,FALSE,FALSE,name:brett naylor|M
-1997,KC00914,Colleen Naylor,F,finished,250,57,32187,standard,1958,39,Christchurch,,,,official,,Colleen Naylor,FALSE,FALSE,FALSE,FALSE,name:colleen naylor|F
-1997,KC01633,Helen Kraal,F,finished,250,57,32187,standard,1960,37,Christchurch,,,,official,,Helen Kraal,FALSE,FALSE,FALSE,FALSE,name:helen kraal|F
-1997,KC00051,Peter Redpath,M,finished,250,194,32187,standard,1959,38,Invercargill,,,,official,,Peter Redpath,FALSE,FALSE,FALSE,FALSE,name:peter redpath|M
-1997,KC00915,Robyn Timings,F,finished,250,57,32187,standard,,,Christchurch,,,,official,,Robyn Timings,FALSE,FALSE,FALSE,FALSE,name:robyn timings|F
-1997,KC01634,Sarah Redpath,F,finished,250,57,32187,standard,1959,38,Invercargill,,,,official,,Sarah Redpath,FALSE,FALSE,FALSE,FALSE,name:sarah redpath|F
-1997,KC00056,Alan Reid,M,finished,258,196,32190,standard,1952,45,Greymouth,,,,official,,Alan Reid,FALSE,FALSE,FALSE,FALSE,name:alan reid|M
-1997,KC00840,Paul Dawson,M,finished,258,196,32190,standard,1956,41,Invercargill,,,,official,,Paul Dawson,FALSE,FALSE,FALSE,FALSE,name:paul dawson|M
-1997,KC01366,Stephen Dawson,M,finished,258,196,32190,standard,1960,37,Invercargill,,,,official,,Stephen Dawson,FALSE,FALSE,FALSE,FALSE,name:stephen dawson|M
-1997,KC01501,Maree Harris,F,finished,261,63,32272,standard,,,Rangiora,,,,official,,Maree Harris,FALSE,FALSE,FALSE,FALSE,name:maree harris|F
-1997,KC01274,Blair Clatworthy,M,finished,262,199,32343,standard,1970,27,Dunedin,,,,official,,Blair Clatworthy,FALSE,FALSE,FALSE,FALSE,name:blair clatworthy|M
-1997,KC00296,Ian Dawson,M,finished,263,200,32378,standard,1931,66,Invercargill,,,,official,,Ian Dawson,FALSE,FALSE,FALSE,FALSE,name:ian dawson|M
-1997,KC00248,Jim Kerse,M,finished,264,201,32694,standard,1948,49,Dunedin,,,,official,,Jim Kerse,FALSE,FALSE,FALSE,FALSE,name:jim kerse|M
-1997,KC01523,Peter Lohmann,M,finished,265,202,32730,standard,,,Queenstown,,,,official,,Peter Lohmann,FALSE,FALSE,FALSE,FALSE,name:peter lohmann|M
-1997,KC01635,Trond Johansson,M,finished,265,202,32730,standard,,,Queenstown,,,,official,,Trond Johansson,FALSE,FALSE,FALSE,FALSE,name:trond johansson|M
-1997,KC01636,Fiona Crear,F,finished,267,64,32800,standard,,,Christchurch,,,,official,,Fiona Crear,FALSE,FALSE,FALSE,FALSE,name:fiona crear|F
-1997,KC01637,Sonja Sparrow,F,finished,268,65,32845,standard,,,Queenstown,,,,official,,Sonja Sparrow,FALSE,FALSE,FALSE,FALSE,name:sonja sparrow|F
-1997,KC00080,Alister Wilson,M,finished,269,204,32877,standard,1944,53,Invercargill,,,,official,,Alister Wilson,FALSE,FALSE,FALSE,FALSE,name:alister wilson|M
-1997,KC01638,Kerrin Tattersfield,F,finished,270,66,32940,standard,1967,30,Invercargill,,,,official,,Kerrin Tattersfield,FALSE,FALSE,FALSE,FALSE,name:kerrin tattersfield|F
-1997,KC01639,Pania Dalley,F,finished,270,66,32940,standard,1966,31,Invercargill,,,,official,,Pania Dalley,FALSE,FALSE,FALSE,FALSE,name:pania dalley|F
-1997,KC01512,Pauline Gillan,F,finished,272,68,33170,standard,1956,41,Winton,,,,official,,Pauline Gillan,FALSE,FALSE,FALSE,FALSE,name:pauline gillan|F
-1997,KC01354,Mark Fletcher,M,finished,273,205,33292,standard,1964,33,Ashburton,,,,official,,Mark Fletcher,FALSE,FALSE,FALSE,FALSE,name:mark fletcher|M
-1997,KC01511,Sandra Wesley,F,finished,274,69,33342,standard,,,lake Tekapo,,,,official,,Sandra Wesley,FALSE,FALSE,FALSE,FALSE,name:sandra wesley|F
-1997,KC00119,Kathleen Thompson,F,finished,275,70,33416,standard,1946,51,Alexandra,,,,official,,Kathleen Thompson,FALSE,FALSE,FALSE,FALSE,name:kathleen thompson|F
-1997,KC01640,Sarah Lacy-Fisher,F,finished,275,70,33416,standard,,,Christchurch,,,,official,,Sarah Lacy-Fisher,FALSE,FALSE,FALSE,FALSE,name:sarah lacy fisher|F
-1997,KC01641,Richard Byrne,M,finished,277,206,33571,standard,1952,45,Invercargill,,,,official,,Richard Byrne,FALSE,FALSE,FALSE,FALSE,name:richard byrne|M
-1997,KC01642,John McCartney,M,finished,278,207,33718,standard,,,Invercargill,,,,official,,John McCartney,FALSE,FALSE,FALSE,FALSE,name:john mccartney|M
-1997,KC01643,Leo Van Boxtel,M,finished,279,208,33763,standard,1957,40,Alexandra,,,,official,,Leo Van Boxtel,FALSE,FALSE,FALSE,FALSE,name:leo van boxtel|M
-1997,KC01644,Peter Kortegast,M,finished,279,208,33763,standard,,,Queenstown,,,,official,,Peter Kortegast,FALSE,FALSE,FALSE,FALSE,name:peter kortegast|M
-1997,KC00882,Andrew Callander,M,finished,281,210,33814,standard,,,Invercargill,,,,official,,Andrew Callander,FALSE,FALSE,FALSE,FALSE,name:andrew callander|M
-1997,KC01645,Ian Cornelius,M,finished,282,211,33936,standard,1940,57,Auckland,,,,official,,Ian Cornelius,FALSE,FALSE,FALSE,FALSE,name:ian cornelius|M
-1997,KC01646,Jane Jackson,F,finished,282,72,33936,standard,,,Auckland,,,,official,,Jane Jackson,FALSE,FALSE,FALSE,FALSE,name:jane jackson|F
-1997,KC01647,Belinda Cochrane,F,finished,284,73,34295,standard,,,Balclutha,,,,official,,Belinda Cochrane,FALSE,FALSE,FALSE,FALSE,name:belinda cochrane|F
-1997,KC01648,Peter Malthus,M,finished,285,212,34359,standard,,,Dunedin,,,,official,,Peter Malthus,FALSE,FALSE,FALSE,FALSE,name:peter malthus|M
-1997,KC01649,Rowana Chapman,F,finished,285,74,34359,standard,1961,36,Dunedin,,,,official,,Rowana Chapman,FALSE,FALSE,FALSE,FALSE,name:rowana chapman|F
-1997,KC01650,Bernadette Farnan,F,finished,287,75,34440,standard,,,Dunedin,,,,official,,Bernadette Farnan,FALSE,FALSE,FALSE,FALSE,name:bernadette farnan|F
-1997,KC01651,Maureen Archer,F,finished,288,76,34488,standard,,,Invercargill,,,,official,,Maureen Archer,FALSE,FALSE,FALSE,FALSE,name:maureen archer|F
-1997,KC01652,Stuart Taylor,M,finished,289,213,34494,standard,,,Dunedin,,,,official,,Stuart Taylor,FALSE,FALSE,FALSE,FALSE,name:stuart taylor|M
-1997,KC01653,Avis Healey,M,finished,290,214,34949,standard,,,Alexandra,,,,official,,Avis Healey,FALSE,FALSE,FALSE,FALSE,name:avis healey|M
-1997,KC00451,Chris Robertson,M,finished,291,215,34972,standard,1951,46,Dunedin,,,,official,,Chris Robertson,FALSE,FALSE,FALSE,FALSE,name:chris robertson|M
-1997,KC00446,David Wallace,M,finished,292,216,35012,standard,1945,52,Port Chalmers,,,,official,,David Wallace,FALSE,FALSE,FALSE,FALSE,name:david wallace|M
-1997,KC01654,Lesley Meade,F,finished,293,77,35061,standard,1945,52,Dunedin,,,,official,,Lesley Meade,FALSE,FALSE,FALSE,FALSE,name:lesley meade|F
-1997,KC01655,Shirley Ward,F,finished,293,77,35061,standard,1946,51,Dunedin,,,,official,,Shirley Ward,FALSE,FALSE,FALSE,FALSE,name:shirley ward|F
-1997,KC01656,Catherine Moran,F,finished,295,79,35211,standard,1966,31,Christchurch,,,,official,,Catherine Moran,FALSE,FALSE,FALSE,FALSE,name:catherine moran|F
-1997,KC01657,Pamela Rogers,F,finished,296,80,35250,standard,,,Invercargill,,,,official,,Pamela Rogers,FALSE,FALSE,FALSE,FALSE,name:pamela rogers|F
-1997,KC01658,Wendy Byrne,F,finished,297,81,35370,standard,1956,41,Invercargill,,,,official,,Wendy Byrne,FALSE,FALSE,FALSE,FALSE,name:wendy byrne|F
-1997,KC01659,Roz Dowland,F,finished,298,82,35906,standard,,,Dunedin,,,,official,,Roz Dowland,FALSE,FALSE,FALSE,FALSE,name:roz dowland|F
-1997,KC01520,Theresa Strachan,F,finished,299,83,35970,standard,,,Inglewood,,,,official,,Theresa Strachan,FALSE,FALSE,FALSE,FALSE,name:theresa strachan|F
-1997,KC01660,Nuttall,M,finished,300,217,36289,standard,,,Queenstown,,,,official,,Nuttall,FALSE,FALSE,FALSE,FALSE,name:nuttall|M
-1997,KC01522,Annette Flewellen,F,finished,301,84,36535,standard,1952,45,Te Anau,,,,official,,Annette Flewellen,FALSE,FALSE,FALSE,FALSE,name:annette flewellen|F
-1997,KC00100,Peter Dunne,M,finished,302,218,36879,standard,1955,42,Invercargill,,,,official,,Peter Dunne,FALSE,FALSE,FALSE,FALSE,name:peter dunne|M
-1997,KC00134,Valerie Reaby/Read,F,finished,303,85,37569,standard,1944,53,Christchurch,,,,official,,Valerie Reaby/Read,FALSE,FALSE,FALSE,FALSE,name:valerie reaby read|F
-1997,KC00772,William Henstock,M,finished,304,219,38200,standard,,,Invercargill,,,,official,,William Henstock,FALSE,FALSE,FALSE,FALSE,name:william henstock|M
-1997,KC01661,John Beckham,M,finished,305,220,38575,standard,1953,44,Invercargill,,,,official,,John Beckham,FALSE,FALSE,FALSE,FALSE,name:john beckham|M
-1997,KC01662,Carolyn Eddleston,F,finished,306,86,39020,standard,,,Christchurch,,,,official,,Carolyn Eddleston,FALSE,FALSE,FALSE,FALSE,name:carolyn eddleston|F
-1997,KC01663,Russell Miller,M,finished,306,221,39020,standard,1935,62,Invercargill,,,,official,,Russell Miller,FALSE,FALSE,FALSE,FALSE,name:russell miller|M
+1997,KC00455,Keith Murray,M,finished,1,1,16770,adjusted,1961,36,Christchurch,,,,official,,Keith Murray,FALSE,FALSE,FALSE,FALSE,name:keith murray|M
+1997,KC01524,Andrey Reyer,M,finished,2,2,17340,adjusted,1972,25,Ukraine,,,,official,,Andrey Reyer,FALSE,FALSE,FALSE,FALSE,name:andrey reyer|M
+1997,KC00645,Mark Green,M,finished,3,3,17382,adjusted,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
+1997,KC01237,Greg Mitchell,M,finished,4,4,17575,adjusted,,,Christchurch,,,,official,,Greg Mitchell,FALSE,FALSE,FALSE,FALSE,name:greg mitchell|M
+1997,KC00323,Roland Meyer,M,finished,5,5,17739,adjusted,1962,35,Queenstown,,,,official,,Roland Meyer,FALSE,FALSE,FALSE,FALSE,name:roland meyer|M
+1997,KC00320,Russell Hurring,M,finished,6,6,17907,adjusted,1954,43,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M
+1997,KC00780,Colin Rolfe,M,finished,7,7,18249,adjusted,1960,37,Wellington,,,,official,,Colin Rolfe,FALSE,FALSE,FALSE,FALSE,name:colin rolfe|M
+1997,KC00001,Russell Prince,M,finished,8,8,18349,adjusted,1955,42,Christchurch,,,,official,,Russell Prince,FALSE,FALSE,FALSE,FALSE,name:russell prince|M
+1997,KC00463,Tony Page,M,finished,9,9,18880,adjusted,1960,37,Christchurch,,,,official,,Tony Page,FALSE,FALSE,FALSE,FALSE,name:tony page|M
+1997,KC01525,Bruce Henderson,M,finished,10,10,19160,adjusted,,,Ashburton,,,,official,,Bruce Henderson,FALSE,FALSE,FALSE,FALSE,name:bruce henderson|M
+1997,KC01526,Andrea Priestley,F,finished,11,1,19236,adjusted,,,Christchurch,,,,official,,Andrea Priestley,FALSE,FALSE,FALSE,FALSE,name:andrea priestley|F
+1997,KC01527,Paul King,M,finished,12,11,19501,adjusted,,,Dunedin,,,,official,,Paul King,FALSE,FALSE,FALSE,FALSE,name:paul king|M
+1997,KC01528,Martin Lukes,M,finished,13,12,19523,adjusted,1971,26,Christchurch,,,,official,,Martin Lukes,FALSE,FALSE,FALSE,FALSE,name:martin lukes|M
+1997,KC01234,Nick Boyes,M,finished,14,13,19552,adjusted,1976,21,Christchurch,,,,official,,Nick Boyes,FALSE,FALSE,FALSE,FALSE,name:nick boyes|M
+1997,KC01243,Nigel Winder,M,finished,15,14,20331,adjusted,,,Invercargill,,,,official,,Nigel Winder,FALSE,FALSE,FALSE,FALSE,name:nigel winder|M
+1997,KC01281,Bruce Winter,M,finished,16,15,20491,adjusted,,,Invercargill,,,,official,,Bruce Winter,FALSE,FALSE,FALSE,FALSE,name:bruce winter|M
+1997,KC01529,Ian Corson,M,finished,17,16,20577,adjusted,,,Dunedin,,,,official,,Ian Corson,FALSE,FALSE,FALSE,FALSE,name:ian corson|M
+1997,KC00696,Kynan Bazley,M,finished,18,17,20720,adjusted,1970,27,Christchurch,,,,official,,Kynan Bazley,FALSE,FALSE,FALSE,FALSE,name:kynan bazley|M
+1997,KC01245,Nicholas Church,M,finished,19,18,20839,adjusted,,,Dunedin,,,,official,,Nicholas Church,FALSE,FALSE,FALSE,FALSE,name:nicholas church|M
+1997,KC00959,Sandra Mewett,F,finished,20,2,20858,adjusted,,,Bermuda,,,,official,,Sandra Mewett,FALSE,FALSE,FALSE,FALSE,name:sandra mewett|F
+1997,KC01530,Grant Winwood,M,finished,21,19,21031,adjusted,,,Blenheim,,,,official,,Grant Winwood,FALSE,FALSE,FALSE,FALSE,name:grant winwood|M
+1997,KC01235,Murray Guise,M,finished,22,20,21091,adjusted,,,Invercargill,,,,official,,Murray Guise,FALSE,FALSE,FALSE,FALSE,name:murray guise|M
+1997,KC00647,Peter Tutty,M,finished,23,21,21323,adjusted,1965,32,Dunedin,,,,official,,Peter Tutty,FALSE,FALSE,FALSE,FALSE,name:peter tutty|M
+1997,KC01268,Barry Stewart,M,finished,24,22,21556,adjusted,1954,43,Invercargill,,,,official,,Barry Stewart,FALSE,FALSE,FALSE,FALSE,name:barry stewart|M
+1997,KC01249,Owen Rowse,M,finished,25,23,21689,adjusted,1950,47,Lower Hutt,,,,official,,Owen Rowse,FALSE,FALSE,FALSE,FALSE,name:owen rowse|M
+1997,KC01283,Andrea Murray,F,finished,26,3,21708,adjusted,,,Invercargill,,,,official,,Andrea Murray,FALSE,FALSE,FALSE,FALSE,name:andrea murray|F
+1997,KC01238,Bruce Chisnall,M,finished,27,24,21729,adjusted,,,Dunedin,,,,official,,Bruce Chisnall,FALSE,FALSE,FALSE,FALSE,name:bruce chisnall|M
+1997,KC00808,Jeff Richardson,M,finished,28,25,21750,adjusted,,,Dunedin,,,,official,,Jeff Richardson,FALSE,FALSE,FALSE,FALSE,name:jeff richardson|M
+1997,KC00789,Jim Hargest,M,finished,29,26,21809,adjusted,,,Invercargill,,,,official,,Jim Hargest,FALSE,FALSE,FALSE,FALSE,name:jim hargest|M
+1997,KC01531,Christian Snoderegger,M,finished,30,27,21960,adjusted,,,Switerland,,,,official,,Christian Snoderegger,FALSE,FALSE,FALSE,FALSE,name:christian snoderegger|M
+1997,KC01532,Lachlan Ashton,M,finished,31,28,22054,adjusted,,,Ashburton,,,,official,,Lachlan Ashton,FALSE,FALSE,FALSE,FALSE,name:lachlan ashton|M
+1997,KC01533,Scott Molina,M,finished,32,29,22163,adjusted,1960,37,Christchurch,,,,official,,Scott Molina,FALSE,FALSE,FALSE,FALSE,name:scott molina|M
+1997,KC01534,Tania Burtenshaw,F,finished,33,4,22176,adjusted,,,Dunedin,,,,official,,Tania Burtenshaw,FALSE,FALSE,FALSE,FALSE,name:tania burtenshaw|F
+1997,KC01419,Hamish Angus,M,finished,34,30,22181,adjusted,,,Te Anau,,,,official,,Hamish Angus,FALSE,FALSE,FALSE,FALSE,name:hamish angus|M
+1997,KC01535,Alister Leach,M,finished,35,31,22250,adjusted,1956,41,Blenheim,,,,official,,Alister Leach,FALSE,FALSE,FALSE,FALSE,name:alister leach|M
+1997,KC01420,Peter Whitehead,M,finished,36,32,22331,adjusted,,,Nelson,,,,official,,Peter Whitehead,FALSE,FALSE,FALSE,FALSE,name:peter whitehead|M
+1997,KC01536,Jonathon Chambers,M,finished,37,33,22344,adjusted,,,Lyttleton,,,,official,,Jonathon Chambers,FALSE,FALSE,FALSE,FALSE,name:jonathon chambers|M
+1997,KC01537,Eric Wyss,M,finished,38,34,22362,adjusted,,,Switzerland,,,,official,,Eric Wyss,FALSE,FALSE,FALSE,FALSE,name:eric wyss|M
+1997,KC00785,Neil Burrow,M,finished,39,35,22393,adjusted,1962,35,Dunedin,,,,official,,Neil Burrow,FALSE,FALSE,FALSE,FALSE,name:neil burrow|M
+1997,KC00108,Murray Thomas,M,finished,40,36,22466,adjusted,1962,35,Alexandra,,,,official,,Murray Thomas,FALSE,FALSE,FALSE,FALSE,name:murray thomas|M
+1997,KC01538,Dave Coleman,M,finished,41,37,22530,adjusted,,,Christchurch,,,,official,,Dave Coleman,FALSE,FALSE,FALSE,FALSE,name:dave coleman|M
+1997,KC00805,Garth Fairbairn,M,finished,42,38,22555,adjusted,1953,44,Invercargill,,,,official,,Garth Fairbairn,FALSE,FALSE,FALSE,FALSE,name:garth fairbairn|M
+1997,KC01539,Mike Richardson,M,finished,43,39,22563,adjusted,1961,36,Christchurch,,,,official,,Mike Richardson,FALSE,FALSE,FALSE,FALSE,name:mike richardson|M
+1997,KC01540,Craig Dunnett,M,finished,44,40,22829,adjusted,1974,23,Christchurch,,,,official,,Craig Dunnett,FALSE,FALSE,FALSE,FALSE,name:craig dunnett|M
+1997,KC00343,Guy De Lacy,M,finished,45,41,22860,adjusted,1955,42,Christchurch,,,,official,,Guy De Lacy,FALSE,FALSE,FALSE,FALSE,name:guy de lacy|M
+1997,KC01542,Tim Strang,M,finished,46,42,22909,adjusted,,,Christchurch,,,,official,,Tim Strang,FALSE,FALSE,FALSE,FALSE,name:tim strang|M
+1997,KC00474,Phil Ferris,M,finished,47,43,22916,adjusted,1948,49,Cromwell,,,,official,,Phil Ferris,FALSE,FALSE,FALSE,FALSE,name:phil ferris|M
+1997,KC01442,Wayne Stachurski,M,finished,48,44,22959,adjusted,,,Leeston,,,,official,,Wayne Stachurski,FALSE,FALSE,FALSE,FALSE,name:wayne stachurski|M
+1997,KC01543,Anthony White,M,finished,49,45,23048,adjusted,,,Queenstown,,,,official,,Anthony White,FALSE,FALSE,FALSE,FALSE,name:anthony white|M
+1997,KC01544,Rob Wayne,M,finished,50,46,23154,adjusted,,,Christchurch,,,,official,,Rob Wayne,FALSE,FALSE,FALSE,FALSE,name:rob wayne|M
+1997,KC00670,Herbie Brown,M,finished,51,47,23188,adjusted,,,Invercargill,,,,official,,Herbie Brown,FALSE,FALSE,FALSE,FALSE,name:herbie brown|M
+1997,KC01264,Stephen Dyer,M,finished,51,47,23188,adjusted,,,Otautau,,,,official,,Stephen Dyer,FALSE,FALSE,FALSE,FALSE,name:stephen dyer|M
+1997,KC01545,Albie Jane,M,finished,53,49,23223,adjusted,1952,45,Stratford,,,,official,,Albie Jane,FALSE,FALSE,FALSE,FALSE,name:albie jane|M
+1997,KC01546,Brendan Daly,M,finished,54,50,23305,adjusted,,,Mosgiel,,,,official,,Brendan Daly,FALSE,FALSE,FALSE,FALSE,name:brendan daly|M
+1997,KC00788,Judy Knight,F,finished,55,5,23317,adjusted,,,Christchurch,,,,official,,Judy Knight,FALSE,FALSE,FALSE,FALSE,name:judy knight|F
+1997,KC01465,Grant Bennett,M,finished,56,51,23451,adjusted,1966,31,Timaru,,,,official,,Grant Bennett,FALSE,FALSE,FALSE,FALSE,name:grant bennett|M
+1997,KC00501,Ron Cardno,M,finished,57,52,23612,adjusted,1948,49,Invercargill,,,,official,,Ron Cardno,FALSE,FALSE,FALSE,FALSE,name:ron cardno|M
+1997,KC01547,Denise Higgison,F,finished,58,6,23707,adjusted,,,Queenstown,,,,official,,Denise Higgison,FALSE,FALSE,FALSE,FALSE,name:denise higgison|F
+1997,KC00732,Carol Foote,F,finished,59,7,23773,adjusted,1958,39,Dunedin,,,,official,,Carol Foote,FALSE,FALSE,FALSE,FALSE,name:carol foote|F
+1997,KC01548,Peter Hoskinson,M,finished,60,53,23840,adjusted,,,Australia,,,,official,,Peter Hoskinson,FALSE,FALSE,FALSE,FALSE,name:peter hoskinson|M
+1997,KC00052,Bob Hopkins,M,finished,61,54,23856,adjusted,1942,55,Wyndham,,,,official,,Bob Hopkins,FALSE,FALSE,FALSE,FALSE,name:bob hopkins|M
+1997,KC01428,Stephen Crowther,M,finished,62,55,23891,adjusted,,,Invercargill,,,,official,,Stephen Crowther,FALSE,FALSE,FALSE,FALSE,name:stephen crowther|M
+1997,KC00673,Denis Woods,M,finished,63,56,23916,adjusted,,,Winton,,,,official,,Denis Woods,FALSE,FALSE,FALSE,FALSE,name:denis woods|M
+1997,KC01267,John Archer,M,finished,64,57,23966,adjusted,,,Invercargill,,,,official,,John Archer,FALSE,FALSE,FALSE,FALSE,name:john archer|M
+1997,KC00341,Tony Henry,M,finished,65,58,24080,adjusted,1960,37,Masterton,,,,official,,Tony Henry,FALSE,FALSE,FALSE,FALSE,name:tony henry|M
+1997,KC01347,Richard Crean,M,finished,66,59,24135,adjusted,1962,35,Invercargill,,,,official,,Richard Crean,FALSE,FALSE,FALSE,FALSE,name:richard crean|M
+1997,KC01549,Steve Prosser,M,finished,67,60,24143,adjusted,1962,35,Blenheim,,,,official,,Steve Prosser,FALSE,FALSE,FALSE,FALSE,name:steve prosser|M
+1997,KC01550,David King,M,finished,68,61,24168,adjusted,,,Wellington,,,,official,,David King,FALSE,FALSE,FALSE,FALSE,name:david king|M
+1997,KC01551,John Williams,M,finished,69,62,24179,adjusted,,,Dunedin,,,,official,,John Williams,FALSE,FALSE,FALSE,FALSE,name:john williams|M
+1997,KC01552,Bruce Loving,M,finished,70,63,24187,adjusted,,,New Plymouth,,,,official,,Bruce Loving,FALSE,FALSE,FALSE,FALSE,name:bruce loving|M
+1997,KC01432,Rod Thornton,M,finished,71,64,24192,adjusted,,,Dunedin,,,,official,,Rod Thornton,FALSE,FALSE,FALSE,FALSE,name:rod thornton|M
+1997,KC00494,Ben Winders,M,finished,72,65,24215,adjusted,1966,31,Invercargill,,,,official,,Ben Winders,FALSE,FALSE,FALSE,FALSE,name:ben winders|M
+1997,KC01312,Nevan Trotter,M,finished,73,66,24231,adjusted,,,Dunedin,,,,official,,Nevan Trotter,FALSE,FALSE,FALSE,FALSE,name:nevan trotter|M
+1997,KC00848,Stephen Petty,M,finished,74,67,24258,adjusted,1949,48,Christchurch,,,,official,,Stephen Petty,FALSE,FALSE,FALSE,FALSE,name:stephen petty|M
+1997,KC01412,Mike Baxter,M,finished,75,68,24369,adjusted,1953,44,Christchurch,,,,official,,Mike Baxter,FALSE,FALSE,FALSE,FALSE,name:mike baxter|M
+1997,KC01553,Ian Staples,M,finished,76,69,24379,adjusted,1952,45,Auckland,,,,official,,Ian Staples,FALSE,FALSE,FALSE,FALSE,name:ian staples|M
+1997,KC01554,Julie Wilson,F,finished,77,8,24399,adjusted,,,Dunedin,,,,official,,Julie Wilson,FALSE,FALSE,FALSE,FALSE,name:julie wilson|F
+1997,KC00695,Paul Kelliher,M,finished,77,70,24399,adjusted,1965,32,Pleasant Point,,,,official,,Paul Kelliher,FALSE,FALSE,FALSE,FALSE,name:paul kelliher|M
+1997,KC01555,David Campbell,M,finished,79,71,24513,adjusted,,,Dunedin,,,,official,,David Campbell,FALSE,FALSE,FALSE,FALSE,name:david campbell|M
+1997,KC01556,Matthew Edwards,M,finished,80,72,24625,adjusted,,,Invercargill,,,,official,,Matthew Edwards,FALSE,FALSE,FALSE,FALSE,name:matthew edwards|M
+1997,KC00804,Paul Helm,M,finished,81,73,24690,adjusted,1962,35,Wellington,,,,official,,Paul Helm,FALSE,FALSE,FALSE,FALSE,name:paul helm|M
+1997,KC01557,Travis Hughes,M,finished,82,74,24756,adjusted,,,Queenstown,,,,official,,Travis Hughes,FALSE,FALSE,FALSE,FALSE,name:travis hughes|M
+1997,KC01291,Allan Sutherland,M,finished,83,75,24823,adjusted,,,Dunedin,,,,official,,Allan Sutherland,FALSE,FALSE,FALSE,FALSE,name:allan sutherland|M
+1997,KC01261,Geoff Plunket,M,finished,83,75,24823,adjusted,,,Dunedin,,,,official,,Geoff Plunket,FALSE,FALSE,FALSE,FALSE,name:geoff plunket|M
+1997,KC01558,Vicki Alexander,F,finished,85,9,24849,adjusted,,,Christchurch,,,,official,,Vicki Alexander,FALSE,FALSE,FALSE,FALSE,name:vicki alexander|F
+1997,KC00871,Susan Lazar,F,finished,86,10,24850,adjusted,,,Christchurch,,,,official,,Susan Lazar,FALSE,FALSE,FALSE,FALSE,name:susan lazar|F
+1997,KC01342,Peter Cook,M,finished,87,77,24891,adjusted,1953,44,Christchurch,,,,official,,Peter Cook,FALSE,FALSE,FALSE,FALSE,name:peter cook|M
+1997,KC00364,Selwyn Yeoman,M,finished,88,78,24916,adjusted,1951,46,Mosgiel,,,,official,,Selwyn Yeoman,FALSE,FALSE,FALSE,FALSE,name:selwyn yeoman|M
+1997,KC00829,Chris Daglish,M,finished,89,79,25041,adjusted,,,Wellington,,,,official,,Chris Daglish,FALSE,FALSE,FALSE,FALSE,name:chris daglish|M
+1997,KC00256,Rosalie Thompson,F,finished,89,11,25041,adjusted,1961,36,Queenstown,,,,official,,Rosalie Thompson,FALSE,FALSE,FALSE,FALSE,name:rosalie thompson|F
+1997,KC01455,Graham Sullivan,M,finished,91,80,25044,adjusted,,,Timaru,,,,official,,Graham Sullivan,FALSE,FALSE,FALSE,FALSE,name:graham sullivan|M
+1997,KC00887,Dale Rudman,M,finished,92,81,25052,adjusted,,,New Plymouth,,,,official,,Dale Rudman,FALSE,FALSE,FALSE,FALSE,name:dale rudman|M
+1997,KC01559,Allister Knox,M,finished,93,82,25168,adjusted,,,Mosgiel,,,,official,,Allister Knox,FALSE,FALSE,FALSE,FALSE,name:allister knox|M
+1997,KC01456,Lindsay Anderson,M,finished,94,83,25251,adjusted,,,Timaru,,,,official,,Lindsay Anderson,FALSE,FALSE,FALSE,FALSE,name:lindsay anderson|M
+1997,KC00054,Ian Thorne,M,finished,95,84,25263,adjusted,1949,48,Te Anau,,,,official,,Ian Thorne,FALSE,FALSE,FALSE,FALSE,name:ian thorne|M
+1997,KC01560,Alan Western,M,finished,96,85,25415,adjusted,1951,46,New Plymouth,,,,official,,Alan Western,FALSE,FALSE,FALSE,FALSE,name:alan western|M
+1997,KC00821,Patrick Heslin,M,finished,97,86,25429,adjusted,1954,43,Dunedin,,,,official,,Patrick Heslin,FALSE,FALSE,FALSE,FALSE,name:patrick heslin|M
+1997,KC01561,Ian Baker,M,finished,98,87,25443,adjusted,,,Gore,,,,official,,Ian Baker,FALSE,FALSE,FALSE,FALSE,name:ian baker|M
+1997,KC01562,Ian Longman,M,finished,99,88,25456,adjusted,,,Wallacetown,,,,official,,Ian Longman,FALSE,FALSE,FALSE,FALSE,name:ian longman|M
+1997,KC01563,Jeremy Peters,M,finished,100,89,25531,adjusted,1961,36,Invercargill,,,,official,,Jeremy Peters,FALSE,FALSE,FALSE,FALSE,name:jeremy peters|M
+1997,KC01564,Adrian Camm,M,finished,101,90,25610,adjusted,,,Gore,,,,official,,Adrian Camm,FALSE,FALSE,FALSE,FALSE,name:adrian camm|M
+1997,KC01565,Brigitte Nimmo,F,finished,102,12,25657,adjusted,,,Wellington,,,,official,,Brigitte Nimmo,FALSE,FALSE,FALSE,FALSE,name:brigitte nimmo|F
+1997,KC00499,Trevor McEwan,M,finished,103,91,25767,adjusted,1957,40,Wyndham,,,,official,,Trevor McEwan,FALSE,FALSE,FALSE,FALSE,name:trevor mcewan|M
+1997,KC00822,Phillip Rudman,M,finished,104,92,25818,adjusted,,,New Plymouth,,,,official,,Phillip Rudman,FALSE,FALSE,FALSE,FALSE,name:phillip rudman|M
+1997,KC01451,Peter Davidson,M,finished,105,93,25950,adjusted,1954,43,Christchurch,,,,official,,Peter Davidson,FALSE,FALSE,FALSE,FALSE,name:peter davidson|M
+1997,KC00243,Steven Lyttle,M,finished,106,94,25965,adjusted,1951,46,Greytown,,,,official,,Steven Lyttle,FALSE,FALSE,FALSE,FALSE,name:steven lyttle|M
+1997,KC01566,Robyn Perrin,F,finished,107,13,25999,adjusted,1954,43,Christchurch,,,,official,,Robyn Perrin,FALSE,FALSE,FALSE,FALSE,name:robyn perrin|F
+1997,KC00222,Morris Hall,M,finished,108,95,26011,adjusted,1948,49,Dunedin,,,,official,,Morris Hall,FALSE,FALSE,FALSE,FALSE,name:morris hall|M
+1997,KC00847,Margo Peart,F,finished,109,14,26018,adjusted,,,Palm nth,,,,official,,Margo Peart,FALSE,FALSE,FALSE,FALSE,name:margo peart|F
+1997,KC00542,Martin Jagers,M,finished,110,96,26041,adjusted,1956,41,Christchurch,,,,official,,Martin Jagers,FALSE,FALSE,FALSE,FALSE,name:martin jagers|M
+1997,KC01440,Peter Ford,M,finished,111,97,26054,adjusted,1950,47,Dunedin,,,,official,,Peter Ford,FALSE,FALSE,FALSE,FALSE,name:peter ford|M
+1997,KC01567,Russell Williams,M,finished,112,98,26069,adjusted,,,Invercargill,,,,official,,Russell Williams,FALSE,FALSE,FALSE,FALSE,name:russell williams|M
+1997,KC00710,David Burnett,M,finished,113,99,26080,adjusted,,,Invercargill,,,,official,,David Burnett,FALSE,FALSE,FALSE,FALSE,name:david burnett|M
+1997,KC00667,Mark Sanders,M,finished,114,100,26114,adjusted,,,Christchurch,,,,official,,Mark Sanders,FALSE,FALSE,FALSE,FALSE,name:mark sanders|M
+1997,KC01568,Ron Esplin,M,finished,114,100,26114,adjusted,1945,52,Dunedin,,,,official,,Ron Esplin,FALSE,FALSE,FALSE,FALSE,name:ron esplin|M
+1997,KC01569,Mark Duncan,M,finished,116,102,26129,adjusted,,,Tapanui,,,,official,,Mark Duncan,FALSE,FALSE,FALSE,FALSE,name:mark duncan|M
+1997,KC00691,Wayne Green,M,finished,117,103,26179,adjusted,,,Invercargill,,,,official,,Wayne Green,FALSE,FALSE,FALSE,FALSE,name:wayne green|M
+1997,KC00841,Ian Strachan,M,finished,118,104,26189,adjusted,,,Taranaki,,,,official,,Ian Strachan,FALSE,FALSE,FALSE,FALSE,name:ian strachan|M
+1997,KC00859,Ross Tangney,M,finished,119,105,26215,adjusted,1957,40,Invercargill,,,,official,,Ross Tangney,FALSE,FALSE,FALSE,FALSE,name:ross tangney|M
+1997,KC01570,Graham Jukes,M,finished,120,106,26222,adjusted,,,Wanaka,,,,official,,Graham Jukes,FALSE,FALSE,FALSE,FALSE,name:graham jukes|M
+1997,KC00644,Bruce Robb,M,finished,121,107,26286,adjusted,1952,45,Balclutha,,,,official,,Bruce Robb,FALSE,FALSE,FALSE,FALSE,name:bruce robb|M
+1997,KC01571,David Low,M,finished,122,108,26304,adjusted,,,Dunedin,,,,official,,David Low,FALSE,FALSE,FALSE,FALSE,name:david low|M
+1997,KC01572,Leonie Ryan,F,finished,123,15,26324,adjusted,,,Christchurch,,,,official,,Leonie Ryan,FALSE,FALSE,FALSE,FALSE,name:leonie ryan|F
+1997,KC01298,Jane Alloway,F,finished,124,16,26347,adjusted,,,Christchurch,,,,official,,Jane Alloway,FALSE,FALSE,FALSE,FALSE,name:jane alloway|F
+1997,KC01434,Paul Fowler,M,finished,125,109,26405,adjusted,1960,37,Christchurch,,,,official,,Paul Fowler,FALSE,FALSE,FALSE,FALSE,name:paul fowler|M
+1997,KC00091,David McDiarmid,M,finished,126,110,26410,adjusted,1948,49,Invercargill,,,,official,,David McDiarmid,FALSE,FALSE,FALSE,FALSE,name:david mcdiarmid|M
+1997,KC01300,Carolyn Taylor,F,finished,127,17,26427,adjusted,1960,37,Dunedin,,,,official,,Carolyn Taylor,FALSE,FALSE,FALSE,FALSE,name:carolyn taylor|F
+1997,KC01301,Raymond Currie,M,finished,127,111,26427,adjusted,1955,42,Dunedin,,,,official,,Raymond Currie,FALSE,FALSE,FALSE,FALSE,name:raymond currie|M
+1997,KC01573,Terry Duff,M,finished,129,112,26432,adjusted,1963,34,Christchurch,,,,official,,Terry Duff,FALSE,FALSE,FALSE,FALSE,name:terry duff|M
+1997,KC00260,Mark D Howard,M,finished,130,113,26453,adjusted,1969,28,Dunedin,,,,official,,Mark D Howard,FALSE,FALSE,FALSE,FALSE,name:mark d howard|M
+1997,KC01327,Scot Duffton,M,finished,131,114,26454,adjusted,,,Lyttelton,,,,official,,Scot Duffton,FALSE,FALSE,FALSE,FALSE,name:scot duffton|M
+1997,KC01574,Jenny Cossey,F,finished,132,18,26496,adjusted,,,Wellington,,,,official,,Jenny Cossey,FALSE,FALSE,FALSE,FALSE,name:jenny cossey|F
+1997,KC00568,Gill Rutherford,F,finished,133,19,26504,adjusted,1959,38,Balclutha,,,,official,,Gill Rutherford,FALSE,FALSE,FALSE,FALSE,name:gill rutherford|F
+1997,KC00407,Ken Wylie,M,finished,134,115,26522,adjusted,1950,47,Invercargill,,,,official,,Ken Wylie,FALSE,FALSE,FALSE,FALSE,name:ken wylie|M
+1997,KC01575,Harriette Carr,F,finished,135,20,26566,adjusted,,,Wellington,,,,official,,Harriette Carr,FALSE,FALSE,FALSE,FALSE,name:harriette carr|F
+1997,KC01333,Terry Egerton,M,finished,136,116,26574,adjusted,,,Invercargill,,,,official,,Terry Egerton,FALSE,FALSE,FALSE,FALSE,name:terry egerton|M
+1997,KC01576,Airini Caddick,F,finished,137,21,26633,adjusted,,,Christchurch,,,,official,,Airini Caddick,FALSE,FALSE,FALSE,FALSE,name:airini caddick|F
+1997,KC01577,Jason Woolley,M,finished,138,117,26721,adjusted,,,Wellington,,,,official,,Jason Woolley,FALSE,FALSE,FALSE,FALSE,name:jason woolley|M
+1997,KC01578,Karen Hurley,F,finished,139,22,26748,adjusted,,,Christchurch,,,,official,,Karen Hurley,FALSE,FALSE,FALSE,FALSE,name:karen hurley|F
+1997,KC01464,Craig Clark,M,finished,140,118,26761,adjusted,,,Invercargill,,,,official,,Craig Clark,FALSE,FALSE,FALSE,FALSE,name:craig clark|M
+1997,KC01324,Peter Dilks,M,finished,141,119,26762,adjusted,1950,47,Christchurch,,,,official,,Peter Dilks,FALSE,FALSE,FALSE,FALSE,name:peter dilks|M
+1997,KC01579,Gary Osborne,M,finished,142,120,26773,adjusted,,,Dunedin,,,,official,,Gary Osborne,FALSE,FALSE,FALSE,FALSE,name:gary osborne|M
+1997,KC00869,Marion Rhodes,F,finished,143,23,26807,adjusted,,,Dunedin,,,,official,,Marion Rhodes,FALSE,FALSE,FALSE,FALSE,name:marion rhodes|F
+1997,KC01580,Colin McGillivray,M,finished,144,121,26842,adjusted,1957,40,Alexandra,,,,official,,Colin McGillivray,FALSE,FALSE,FALSE,FALSE,name:colin mcgillivray|M
+1997,KC01581,Trevor Breen,M,finished,145,122,26857,adjusted,,,Alexandra,,,,official,,Trevor Breen,FALSE,FALSE,FALSE,FALSE,name:trevor breen|M
+1997,KC01582,Allan Tulloch,M,finished,146,123,26879,adjusted,,,Christchurch,,,,official,,Allan Tulloch,FALSE,FALSE,FALSE,FALSE,name:allan tulloch|M
+1997,KC01583,Ross Buxton,M,finished,147,124,27019,adjusted,1957,40,Invercargill,,,,official,,Ross Buxton,FALSE,FALSE,FALSE,FALSE,name:ross buxton|M
+1997,KC01584,Pauline Sidon,F,finished,148,24,27162,adjusted,,,Hamner Springs,,,,official,,Pauline Sidon,FALSE,FALSE,FALSE,FALSE,name:pauline sidon|F
+1997,KC01585,Noel Eley,M,finished,149,125,27170,adjusted,1950,47,Dunedin,,,,official,,Noel Eley,FALSE,FALSE,FALSE,FALSE,name:noel eley|M
+1997,KC01586,Alwyn A Eade,F,finished,150,25,27264,adjusted,,,Invercargill,,,,official,,Alwyn A Eade,FALSE,FALSE,FALSE,FALSE,name:alwyn a eade|F
+1997,KC01587,Paul Rogers,M,finished,151,126,27341,adjusted,,,Queenstown,,,,official,,Paul Rogers,FALSE,FALSE,FALSE,FALSE,name:paul rogers|M
+1997,KC01588,Phil Flanagan,M,finished,152,127,27342,adjusted,,,Arrowtown,,,,official,,Phil Flanagan,FALSE,FALSE,FALSE,FALSE,name:phil flanagan|M
+1997,KC01589,Shane Johnstone,M,finished,153,128,27343,adjusted,,,Arrowtown,,,,official,,Shane Johnstone,FALSE,FALSE,FALSE,FALSE,name:shane johnstone|M
+1997,KC01279,Jamie Sinclair,M,finished,154,129,27461,adjusted,1955,42,Dunedin,,,,official,,Jamie Sinclair,FALSE,FALSE,FALSE,FALSE,name:jamie sinclair|M
+1997,KC01344,Phillip Stringer,M,finished,155,130,27509,adjusted,1955,42,Timaru,,,,official,,Phillip Stringer,FALSE,FALSE,FALSE,FALSE,name:phillip stringer|M
+1997,KC00858,Neville Tomlins,M,finished,156,131,27526,adjusted,1961,36,Invercargill,,,,official,,Neville Tomlins,FALSE,FALSE,FALSE,FALSE,name:neville tomlins|M
+1997,KC01590,Tim Oaks,M,finished,157,132,27550,adjusted,,,Dunedin,,,,official,,Tim Oaks,FALSE,FALSE,FALSE,FALSE,name:tim oaks|M
+1997,KC01476,Duncan Helm,M,finished,158,133,27552,adjusted,,,Ranfurly,,,,official,,Duncan Helm,FALSE,FALSE,FALSE,FALSE,name:duncan helm|M
+1997,KC01591,Malcolm Rae,M,finished,159,134,27560,adjusted,1963,34,Invercargill,,,,official,,Malcolm Rae,FALSE,FALSE,FALSE,FALSE,name:malcolm rae|M
+1997,KC01592,Lina Elliott,F,finished,160,26,27593,adjusted,,,Christchurch,,,,official,,Lina Elliott,FALSE,FALSE,FALSE,FALSE,name:lina elliott|F
+1997,KC01593,Kim Forbes,F,finished,161,27,27654,adjusted,,,Nelson,,,,official,,Kim Forbes,FALSE,FALSE,FALSE,FALSE,name:kim forbes|F
+1997,KC00435,Trevor Warr,M,finished,162,135,27659,adjusted,1951,46,Christchurch,,,,official,,Trevor Warr,FALSE,FALSE,FALSE,FALSE,name:trevor warr|M
+1997,KC00610,Pamela Greenslade,F,finished,163,28,27789,adjusted,1945,52,Christchurch,,,,official,,Pamela Greenslade,FALSE,FALSE,FALSE,FALSE,name:pamela greenslade|F
+1997,KC00878,Phillipa Murdoch,F,finished,163,28,27789,adjusted,,,Christchurch,,,,official,,Phillipa Murdoch,FALSE,FALSE,FALSE,FALSE,name:phillipa murdoch|F
+1997,KC00286,Jerry Hoffman,M,finished,165,136,27839,adjusted,1950,47,Invercargill,,,,official,,Jerry Hoffman,FALSE,FALSE,FALSE,FALSE,name:jerry hoffman|M
+1997,KC01594,Simon Wilkinson,M,finished,166,137,27971,adjusted,1958,39,Whangarei,,,,official,,Simon Wilkinson,FALSE,FALSE,FALSE,FALSE,name:simon wilkinson|M
+1997,KC01595,Robyn Skelton,F,finished,167,30,27987,adjusted,,,Rotorua,,,,official,,Robyn Skelton,FALSE,FALSE,FALSE,FALSE,name:robyn skelton|F
+1997,KC00530,Brent Davies,M,finished,168,138,28056,adjusted,1954,43,Christchurch,,,,official,,Brent Davies,FALSE,FALSE,FALSE,FALSE,name:brent davies|M
+1997,KC00373,Glenn Haszard,M,finished,169,139,28064,adjusted,1946,51,Christchurch,,,,official,,Glenn Haszard,FALSE,FALSE,FALSE,FALSE,name:glenn haszard|M
+1997,KC01596,Wendy Farrow,F,finished,170,31,28074,adjusted,,,Christchurch,,,,official,,Wendy Farrow,FALSE,FALSE,FALSE,FALSE,name:wendy farrow|F
+1997,KC01597,Barbara Mowat-Davies,F,finished,171,32,28075,adjusted,,,Christchurch,,,,official,,Barbara Mowat-Davies,FALSE,FALSE,FALSE,FALSE,name:barbara mowat davies|F
+1997,KC01598,Craig Donaldson,M,finished,172,140,28078,adjusted,,,Invercargill,,,,official,,Craig Donaldson,FALSE,FALSE,FALSE,FALSE,name:craig donaldson|M
+1997,KC00756,Jane Pauley,F,finished,173,33,28081,adjusted,,,Cromwell,,,,official,,Jane Pauley,FALSE,FALSE,FALSE,FALSE,name:jane pauley|F
+1997,KC00028,Robert Park,M,finished,174,141,28149,adjusted,1948,49,Mosgiel,,,,official,,Robert Park,FALSE,FALSE,FALSE,FALSE,name:robert park|M
+1997,KC01599,James Holborow,M,finished,175,142,28204,adjusted,1974,23,Dunedin,,,,official,,James Holborow,FALSE,FALSE,FALSE,FALSE,name:james holborow|M
+1997,KC01470,Wade Taylor,M,finished,176,143,28223,adjusted,1969,28,Dunedin,,,,official,,Wade Taylor,FALSE,FALSE,FALSE,FALSE,name:wade taylor|M
+1997,KC00885,Liz Murray,F,finished,177,34,28339,adjusted,1951,46,Twizel,,,,official,,Liz Murray,FALSE,FALSE,FALSE,FALSE,name:liz murray|F
+1997,KC01358,Sue Carr,F,finished,177,34,28339,adjusted,,,Twizel,,,,official,,Sue Carr,FALSE,FALSE,FALSE,FALSE,name:sue carr|F
+1997,KC00531,Neil Cowie,M,finished,179,144,28355,adjusted,1945,52,Invercargill,,,,official,,Neil Cowie,FALSE,FALSE,FALSE,FALSE,name:neil cowie|M
+1997,KC01600,Sally Mae Nicoll,F,finished,180,36,28356,adjusted,1958,39,Waitati,,,,official,,Sally Mae Nicoll,FALSE,FALSE,FALSE,FALSE,name:sally mae nicoll|F
+1997,KC01601,Malcolm Thornton,M,finished,181,145,28451,adjusted,,,Christchurch,,,,official,,Malcolm Thornton,FALSE,FALSE,FALSE,FALSE,name:malcolm thornton|M
+1997,KC00399,Alan Kerr,M,finished,182,146,28502,adjusted,1942,55,Dunedin,,,,official,,Alan Kerr,FALSE,FALSE,FALSE,FALSE,name:alan kerr|M
+1997,KC01602,Ellis Emmett,M,finished,183,147,28513,adjusted,,,Cheviot,,,,official,,Ellis Emmett,FALSE,FALSE,FALSE,FALSE,name:ellis emmett|M
+1997,KC00868,Marie Connor,F,finished,184,37,28552,adjusted,,,Dunedin,,,,official,,Marie Connor,FALSE,FALSE,FALSE,FALSE,name:marie connor|F
+1997,KC01603,Peter McKenzie,M,finished,185,148,28571,adjusted,,,Nelson,,,,official,,Peter McKenzie,FALSE,FALSE,FALSE,FALSE,name:peter mckenzie|M
+1997,KC01491,Graham Allison,M,finished,186,149,28629,adjusted,,,Riverton,,,,official,,Graham Allison,FALSE,FALSE,FALSE,FALSE,name:graham allison|M
+1997,KC01604,Don Hurley,M,finished,187,150,28665,adjusted,,,Christchurch,,,,official,,Don Hurley,FALSE,FALSE,FALSE,FALSE,name:don hurley|M
+1997,KC00862,Richard Fogarty,M,finished,187,150,28665,adjusted,1965,32,Dunedin,,,,official,,Richard Fogarty,FALSE,FALSE,FALSE,FALSE,name:richard fogarty|M
+1997,KC01309,Mark Douglas,M,finished,189,152,28687,adjusted,1950,47,Queenstown,,,,official,,Mark Douglas,FALSE,FALSE,FALSE,FALSE,name:mark douglas|M
+1997,KC01605,James McGruer,M,finished,190,153,28802,adjusted,,,Auckland,,,,official,,James McGruer,FALSE,FALSE,FALSE,FALSE,name:james mcgruer|M
+1997,KC01606,Kathleen Page,F,finished,191,38,28855,adjusted,,,Christchurch,,,,official,,Kathleen Page,FALSE,FALSE,FALSE,FALSE,name:kathleen page|F
+1997,KC00037,Neil Coaley,M,finished,192,154,28954,adjusted,1956,41,Invercargill,,,,official,,Neil Coaley,FALSE,FALSE,FALSE,FALSE,name:neil coaley|M
+1997,KC01436,David Fletcher,M,finished,193,155,29003,adjusted,,,Christchurch,,,,official,,David Fletcher,FALSE,FALSE,FALSE,FALSE,name:david fletcher|M
+1997,KC01340,Michael Phillips,M,finished,194,156,29238,adjusted,,,Dunedin,,,,official,,Michael Phillips,FALSE,FALSE,FALSE,FALSE,name:michael phillips|M
+1997,KC00810,Peter Adamski,M,finished,195,157,29265,adjusted,,,Taranaki,,,,official,,Peter Adamski,FALSE,FALSE,FALSE,FALSE,name:peter adamski|M
+1997,KC00711,Roger Taylor,M,finished,195,157,29265,adjusted,,,Queenstown,,,,official,,Roger Taylor,FALSE,FALSE,FALSE,FALSE,name:roger taylor|M
+1997,KC01607,Miriam Jones,F,finished,197,39,29426,adjusted,1966,31,Wellington,,,,official,,Miriam Jones,FALSE,FALSE,FALSE,FALSE,name:miriam jones|F
+1997,KC00857,Raymond King,M,finished,198,159,29441,adjusted,1953,44,Invercargill,,,,official,,Raymond King,FALSE,FALSE,FALSE,FALSE,name:raymond king|M
+1997,KC01608,Miyako Tsukamoto,M,finished,199,160,29477,adjusted,,,Japan,,,,official,,Miyako Tsukamoto,FALSE,FALSE,FALSE,FALSE,name:miyako tsukamoto|M
+1997,KC01389,Toni Green,F,finished,200,40,29505,adjusted,1972,25,Invercargill,,,,official,,Toni Green,FALSE,FALSE,FALSE,FALSE,name:toni green|F
+1997,KC00077,Bev Thorne,F,finished,201,41,29572,adjusted,1959,38,Te Anau,,,,official,,Bev Thorne,FALSE,FALSE,FALSE,FALSE,name:bev thorne|F
+1997,KC01609,Catharina Tegels,F,finished,202,42,29663,adjusted,,,Christchurch,,,,official,,Catharina Tegels,FALSE,FALSE,FALSE,FALSE,name:catharina tegels|F
+1997,KC01610,Shona Niven,F,finished,203,43,29735,adjusted,,,Greymouth,,,,official,,Shona Niven,FALSE,FALSE,FALSE,FALSE,name:shona niven|F
+1997,KC00593,Mike Nelmes,M,finished,204,161,29891,adjusted,1960,37,Gore,,,,official,,Mike Nelmes,FALSE,FALSE,FALSE,FALSE,name:mike nelmes|M
+1997,KC00311,Victor Sharrock,M,finished,204,161,29891,adjusted,1953,44,Wyndham,,,,official,,Victor Sharrock,FALSE,FALSE,FALSE,FALSE,name:victor sharrock|M
+1997,KC01350,John Wood,M,finished,206,163,29921,adjusted,1956,41,Dunedin,,,,official,,John Wood,FALSE,FALSE,FALSE,FALSE,name:john wood|M
+1997,KC01611,Christopher Johnson,M,finished,207,164,29959,adjusted,,,Christchurch,,,,official,,Christopher Johnson,FALSE,FALSE,FALSE,FALSE,name:christopher johnson|M
+1997,KC01612,Jessica Hurring,F,finished,208,44,30167,adjusted,,,Dunedin,,,,official,,Jessica Hurring,FALSE,FALSE,FALSE,FALSE,name:jessica hurring|F
+1997,KC01613,Keith Frankum,M,finished,208,165,30167,adjusted,,,Hastings,,,,official,,Keith Frankum,FALSE,FALSE,FALSE,FALSE,name:keith frankum|M
+1997,KC01614,Janice Thornton,F,finished,210,45,30185,adjusted,,,Dunedin,,,,official,,Janice Thornton,FALSE,FALSE,FALSE,FALSE,name:janice thornton|F
+1997,KC01382,Shirley Rolston,F,finished,211,46,30284,adjusted,1949,48,Christchurch,,,,official,,Shirley Rolston,FALSE,FALSE,FALSE,FALSE,name:shirley rolston|F
+1997,KC01615,Nick Story,M,finished,212,166,30449,adjusted,,,Invercargill,,,,official,,Nick Story,FALSE,FALSE,FALSE,FALSE,name:nick story|M
+1997,KC01359,Bryan Bloomfield,M,finished,213,167,30482,adjusted,,,Te Anau,,,,official,,Bryan Bloomfield,FALSE,FALSE,FALSE,FALSE,name:bryan bloomfield|M
+1997,KC01616,Trevor Ward,M,finished,214,168,30500,adjusted,1944,53,Dunedin,,,,official,,Trevor Ward,FALSE,FALSE,FALSE,FALSE,name:trevor ward|M
+1997,KC01617,Denise Stewart-Jacks,F,finished,215,47,30507,adjusted,,,Ingelwood,,,,official,,Denise Stewart-Jacks,FALSE,FALSE,FALSE,FALSE,name:denise stewart jacks|F
+1997,KC00421,John R Wilson,M,finished,216,169,30602,adjusted,1948,49,Dunedin,,,,official,,John R Wilson,FALSE,FALSE,FALSE,FALSE,name:john r wilson|M
+1997,KC00733,Robert Scott,M,finished,217,170,30652,adjusted,1965,32,Mangawai Heads,,,,official,,Robert Scott,FALSE,FALSE,FALSE,FALSE,name:robert scott|M
+1997,KC01618,Phillip Scott,M,finished,218,171,30771,adjusted,,,Christchurch,,,,official,,Phillip Scott,FALSE,FALSE,FALSE,FALSE,name:phillip scott|M
+1997,KC01619,Colin Gilbert,M,finished,219,172,30811,adjusted,1973,24,Christchurch,,,,official,,Colin Gilbert,FALSE,FALSE,FALSE,FALSE,name:colin gilbert|M
+1997,KC00189,Mervyn Gilbert,M,finished,219,172,30811,adjusted,1946,51,Ashburton,,,,official,,Mervyn Gilbert,FALSE,FALSE,FALSE,FALSE,name:mervyn gilbert|M
+1997,KC01620,Jim McCormick,M,finished,221,174,30820,adjusted,,,Auckland,,,,official,,Jim McCormick,FALSE,FALSE,FALSE,FALSE,name:jim mccormick|M
+1997,KC00690,Neil Sutherland,M,finished,222,175,30858,adjusted,1955,42,Bluff,,,,official,,Neil Sutherland,FALSE,FALSE,FALSE,FALSE,name:neil sutherland|M
+1997,KC00609,Gerry Ward,M,finished,223,176,30972,adjusted,1960,37,Invercargill,,,,official,,Gerry Ward,FALSE,FALSE,FALSE,FALSE,name:gerry ward|M
+1997,KC01341,Neil Bolton,M,finished,224,177,31013,adjusted,,,Twizel,,,,official,,Neil Bolton,FALSE,FALSE,FALSE,FALSE,name:neil bolton|M
+1997,KC01621,Susan McAllister,F,finished,225,48,31087,adjusted,1961,36,Matarua,,,,official,,Susan McAllister,FALSE,FALSE,FALSE,FALSE,name:susan mcallister|F
+1997,KC01622,Robert Cunningham,M,finished,226,178,31110,adjusted,,,Dunedin,,,,official,,Robert Cunningham,FALSE,FALSE,FALSE,FALSE,name:robert cunningham|M
+1997,KC00906,Susan Wales,F,finished,227,49,31139,adjusted,,,Te Anau,,,,official,,Susan Wales,FALSE,FALSE,FALSE,FALSE,name:susan wales|F
+1997,KC01623,Heather Hore,F,finished,228,50,31172,adjusted,,,Ranfurly,,,,official,,Heather Hore,FALSE,FALSE,FALSE,FALSE,name:heather hore|F
+1997,KC01339,Alan Foote,M,finished,229,179,31196,adjusted,,,Invercargill,,,,official,,Alan Foote,FALSE,FALSE,FALSE,FALSE,name:alan foote|M
+1997,KC01239,Louise Fairfax,F,finished,230,51,31228,adjusted,,,Australia,,,,official,,Louise Fairfax,FALSE,FALSE,FALSE,FALSE,name:louise fairfax|F
+1997,KC00902,Kate Hobsley,F,finished,231,52,31279,adjusted,,,Christchurch,,,,official,,Kate Hobsley,FALSE,FALSE,FALSE,FALSE,name:kate hobsley|F
+1997,KC01624,Carol Hand,F,finished,232,53,31289,adjusted,,,Christchurch,,,,official,,Carol Hand,FALSE,FALSE,FALSE,FALSE,name:carol hand|F
+1997,KC01373,Garry Stanley,M,finished,233,180,31301,adjusted,,,Washdyke,,,,official,,Garry Stanley,FALSE,FALSE,FALSE,FALSE,name:garry stanley|M
+1997,KC00582,David Sutherland,M,finished,234,181,31385,adjusted,1958,39,Invercargill,,,,official,,David Sutherland,FALSE,FALSE,FALSE,FALSE,name:david sutherland|M
+1997,KC01625,Ian Smith,M,finished,235,182,31406,adjusted,,,Queenstown,,,,official,,Ian Smith,FALSE,FALSE,FALSE,FALSE,name:ian smith|M
+1997,KC00892,Dave Murray,M,finished,236,183,31425,adjusted,,,Twizel,,,,official,,Dave Murray,FALSE,FALSE,FALSE,FALSE,name:dave murray|M
+1997,KC01495,Lesley Turner,F,finished,237,54,31495,adjusted,,,Queenstown,,,,official,,Lesley Turner,FALSE,FALSE,FALSE,FALSE,name:lesley turner|F
+1997,KC00590,Lindsay Eunson,M,finished,238,184,31506,adjusted,1961,36,Invercargill,,,,official,,Lindsay Eunson,FALSE,FALSE,FALSE,FALSE,name:lindsay eunson|M
+1997,KC01626,Hiromi Komatsu,M,finished,239,185,31539,adjusted,,,Japan,,,,official,,Hiromi Komatsu,FALSE,FALSE,FALSE,FALSE,name:hiromi komatsu|M
+1997,KC01627,Jason MacDonald,M,finished,240,186,31641,adjusted,,,Christchurch,,,,official,,Jason MacDonald,FALSE,FALSE,FALSE,FALSE,name:jason macdonald|M
+1997,KC01371,Stewart Hill,M,finished,241,187,31700,adjusted,,,Christchurch,,,,official,,Stewart Hill,FALSE,FALSE,FALSE,FALSE,name:stewart hill|M
+1997,KC01628,Ian Buick,M,finished,242,188,31737,adjusted,,,Te Anau,,,,official,,Ian Buick,FALSE,FALSE,FALSE,FALSE,name:ian buick|M
+1997,KC00059,Ray Willett,M,finished,242,188,31737,adjusted,1936,61,Te Anau,,,,official,,Ray Willett,FALSE,FALSE,FALSE,FALSE,name:ray willett|M
+1997,KC01374,Dene MacKenzie,M,finished,244,190,31794,adjusted,,,Dunedin,,,,official,,Dene MacKenzie,FALSE,FALSE,FALSE,FALSE,name:dene mackenzie|M
+1997,KC01629,Patricia Foote,F,finished,245,55,31808,adjusted,1951,46,Invercargill,,,,official,,Patricia Foote,FALSE,FALSE,FALSE,FALSE,name:patricia foote|F
+1997,KC01365,Frank Wells,M,finished,246,191,31848,adjusted,1962,35,Invercargill,,,,official,,Frank Wells,FALSE,FALSE,FALSE,FALSE,name:frank wells|M
+1997,KC01630,Jenny Harris,F,finished,247,56,32048,adjusted,,,Auckland,,,,official,,Jenny Harris,FALSE,FALSE,FALSE,FALSE,name:jenny harris|F
+1997,KC01499,David Collinson,M,finished,248,192,32081,adjusted,1949,48,Invercargill,,,,official,,David Collinson,FALSE,FALSE,FALSE,FALSE,name:david collinson|M
+1997,KC01377,Stephen Gray,M,finished,249,193,32163,adjusted,,,Dunedin,,,,official,,Stephen Gray,FALSE,FALSE,FALSE,FALSE,name:stephen gray|M
+1997,KC01631,Anna Hancock,F,finished,250,57,32187,adjusted,,,Christchurch,,,,official,,Anna Hancock,FALSE,FALSE,FALSE,FALSE,name:anna hancock|F
+1997,KC01632,Anne Dixon,F,finished,250,57,32187,adjusted,1952,45,Christchurch,,,,official,,Anne Dixon,FALSE,FALSE,FALSE,FALSE,name:anne dixon|F
+1997,KC00913,Brett Naylor,M,finished,250,194,32187,adjusted,1957,40,Christchurch,,,,official,,Brett Naylor,FALSE,FALSE,FALSE,FALSE,name:brett naylor|M
+1997,KC00914,Colleen Naylor,F,finished,250,57,32187,adjusted,1958,39,Christchurch,,,,official,,Colleen Naylor,FALSE,FALSE,FALSE,FALSE,name:colleen naylor|F
+1997,KC01633,Helen Kraal,F,finished,250,57,32187,adjusted,1960,37,Christchurch,,,,official,,Helen Kraal,FALSE,FALSE,FALSE,FALSE,name:helen kraal|F
+1997,KC00051,Peter Redpath,M,finished,250,194,32187,adjusted,1959,38,Invercargill,,,,official,,Peter Redpath,FALSE,FALSE,FALSE,FALSE,name:peter redpath|M
+1997,KC00915,Robyn Timings,F,finished,250,57,32187,adjusted,,,Christchurch,,,,official,,Robyn Timings,FALSE,FALSE,FALSE,FALSE,name:robyn timings|F
+1997,KC01634,Sarah Redpath,F,finished,250,57,32187,adjusted,1959,38,Invercargill,,,,official,,Sarah Redpath,FALSE,FALSE,FALSE,FALSE,name:sarah redpath|F
+1997,KC00056,Alan Reid,M,finished,258,196,32190,adjusted,1952,45,Greymouth,,,,official,,Alan Reid,FALSE,FALSE,FALSE,FALSE,name:alan reid|M
+1997,KC00840,Paul Dawson,M,finished,258,196,32190,adjusted,1956,41,Invercargill,,,,official,,Paul Dawson,FALSE,FALSE,FALSE,FALSE,name:paul dawson|M
+1997,KC01366,Stephen Dawson,M,finished,258,196,32190,adjusted,1960,37,Invercargill,,,,official,,Stephen Dawson,FALSE,FALSE,FALSE,FALSE,name:stephen dawson|M
+1997,KC01501,Maree Harris,F,finished,261,63,32272,adjusted,,,Rangiora,,,,official,,Maree Harris,FALSE,FALSE,FALSE,FALSE,name:maree harris|F
+1997,KC01274,Blair Clatworthy,M,finished,262,199,32343,adjusted,1970,27,Dunedin,,,,official,,Blair Clatworthy,FALSE,FALSE,FALSE,FALSE,name:blair clatworthy|M
+1997,KC00296,Ian Dawson,M,finished,263,200,32378,adjusted,1931,66,Invercargill,,,,official,,Ian Dawson,FALSE,FALSE,FALSE,FALSE,name:ian dawson|M
+1997,KC00248,Jim Kerse,M,finished,264,201,32694,adjusted,1948,49,Dunedin,,,,official,,Jim Kerse,FALSE,FALSE,FALSE,FALSE,name:jim kerse|M
+1997,KC01523,Peter Lohmann,M,finished,265,202,32730,adjusted,,,Queenstown,,,,official,,Peter Lohmann,FALSE,FALSE,FALSE,FALSE,name:peter lohmann|M
+1997,KC01635,Trond Johansson,M,finished,265,202,32730,adjusted,,,Queenstown,,,,official,,Trond Johansson,FALSE,FALSE,FALSE,FALSE,name:trond johansson|M
+1997,KC01636,Fiona Crear,F,finished,267,64,32800,adjusted,,,Christchurch,,,,official,,Fiona Crear,FALSE,FALSE,FALSE,FALSE,name:fiona crear|F
+1997,KC01637,Sonja Sparrow,F,finished,268,65,32845,adjusted,,,Queenstown,,,,official,,Sonja Sparrow,FALSE,FALSE,FALSE,FALSE,name:sonja sparrow|F
+1997,KC00080,Alister Wilson,M,finished,269,204,32877,adjusted,1944,53,Invercargill,,,,official,,Alister Wilson,FALSE,FALSE,FALSE,FALSE,name:alister wilson|M
+1997,KC01638,Kerrin Tattersfield,F,finished,270,66,32940,adjusted,1967,30,Invercargill,,,,official,,Kerrin Tattersfield,FALSE,FALSE,FALSE,FALSE,name:kerrin tattersfield|F
+1997,KC01639,Pania Dalley,F,finished,270,66,32940,adjusted,1966,31,Invercargill,,,,official,,Pania Dalley,FALSE,FALSE,FALSE,FALSE,name:pania dalley|F
+1997,KC01512,Pauline Gillan,F,finished,272,68,33170,adjusted,1956,41,Winton,,,,official,,Pauline Gillan,FALSE,FALSE,FALSE,FALSE,name:pauline gillan|F
+1997,KC01354,Mark Fletcher,M,finished,273,205,33292,adjusted,1964,33,Ashburton,,,,official,,Mark Fletcher,FALSE,FALSE,FALSE,FALSE,name:mark fletcher|M
+1997,KC01511,Sandra Wesley,F,finished,274,69,33342,adjusted,,,lake Tekapo,,,,official,,Sandra Wesley,FALSE,FALSE,FALSE,FALSE,name:sandra wesley|F
+1997,KC00119,Kathleen Thompson,F,finished,275,70,33416,adjusted,1946,51,Alexandra,,,,official,,Kathleen Thompson,FALSE,FALSE,FALSE,FALSE,name:kathleen thompson|F
+1997,KC01640,Sarah Lacy-Fisher,F,finished,275,70,33416,adjusted,,,Christchurch,,,,official,,Sarah Lacy-Fisher,FALSE,FALSE,FALSE,FALSE,name:sarah lacy fisher|F
+1997,KC01641,Richard Byrne,M,finished,277,206,33571,adjusted,1952,45,Invercargill,,,,official,,Richard Byrne,FALSE,FALSE,FALSE,FALSE,name:richard byrne|M
+1997,KC01642,John McCartney,M,finished,278,207,33718,adjusted,,,Invercargill,,,,official,,John McCartney,FALSE,FALSE,FALSE,FALSE,name:john mccartney|M
+1997,KC01643,Leo Van Boxtel,M,finished,279,208,33763,adjusted,1957,40,Alexandra,,,,official,,Leo Van Boxtel,FALSE,FALSE,FALSE,FALSE,name:leo van boxtel|M
+1997,KC01644,Peter Kortegast,M,finished,279,208,33763,adjusted,,,Queenstown,,,,official,,Peter Kortegast,FALSE,FALSE,FALSE,FALSE,name:peter kortegast|M
+1997,KC00882,Andrew Callander,M,finished,281,210,33814,adjusted,,,Invercargill,,,,official,,Andrew Callander,FALSE,FALSE,FALSE,FALSE,name:andrew callander|M
+1997,KC01645,Ian Cornelius,M,finished,282,211,33936,adjusted,1940,57,Auckland,,,,official,,Ian Cornelius,FALSE,FALSE,FALSE,FALSE,name:ian cornelius|M
+1997,KC01646,Jane Jackson,F,finished,282,72,33936,adjusted,,,Auckland,,,,official,,Jane Jackson,FALSE,FALSE,FALSE,FALSE,name:jane jackson|F
+1997,KC01647,Belinda Cochrane,F,finished,284,73,34295,adjusted,,,Balclutha,,,,official,,Belinda Cochrane,FALSE,FALSE,FALSE,FALSE,name:belinda cochrane|F
+1997,KC01648,Peter Malthus,M,finished,285,212,34359,adjusted,,,Dunedin,,,,official,,Peter Malthus,FALSE,FALSE,FALSE,FALSE,name:peter malthus|M
+1997,KC01649,Rowana Chapman,F,finished,285,74,34359,adjusted,1961,36,Dunedin,,,,official,,Rowana Chapman,FALSE,FALSE,FALSE,FALSE,name:rowana chapman|F
+1997,KC01650,Bernadette Farnan,F,finished,287,75,34440,adjusted,,,Dunedin,,,,official,,Bernadette Farnan,FALSE,FALSE,FALSE,FALSE,name:bernadette farnan|F
+1997,KC01651,Maureen Archer,F,finished,288,76,34488,adjusted,,,Invercargill,,,,official,,Maureen Archer,FALSE,FALSE,FALSE,FALSE,name:maureen archer|F
+1997,KC01652,Stuart Taylor,M,finished,289,213,34494,adjusted,,,Dunedin,,,,official,,Stuart Taylor,FALSE,FALSE,FALSE,FALSE,name:stuart taylor|M
+1997,KC01653,Avis Healey,M,finished,290,214,34949,adjusted,,,Alexandra,,,,official,,Avis Healey,FALSE,FALSE,FALSE,FALSE,name:avis healey|M
+1997,KC00451,Chris Robertson,M,finished,291,215,34972,adjusted,1951,46,Dunedin,,,,official,,Chris Robertson,FALSE,FALSE,FALSE,FALSE,name:chris robertson|M
+1997,KC00446,David Wallace,M,finished,292,216,35012,adjusted,1945,52,Port Chalmers,,,,official,,David Wallace,FALSE,FALSE,FALSE,FALSE,name:david wallace|M
+1997,KC01654,Lesley Meade,F,finished,293,77,35061,adjusted,1945,52,Dunedin,,,,official,,Lesley Meade,FALSE,FALSE,FALSE,FALSE,name:lesley meade|F
+1997,KC01655,Shirley Ward,F,finished,293,77,35061,adjusted,1946,51,Dunedin,,,,official,,Shirley Ward,FALSE,FALSE,FALSE,FALSE,name:shirley ward|F
+1997,KC01656,Catherine Moran,F,finished,295,79,35211,adjusted,1966,31,Christchurch,,,,official,,Catherine Moran,FALSE,FALSE,FALSE,FALSE,name:catherine moran|F
+1997,KC01657,Pamela Rogers,F,finished,296,80,35250,adjusted,,,Invercargill,,,,official,,Pamela Rogers,FALSE,FALSE,FALSE,FALSE,name:pamela rogers|F
+1997,KC01658,Wendy Byrne,F,finished,297,81,35370,adjusted,1956,41,Invercargill,,,,official,,Wendy Byrne,FALSE,FALSE,FALSE,FALSE,name:wendy byrne|F
+1997,KC01659,Roz Dowland,F,finished,298,82,35906,adjusted,,,Dunedin,,,,official,,Roz Dowland,FALSE,FALSE,FALSE,FALSE,name:roz dowland|F
+1997,KC01520,Theresa Strachan,F,finished,299,83,35970,adjusted,,,Inglewood,,,,official,,Theresa Strachan,FALSE,FALSE,FALSE,FALSE,name:theresa strachan|F
+1997,KC01660,Nuttall,M,finished,300,217,36289,adjusted,,,Queenstown,,,,official,,Nuttall,FALSE,FALSE,FALSE,FALSE,name:nuttall|M
+1997,KC01522,Annette Flewellen,F,finished,301,84,36535,adjusted,1952,45,Te Anau,,,,official,,Annette Flewellen,FALSE,FALSE,FALSE,FALSE,name:annette flewellen|F
+1997,KC00100,Peter Dunne,M,finished,302,218,36879,adjusted,1955,42,Invercargill,,,,official,,Peter Dunne,FALSE,FALSE,FALSE,FALSE,name:peter dunne|M
+1997,KC00134,Valerie Reaby/Read,F,finished,303,85,37569,adjusted,1944,53,Christchurch,,,,official,,Valerie Reaby/Read,FALSE,FALSE,FALSE,FALSE,name:valerie reaby read|F
+1997,KC00772,William Henstock,M,finished,304,219,38200,adjusted,,,Invercargill,,,,official,,William Henstock,FALSE,FALSE,FALSE,FALSE,name:william henstock|M
+1997,KC01661,John Beckham,M,finished,305,220,38575,adjusted,1953,44,Invercargill,,,,official,,John Beckham,FALSE,FALSE,FALSE,FALSE,name:john beckham|M
+1997,KC01662,Carolyn Eddleston,F,finished,306,86,39020,adjusted,,,Christchurch,,,,official,,Carolyn Eddleston,FALSE,FALSE,FALSE,FALSE,name:carolyn eddleston|F
+1997,KC01663,Russell Miller,M,finished,306,221,39020,adjusted,1935,62,Invercargill,,,,official,,Russell Miller,FALSE,FALSE,FALSE,FALSE,name:russell miller|M
 1998,KC00455,Keith Murray,M,finished,1,1,17274,standard,1961,37,Christchurch,,,,official,,Keith Murray,FALSE,FALSE,FALSE,FALSE,name:keith murray|M
 1998,KC01528,Martin Lukes,M,finished,2,2,17691,standard,1971,27,Christchurch,,,,official,,Martin Lukes,FALSE,FALSE,FALSE,FALSE,name:martin lukes|M
 1998,KC00780,Colin Rolfe,M,finished,3,3,17783,standard,1960,38,Wellington,,,,official,,Colin Rolfe,FALSE,FALSE,FALSE,FALSE,name:colin rolfe|M

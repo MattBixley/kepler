@@ -146,40 +146,87 @@ link_exact_names <- function(keys, blocked = character()) {
   list(links = list_rbind(out), group = map_chr(set_names(names(parent)), find))
 }
 
-#' Near-miss names (typos, short forms). Suggestions only.
-suggest_similar_names <- function(keys, group) {
-  k <- keys |>
-    mutate(name_norm = map_chr(names_norm, 1), group = unname(group[identity_key])) |>
-    filter(str_detect(name_norm, " "))
-  map(c("M", "F"), \(s) {
-    d <- filter(k, sex == s) |> mutate(row = row_number())
-    # Compare only names sharing a first or last word; all-pairs is far slower
-    # and only adds names that are misspelt in both parts.
-    share <- function(token) {
-      t <- tibble(token = token(d$name_norm), row = d$row)
-      inner_join(t, t, by = "token", relationship = "many-to-many") |> filter(row.x < row.y)
-    }
-    bind_rows(share(first_token), share(last_token)) |>
-      distinct(i = row.x, j = row.y) |>
-      mutate(
-        sim = 1 - stringdist::stringdist(d$name_norm[i], d$name_norm[j], method = "jw", p = 0.1),
-        same_last = last_token(d$name_norm[i]) == last_token(d$name_norm[j])
-      ) |>
-      filter(sim >= 0.94 | (same_last & sim >= 0.65)) |>
-      filter(d$group[i] != d$group[j], d$name_norm[i] != d$name_norm[j]) |>
-      mutate(nick = first_names_compatible(first_token(d$name_norm[i]), first_token(d$name_norm[j]))) |>
-      filter(sim >= 0.94 | nick) |>
-      mutate(ok = map2_lgl(i, j, \(a, b) clusters_compatible(
-        list(yob = d$yob[[a]], seasons = d$seasons[[a]]), list(yob = d$yob[[b]], seasons = d$seasons[[b]])
-      ))) |>
-      filter(ok) |>
-      transmute(
-        key_a = d$identity_key[i], key_b = d$identity_key[j], similarity = round(sim, 3),
-        same_yob = map2_lgl(i, j, \(a, b) length(intersect(d$yob[[a]], d$yob[[b]])) > 0),
-        same_town = map2_lgl(i, j, \(a, b) length(intersect(d$cities[[a]], d$cities[[b]])) > 0),
-        decision = "review", reason = if_else(nick, "same surname, short form of first name", "similar spelling")
-      )
-  }) |> list_rbind()
+#' One row per person: what is known about them for comparing similar names.
+#' `speed` is their average log time relative to the median for their race and
+#' sex, so different years and courses can be compared.
+summarise_groups <- function(records, group) {
+  records |>
+    filter(!name_unreliable) |>
+    mutate(speed = log(time_s) - median(log(time_s), na.rm = TRUE), .by = c(season, sex)) |>
+    mutate(group = unname(group[identity_key]), town = str_to_lower(city)) |>
+    arrange(season) |>
+    summarise(
+      key = last(identity_key), name_norm = last(map_chr(name_variants_norm, 1)), sex = first(sex),
+      yob = list(unique(na.omit(yob))), seasons = list(unique(season)), cities = list(unique(na.omit(town))),
+      speed = mean(speed, na.rm = TRUE), .by = group
+    ) |>
+    filter(str_detect(name_norm, " ")) |>
+    mutate(first = first_token(name_norm), last = last_token(name_norm), rest = str_remove(name_norm, "^\\S+ "))
+}
+
+#' Towns home to over 3% of runners. Sharing one of these says little.
+find_big_towns <- function(people) {
+  tibble(town = unlist(people$cities)) |> count(town) |> filter(n / sum(n) > 0.03) |> pull(town)
+}
+
+#' Evidence for and against rows i and j of `people` being one person.
+#' `strong` = same birth year or same small town, results within ten years of
+#' each other, and no conflict in birth year, edition or speed.
+compare_people <- function(people, i, j, big_towns) {
+  both <- \(col, f) map2_lgl(people[[col]][i], people[[col]][j], f)
+  tibble(
+    i, j,
+    compatible = map2_lgl(i, j, \(a, b) clusters_compatible(
+      list(yob = people$yob[[a]], seasons = people$seasons[[a]]), list(yob = people$yob[[b]], seasons = people$seasons[[b]])
+    )),
+    same_yob = both("yob", \(a, b) length(intersect(a, b)) > 0),
+    same_town = both("cities", \(a, b) length(intersect(a, b)) > 0),
+    same_small_town = both("cities", \(a, b) length(setdiff(intersect(a, b), big_towns)) > 0),
+    gap = map2_dbl(people$seasons[i], people$seasons[j], season_gap),
+    speed_ok = coalesce(abs(people$speed[i] - people$speed[j]) <= 0.2, TRUE),
+    strong = compatible & (same_yob | same_small_town) & gap <= max_merge_gap & speed_ok
+  )
+}
+
+#' One or two letters different, allowing two only in long names.
+nearly_same <- function(a, b) {
+  shortest <- pmin(str_length(a), str_length(b))
+  edits <- stringdist::stringdist(a, b, method = "osa")
+  (edits == 1 & shortest >= 4) | (edits == 2 & shortest >= 8)
+}
+
+#' Pairs of people whose names are short forms or likely misspellings.
+find_similar_names <- function(people) {
+  p <- people |> mutate(row = row_number()) |> select(row, sex, first, last, rest, name_norm)
+  pairs <- \(by) inner_join(p, p, by = c("sex", by), suffix = c("_a", "_b"), relationship = "many-to-many") |>
+    filter(row_a < row_b, name_norm_a != name_norm_b)
+  bind_rows(
+    pairs("last") |> transmute(i = row_a, j = row_b, reason = case_when(
+      first_a == first_b ~ "same first name and surname, extra name in one",
+      first_names_compatible(first_a, first_b) ~ "same surname, short form of first name",
+      nearly_same(first_a, first_b) ~ "same surname, similar first name"
+    )),
+    pairs("first") |> transmute(i = row_a, j = row_b, reason = if_else(nearly_same(rest_a, rest_b), "same first name, similar surname", NA))
+  ) |>
+    filter(!is.na(reason)) |>
+    distinct(i, j, .keep_all = TRUE)
+}
+
+#' Merge similar names with strong, one-to-one evidence; suggest the rest.
+link_similar_names <- function(records, group, blocked_a = character(), blocked_b = character()) {
+  people <- summarise_groups(records, group)
+  blocked <- pair_key(unname(group[blocked_a]), unname(group[blocked_b]))
+  pairs <- find_similar_names(people)
+  pairs |>
+    left_join(compare_people(people, pairs$i, pairs$j, find_big_towns(people)), by = c("i", "j")) |>
+    filter(compatible, !pair_key(people$group[i], people$group[j]) %in% blocked) |>
+    mutate(uses_i = map_int(i, \(x) sum((i == x | j == x) & strong)), uses_j = map_int(j, \(x) sum((i == x | j == x) & strong))) |>
+    mutate(merge = strong & uses_i == 1 & uses_j == 1) |>
+    transmute(
+      key_a = people$key[i], key_b = people$key[j], same_yob, same_town,
+      decision = if_else(merge, "merged", "review"),
+      reason = str_c(reason, if_else(merge & same_yob, ", same year of birth", ""), if_else(merge & same_town, ", same town", ""))
+    )
 }
 
 #' Link rows with an unreliable first name to a runner with the same surname,

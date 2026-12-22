@@ -108,7 +108,10 @@ group <- apply_manual_merges(exact$group, manual)
 unnamed <- link_by_surname_and_town(records, group, blocked = splits)
 unnamed_merges <- filter(unnamed, decision == "merged")
 group <- join_groups(group, unnamed_merges$key_b, unnamed_merges$key_a)
-similar <- suggest_similar_names(keys, group)
+split_rows <- filter(manual, action == "split")
+similar <- link_similar_names(records, group, split_rows$key_a, split_rows$key_b)
+similar_merges <- filter(similar, decision == "merged")
+group <- join_groups(group, similar_merges$key_a, similar_merges$key_b)
 
 registry_file <- "data/person_registry.csv"
 registry <- if (file.exists(registry_file)) read_csv(registry_file, col_types = "cc") else

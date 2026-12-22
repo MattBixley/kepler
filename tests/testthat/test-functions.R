@@ -40,11 +40,31 @@ test_that("same name merges only without conflicting evidence", {
   expect_false(blocked$group[["a"]] == blocked$group[["b"]])
 })
 
-test_that("short forms are suggested, never merged", {
-  k <- bind_rows(key("a", "Mike Day", 2001), key("b", "Michael Day", 2004), key("c", "Mark Day", 2006))
-  s <- suggest_similar_names(k, link_exact_names(k)$group)
-  expect_equal(nrow(s), 1)
-  expect_setequal(c(s$key_a, s$key_b), c("a", "b"))
+person <- function(id, name, season, yob = NA, city = NA, sex = "M") {
+  tibble(identity_key = id, name_variants_norm = list(normalise_name(name)), sex = sex, season = season,
+    yob = yob, city = city, time_s = 30000, name_unreliable = FALSE)
+}
+
+test_that("similar names merge on birth year or small town, otherwise are suggested", {
+  # Filler runners make Gore a small town and Big a large one.
+  filler <- map(1:100, \(i) person(str_c("f", i), str_c("Zz", strrep("q", i), " ", strrep("x", i)), 2001, city = "Big")) |> list_rbind()
+  decide <- function(...) {
+    d <- bind_rows(..., filler)
+    link_similar_names(d, set_names(d$identity_key))
+  }
+  expect_equal(decide(person("a", "Mike Day", 2001, 1970), person("b", "Michael Day", 2004, 1970))$decision, "merged")
+  expect_equal(decide(person("a", "Mike Day", 2001, city = "Gore"), person("b", "Michael Day", 2004, city = "Gore"))$decision, "merged")
+  expect_equal(decide(person("a", "Mike Day", 2001, city = "Big"), person("b", "Michael Day", 2004, city = "Big"))$decision, "review")
+  expect_equal(decide(person("a", "Mike Day", 2001, 1970), person("b", "Michael Day", 2020, 1970))$decision, "review")
+  expect_equal(nrow(decide(person("a", "Mike Day", 2001, 1970), person("b", "Michael Day", 2004, 1980))), 0)
+  expect_equal(decide(person("a", "Jo McLeod", 2001, 1970), person("b", "Jo McLeaod", 2004, 1970))$decision, "merged")
+  # Same first name with a merely similar-looking surname is not a suggestion.
+  expect_equal(nrow(decide(person("a", "Richard Balm", 2001, 1970), person("b", "Richard Barman", 2004, 1970))), 0)
+})
+
+test_that("a similar name with two strong candidates is not merged", {
+  d <- bind_rows(person("a", "Mike Day", 2001, 1970), person("b", "Michael Day", 2004, 1970), person("c", "Mick Day", 2006, 1970))
+  expect_true(all(link_similar_names(d, set_names(d$identity_key))$decision == "review"))
 })
 
 test_that("person ids stay stable between builds", {

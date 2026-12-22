@@ -1,445 +1,202 @@
-reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,town_b,key_a,key_b,similarity,same_yob,same_town
-"same surname, short form of first name",KC02144,Andy Hoen,1964,2002,queenstown,KC02017,Andy Horne,1964,2003,queenstown,duv:642981,duv:642834,0.958,TRUE,TRUE
-similar spelling,KC00002,Eion Smith,1960,1988 1989 1991,invercargill,KC00329,Elon Smith,1960,1990,invercargill,duv:1540578,duv:1542129,0.94,TRUE,TRUE
-similar spelling,KC00362,Hamlsh McFarlane,1960,1990,invercargill,KC00478,Hamish McFarlane,1960,1991,invercargill,duv:1542160,duv:1542845,0.971,TRUE,TRUE
-"same surname, short form of first name",KC02199,Andrew McLeaod,1959,2002,,KC02343,Andrew McLeod,1959,2003 2004,wanaka,duv:643029,duv:642549,0.986,TRUE,FALSE
-"same surname, short form of first name",KC05843,David Hishon,1971,2018,australia,KC06251,David Ison,1971,2020,,duv:1141878,duv:1392569,0.967,TRUE,FALSE
-"same surname, short form of first name",KC02143,Grant Bennet,1966,2002,,KC01465,Grant Bennett,1966,2006 2012,brisbane/yamanto,duv:642980,duv:368180,0.985,TRUE,FALSE
-"same surname, short form of first name",KC05128,James Stewart,1981,2015 2016 2017,christchurch,KC06334,Jamie Stewart,1981,2020,,duv:752895,duv:1536561,0.945,TRUE,FALSE
-"same surname, short form of first name",KC00043,John Whiteheed,1949,1988,,KC00221,John Whitehead,1949,1989,te anau,duv:1540636,duv:1541302,0.971,TRUE,FALSE
-"same surname, short form of first name",KC02373,Joseph Harrison,1973,2003,wellington,KC05524,Joe Harrison,1973,2017,fairlie,duv:642857,duv:1039893,0.924,TRUE,FALSE
-similar spelling,KC00383,Alistair Murray,1962,1990 1991,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,duv:1542176,name:alastair murray|M,0.945,FALSE,TRUE
-"first name unknown, same surname and town",KC01195,Bath,,1994,invercargill,KC01244,Dave Bath,,1995 1996,invercargill,name:1994_bath|M,name:dave bath|M,,,TRUE
-"first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00521,Peter Bowers,1947,1991,christchurch,name:1994_bowers|M,duv:1542881,,,TRUE
-"first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00864,Leon Bowers,,1993,christchurch,name:1994_bowers|M,name:leon bowers|M,,,TRUE
-"same surname, short form of first name",KC02178,Brad Williamson,1966,2002,christchurch,KC04943,Brad Williams,,2015,christchurch,duv:643016,duv:241271,0.973,FALSE,TRUE
-"same surname, short form of first name",KC00420,Clark Poilitt,1944,1990,lyttelton,KC00741,Clark Pollitt,,1992,lyttelton,duv:1542209,name:clark pollitt|M,0.953,FALSE,TRUE
-"same surname, short form of first name",KC01490,Dan Batchelor,,1996,dunedin,KC05336,Daniel Batchelor,1976,2016,dunedin,name:dan batchelor|M,duv:910816,0.884,FALSE,TRUE
-"same surname, short form of first name",KC00182,Dave Mclean,,1992 1993,dunedin,KC06098,David McLean,1963,2019,dunedin,name:dave mclean|M,duv:348794,0.94,FALSE,TRUE
-"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00296,Ian Dawson,1931,1989 1990 1991,invercargill,name:1994_dawson|M,duv:1541366,,,TRUE
-"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00840,Paul Dawson,,1993 1995 1997 1998,invercargill,name:1994_dawson|M,name:paul dawson|M,,,TRUE
-"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC01366,Stephen Dawson,,1995 1996 1997 1998 1999,invercargill,name:1994_dawson|M,name:stephen dawson|M,,,TRUE
-"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC01876,Jim Dawson,,1999,invercargill,name:1994_dawson|M,name:jim dawson|M,,,TRUE
-"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC00296,Ian Dawson,1931,1989 1990 1991,invercargill,name:1994_dawson|M|2,duv:1541366,,,TRUE
-"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC00840,Paul Dawson,,1993 1995 1997 1998,invercargill,name:1994_dawson|M|2,name:paul dawson|M,,,TRUE
-"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC01366,Stephen Dawson,,1995 1996 1997 1998 1999,invercargill,name:1994_dawson|M|2,name:stephen dawson|M,,,TRUE
-"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC01876,Jim Dawson,,1999,invercargill,name:1994_dawson|M|2,name:jim dawson|M,,,TRUE
-"first name unknown, same surname and town",KC01121,Doak,,1994,invercargill,KC00876,Neil Doak,,1993 1995 1996,invercargill,name:1994_doak|M,name:neil doak|M,,,TRUE
-"first name unknown, same surname and town",KC01121,Doak,,1994,invercargill,KC01308,Anthony Doak,,1995 1996,invercargill,name:1994_doak|M,name:anthony doak|M,,,TRUE
-"same surname, short form of first name",KC00030,Donald White,1953,1988 1990,fairlie,KC01468,Don White,,1996,fairlie,duv:1540616,name:don white|M,0.942,FALSE,TRUE
-"first name unknown, same surname and town",KC01148,Duncan,,1994,dunedin,KC00850,Warwick Duncan,,1993 1998,dunedin,name:1994_duncan|M|2,name:warwick duncan|M,,,TRUE
-"first name unknown, same surname and town",KC01148,Duncan,,1994,dunedin,KC00926,Ian Duncan,,1993,dunedin,name:1994_duncan|M|2,name:ian duncan|M,,,TRUE
-similar spelling,KC00329,Elon Smith,1960,1990,invercargill,KC00002,Eion Smith,,1992,invercargill,duv:1542129,name:eion smith|M,0.94,FALSE,TRUE
-"first name unknown, same surname and town",KC01117,Ford,,1994,dunedin,KC00683,Martin Ford,,1992,dunedin,name:1994_ford|M,name:martin ford|M,,,TRUE
-"first name unknown, same surname and town",KC01117,Ford,,1994,dunedin,KC01440,Peter Ford,,1996 1997 1999,dunedin,name:1994_ford|M,name:peter ford|M,,,TRUE
-"first name unknown, same surname and town",KC01211,Gorza,,1994,gisborne,KC00207,Walter Gorza,1937,1989,gisborne,name:1994_gorza|M,duv:1541294,,,TRUE
-"first name unknown, same surname and town",KC01172,Gray,,1994,dunedin,KC01377,Stephen Gray,,1995 1996 1997 1998,dunedin,name:1994_gray|M,name:stephen gray|M,,,TRUE
-"first name unknown, same surname and town",KC01172,Gray,,1994,dunedin,KC01680,Murray Gray,,1998,dunedin,name:1994_gray|M,name:murray gray|M,,,TRUE
-"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00148,Ross Green,1943,1988 1989 1990 1991,invercargill,name:1994_green|M|2,duv:1540745,,,TRUE
-"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,name:1994_green|M|2,duv:643165,,,TRUE
-"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,name:1994_green|M|2,name:wayne green|M,,,TRUE
-"same surname, short form of first name",KC00343,Guy de Lacey,1955,1990,christchurch,KC01541,Guy De Lacy,,1997,christchurch,duv:791165,name:guy de lacy|M,0.983,FALSE,TRUE
-similar spelling,KC00362,Hamlsh McFarlane,1960,1990,invercargill,KC00478,Hamish McFarlane,,1992 1993,invercargill,duv:1542160,name:hamish mcfarlane|M,0.971,FALSE,TRUE
-"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,name:1994_henstock|M,duv:642657,,,TRUE
-"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00516,Michael Henstock,1968,1991,invercargill,name:1994_henstock|M,duv:1542877,,,TRUE
-"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,name:1994_henstock|M,name:william henstock|M,,,TRUE
-"first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC00658,Jeff Hill,,1992 1999,christchurch,name:1994_hill|M,name:jeff hill|M,,,TRUE
-"first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC01371,Stewart Hill,,1995 1996 1997 1998 1999,christchurch,name:1994_hill|M,name:stewart hill|M,,,TRUE
-similar spelling,KC00054,Ian Thorne,1949,1988 1989 1990 1991 2000 2002,te anau,KC04024,Brian Thorne,,2011,te anau,duv:642993,duv:250255,0.944,FALSE,TRUE
-similar spelling,KC00054,Ian Thorne,,1992 1993 1995 1996 1997 1998 1999,te anau,KC04024,Brian Thorne,,2011,te anau,name:ian thorne|M,duv:250255,0.944,FALSE,TRUE
-"same surname, short form of first name",KC04347,James McIlraith,1973,2012 2014 2015 2016,westport,KC04527,James McIlrath,,2013,westport,duv:368157,duv:480704,0.987,FALSE,TRUE
-"same surname, short form of first name",KC04071,James Thomsom,,2011,wanaka,KC05255,James Thompson,1977,2016 2018,greytown/wanaka,duv:250318,duv:910757,0.956,FALSE,TRUE
-"same surname, short form of first name",KC03364,James Thomson,1984,2008 2009 2010 2012 2013,wanaka,KC04071,James Thomsom,,2011,wanaka,duv:254234,duv:250318,0.969,FALSE,TRUE
-"same surname, short form of first name",KC03196,Jim Langley,,2007,christchurch,KC03316,James Langley,1957,2008,christchurch,duv:641740,duv:33847,0.843,FALSE,TRUE
-"same surname, short form of first name",KC00752,Jim Leckie,,1992 1993,christchurch,KC03376,Jim Lee,,2008,christchurch,name:jim leckie|M,duv:641569,0.94,FALSE,TRUE
-"same surname, short form of first name",KC00036,John Baker,1959,1988 1989 1990 1991,te anau,KC00576,John Barker,,1992,te anau,duv:1540628,name:john barker|M,0.952,FALSE,TRUE
-"same surname, short form of first name",KC00576,John Barker,1971,1991,te anau,KC00036,John Baker,,1992 1993,te anau,duv:1542930,name:john baker|M,0.952,FALSE,TRUE
-"same surname, short form of first name",KC00158,John Brownie,1942,1990,christchurch,KC01404,John Bowen,,1996,christchurch,duv:1542125,name:john bowen|M,0.947,FALSE,TRUE
-"same surname, short form of first name",KC00158,John Brownie,1942,1990,christchurch,KC01404,John Bowen,,2001,christchurch,duv:1542125,duv:643516,0.947,FALSE,TRUE
-"same surname, short form of first name",KC00158,John Brownle,1942,1989,christchurch,KC01404,John Bowen,,1996,christchurch,duv:1541254,name:john bowen|M,0.947,FALSE,TRUE
-"same surname, short form of first name",KC00158,John Brownle,1942,1989,christchurch,KC01404,John Bowen,,2001,christchurch,duv:1541254,duv:643516,0.947,FALSE,TRUE
-"first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC00760,Chris Jones,,1992,christchurch,name:1994_jones|M,name:chris jones|M,,,TRUE
-"first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC01392,Wayne Jones,,1995 1996,christchurch,name:1994_jones|M,name:wayne jones|M|2,,,TRUE
-"same surname, short form of first name",KC02827,Karinne Gillespie,,2005 2006 2008 2009 2011,auckland,KC05364,Karinne Gillies,1980,2016 2019 2020 2021 2022 2023 2024 2025,auckland,duv:250451,duv:910834,0.956,FALSE,TRUE
-"same surname, short form of first name",KC03467,Karinne Gillespie,,2008,auckland,KC05364,Karinne Gillies,1980,2016 2019 2020 2021 2022 2023 2024 2025,auckland,name:karinne gillespie|F|2,duv:910834,0.956,FALSE,TRUE
-similar spelling,KC00696,Kynan Bazley,,1992 1993 1995 1997 1999,christchurch,KC02131,Kyan Bazley,1970,2002,christchurch,name:kynan bazley|M,duv:642972,0.954,FALSE,TRUE
-"same surname, short form of first name",KC00260,Mark D Howard,,1992 1993 1995 1996 1997 1998 1999,dunedin,KC05953,Mark Howard,1960,2019,dunedin,name:mark d howard|M,duv:746386,0.915,FALSE,TRUE
-"first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00308,Anne McDonald,1936,1989 1991,invercargill,name:1994_mcdonald|F,duv:1538226,,,TRUE
-"first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00773,Sharon McDonald,,1992 1993,invercargill,name:1994_mcdonald|F,name:sharon mcdonald|F,,,TRUE
-"same surname, short form of first name",KC03001,Michelle McMillan,,2006 2008,christchurch,KC03153,Michelle McMillam,,2007,christchurch,duv:641535,duv:641694,0.976,FALSE,TRUE
-"same surname, short form of first name",KC02993,Mike Grant,,2006,invercargill,KC03155,Mike Grantham,,2007 2008 2009 2010 2011 2013 2014,invercargill,duv:643459,duv:107963,0.954,FALSE,TRUE
-"same surname, short form of first name",KC02532,Mike Sheridan,1959,2004 2005,wellington,KC03594,Mike Sherwin,,2009,wellington,duv:642323,duv:254409,0.953,FALSE,TRUE
-"same surname, short form of first name",KC00344,Miles de Lacey,1953,1990,dunedin,KC00660,Miles de Lacy,,1992 1995 1996,dunedin,duv:1542142,name:miles de lacy|M,0.986,FALSE,TRUE
-"first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC00515,Symon Mitchell,1958,1991,christchurch,name:1994_mitchell|M|2,duv:1542876,,,TRUE
-"first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC01237,Greg Mitchell,,1995 1996 1997 1998,christchurch,name:1994_mitchell|M|2,name:greg mitchell|M,,,TRUE
-"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00383,Alistair Murray,1962,1990 1991,auckland,name:1994_murray|M,duv:1542176,,,TRUE
-"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,name:1994_murray|M,name:alastair murray|M,,,TRUE
-"same surname, short form of first name",KC03459,Nikki Reid,,2008,invercargill,KC03918,Nicola Reid,,2010 2011 2012 2013 2014,invercargill/perth,duv:641642,duv:250477,0.823,FALSE,TRUE
-"same surname, short form of first name",KC02723,Pete Hughes,,2005,dunedin,KC00006,Peter Hughes,,2016,dunedin,duv:642328,name:peter hughes|M,0.983,FALSE,TRUE
-"same surname, short form of first name",KC01440,Peter Ford,,1996 1997 1999,dunedin,KC03147,Peter Basford,,2007,dunedin,name:peter ford|M,duv:641683,0.954,FALSE,TRUE
-"same surname, short form of first name",KC01440,Peter Ford,1950,2000 2001 2003 2004,dunedin,KC03147,Peter Basford,,2007,dunedin,duv:642537,duv:641683,0.954,FALSE,TRUE
-"same surname, short form of first name",KC00006,Peter Hughes,1959,1988 1989 2014 2015,dunedin,KC02723,Pete Hughes,,2005,dunedin,duv:368250,duv:642328,0.983,FALSE,TRUE
-"same surname, short form of first name",KC00232,Peter MacKinnon,1959,1989 1990 1991 2001,christchurch,KC03451,Peter McKinnon,,2008,christchurch,duv:643578,duv:641633,0.987,FALSE,TRUE
-"same surname, short form of first name",KC00232,Peter MacKinnon,,1992 1998,christchurch,KC03451,Peter McKinnon,,2008,christchurch,name:peter mackinnon|M,duv:641633,0.987,FALSE,TRUE
-"same surname, short form of first name",KC02468,Phillip Everest,1959,2003 2004 2005 2006 2007 2011 2012 2015,ashburton,KC05926,Phil Everest,,2018,ashburton,duv:250423,name:phil everest|M,0.96,FALSE,TRUE
-"same surname, short form of first name",KC01424,Phillip Stedman,,1996 1998,christchurch,KC05592,Phil Stedman,,2017,christchurch,name:phillip stedman|M,duv:1039929,0.96,FALSE,TRUE
-"first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M,name:donald ramsay|M,,,TRUE
-"first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M,name:craig ramsay|M,,,TRUE
-"first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M|2,name:donald ramsay|M,,,TRUE
-"first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M|2,name:craig ramsay|M,,,TRUE
-"first name unknown, same surname and town",KC01170,Rice,,1994,auckland,KC01794,Jed Rice,,1999,auckland,name:1994_rice|M,name:jed rice|M,,,TRUE
-"same surname, short form of first name",KC01873,Richard Balm,,1999,auckland,KC05435,Richard Bayly,,2017,auckland,name:richard balm|M,duv:1039839,0.953,FALSE,TRUE
-similar spelling,KC02408,Robin Rush,1977,2003 2004 2005 2007 2008 2009 2010 2011,christchurch/st andrews timaru/timaru/te anau,KC04290,Rob Rush,,2012,te anau,duv:119826,duv:368106,0.953,FALSE,TRUE
-"same surname, short form of first name",KC03714,Sarah Coglan,,2010,queenstown,KC03950,Sarah Coghlan,,2011,queenstown,duv:167453,duv:250183,0.985,FALSE,TRUE
-"first name unknown, same surname and town",KC00974,Scott,,1994,mangawai heads,KC00733,Robert Scott,,1992 1993 1995 1996 1997 1998 1999,mangawai heads,name:1994_scott|M,name:robert scott|M,,,TRUE
-"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00104,Tom Smith,1940,1988 1989 1990,christchurch,name:1994_smith|M|2,duv:1533527,,,TRUE
-"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00389,Frank Smith,1946,1990,christchurch,name:1994_smith|M|2,duv:1542181,,,TRUE
-"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00558,Mark Smith,1962,1991,christchurch,name:1994_smith|M|2,duv:1542914,,,TRUE
-"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00692,Neil Smith,,1992 1993 1995 1996,christchurch,name:1994_smith|M|2,name:neil smith|M,,,TRUE
-"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00700,Mark Smith,,1992 1993,christchurch,name:1994_smith|M|2,name:mark smith|M,,,TRUE
-"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC01399,Lloyd Smith,,1995,christchurch,name:1994_smith|M|2,name:lloyd smith|M,,,TRUE
-"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00002,Eion Smith,1960,1988 1989 1991,invercargill,name:1994_smith|M|3,duv:1540578,,,TRUE
-"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00329,Elon Smith,1960,1990,invercargill,name:1994_smith|M|3,duv:1542129,,,TRUE
-"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00918,Lindsay Smith,,1993,invercargill,name:1994_smith|M|3,name:lindsay smith|M,,,TRUE
-"first name unknown, same surname and town",KC01220,Toole,,1994,invercargill,KC00614,David Toole,1956,1991,invercargill,name:1994_toole|M,duv:1542958,,,TRUE
-similar spelling,KC02970,Warrick Smith,,2006 2007,auckland,KC03392,Warwick Smith,,2008,auckland,duv:641710,duv:641586,0.964,FALSE,TRUE
-"same surname, short form of first name",KC03458,Aaron Winter,,2008,invercargill,KC03806,Aaron White,,2010,christchurch,duv:641641,duv:254249,0.948,FALSE,FALSE
-"same surname, short form of first name",KC01560,Alan Western,,1997 1998,new plymouth,KC02073,Alan West,1948,2001 2003 2004,ashburton,name:alan western|M,duv:642589,0.95,FALSE,FALSE
-"same surname, short form of first name",KC04802,Alastair Brown,1969,2014,christchurch,KC07601,Alastair Burns,,2025,,duv:640641,duv:2531010,0.943,FALSE,FALSE
-"same surname, short form of first name",KC01489,Alastair McLean,,1996,lyttelton,KC03125,Alastair McLaren,1952,2007,auckland,name:alastair mclean|M,duv:641656,0.974,FALSE,FALSE
-"same surname, short form of first name",KC01489,Alastair McLean,,2006,lyttelton,KC03125,Alastair McLaren,1952,2007,auckland,duv:643478,duv:641656,0.974,FALSE,FALSE
-"same surname, short form of first name",KC00035,Alex Cook,1941,1988,christchurch,KC06611,Alex Boock,,2021 2022,dunedin,duv:1535820,duv:1684240,0.958,FALSE,FALSE
-"same surname, short form of first name",KC00725,Alistair Cocks,,1992,queenstown,KC03483,Alistair Cross,,2009,lower hutt,name:alistair cocks|M,duv:99315,0.943,FALSE,FALSE
-"same name, 17 seasons apart",KC00707,Alistair Cross,,1992,dunedin,KC03483,Alistair Cross,,2009,lower hutt,name:alistair cross|M,duv:99315,,,
-"same surname, short form of first name",KC00167,Alistair Mark,1962,1989,dunedin,KC02111,Alistair Martin,,2001,palmerston north,duv:1541265,duv:643611,0.945,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC01669,Andrea Murray,,1998,christchurch,name:andrea murray|F,name:andrea murray|F|2,,,
-"same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F,duv:642970,,,
-"same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC02316,Andrea Murray,1964,2003,christchurch,name:andrea murray|F,duv:175286,,,
-"same name, but the name belongs to more than one person",KC01669,Andrea Murray,,1998,christchurch,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F|2,duv:642970,,,
-"same name, but the name belongs to more than one person",KC01669,Andrea Murray,,1998,christchurch,KC02316,Andrea Murray,1964,2003,christchurch,name:andrea murray|F|2,duv:175286,,,
-"same name, conflicting year of birth or edition",KC01995,Andrea Murray,1971,2001 2002,invercargill,KC02316,Andrea Murray,1964,2003,christchurch,duv:642970,duv:175286,,,
-"same surname, short form of first name",KC00920,Andrew Bayne,,1993 1995 1996 1998,invercargill,KC02150,Andrew Vane,1972,2002,dunedin,name:andrew bayne|M,duv:642991,0.948,FALSE,FALSE
-"same surname, short form of first name",KC07285,Andrew Curran,,2024,,KC07492,Andrew Curtayne,,2025,,duv:88439,duv:2531060,0.945,FALSE,FALSE
-"same surname, short form of first name",KC03741,Andrew Gilkison,1982,2010,christchurch,KC04258,Andrew Wilson,,2013,invercargill,duv:167475,name:andrew wilson|M,0.945,FALSE,FALSE
-"same surname, short form of first name",KC05753,Andrew Hilliar,1988,2018,australia,KC06994,Andrew Hill,,2023,,duv:1221083,duv:2124757,0.957,FALSE,FALSE
-"same surname, short form of first name",KC02017,Andrew Horne,,2001,queenstown,KC04368,Andrew Roe,,2012,winton,duv:643529,duv:368182,0.947,FALSE,FALSE
-"same surname, short form of first name",KC02562,Andrew Maher,1982,2004,australia,KC03666,Andrew Marr,,2009,dunedin,duv:642554,duv:254472,0.948,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC04260,Andrew Marshall,1967,2012,derbyshire,KC05674,Andrew Marshall,1976,2018,derbyshire,duv:368083,duv:513866,,,
-"same surname, short form of first name",KC01400,Andrew Matheson,,1995,christchurch,KC02358,Andrew Watson,1966,2003,dipton,name:andrew matheson|M,duv:642846,0.945,FALSE,FALSE
-"same surname, short form of first name",KC06090,Andrew McKenzie-Gay,1969,2019,lilyfield,KC07092,Andrew McKenzie,,2023,,duv:362746,duv:2124821,0.958,FALSE,FALSE
-similar spelling,KC02809,Andrew Mitchell,1973,2005,auckland,KC06301,Andre Mitchell,,2020,,duv:642428,duv:1536542,0.987,FALSE,FALSE
-"same surname, short form of first name",KC01691,Andrew Peart,,1998 1999,auckland,KC03368,Andrew Pears,,2008,wreys bush,name:andrew peart|M,duv:641562,0.967,FALSE,FALSE
-"same surname, short form of first name",KC01691,Andrew Peart,,1998 1999,auckland,KC05328,Andrew Pratley,1982,2016 2019,australia/broadway,name:andrew peart|M,duv:683675,0.946,FALSE,FALSE
-"same surname, short form of first name",KC01691,Andrew Peart,1968,2000 2001 2002 2003,auckland,KC03368,Andrew Pears,,2008,wreys bush,duv:642808,duv:641562,0.967,FALSE,FALSE
-"same surname, short form of first name",KC04569,Andrew Prescott,,2013,dunedin,KC07003,Andrew Sprott,1978,2023,,duv:480741,duv:2124764,0.95,FALSE,FALSE
-"same surname, short form of first name",KC04368,Andrew Roe,,2012,winton,KC05003,Andrew Royle,,2015,wellington,duv:368182,duv:752801,0.967,FALSE,FALSE
-"same surname, short form of first name",KC04368,Andrew Roe,,2012,winton,KC07171,Andrew Joel,,2023,,duv:368182,duv:2124871,0.944,FALSE,FALSE
-"same surname, short form of first name",KC02358,Andrew Watson,1966,2003,dipton,KC04204,Andrew Town,,2012,wanaka,duv:642846,duv:368038,0.942,FALSE,FALSE
-"same surname, short form of first name",KC03524,Angela McEwan,,2009 2019 2020,hamilton/christchurch,KC04509,Angela McEwen,,2013,waikato,duv:99360,duv:480690,0.969,FALSE,FALSE
-"same surname, short form of first name",KC06413,Anne Gansebohm,,2020,,KC06876,Anne-Katrin Gansebohm,,2022,,duv:1536610,duv:1835531,0.912,FALSE,FALSE
-"same surname, short form of first name",KC00160,Anthony Burgess,,1992,christchurch,KC02427,Anthony Bus,1964,2003 2004,auckland,name:anthony burgess|M,duv:183768,0.947,FALSE,FALSE
-"same surname, short form of first name",KC02571,Anthony Long,1969,2004 2012 2015,auckland,KC05713,Anthony Longman,,2018,alexandra,duv:368086,duv:1070140,0.96,FALSE,FALSE
-"same surname, short form of first name",KC00886,Barbara Lambeth,,1993,queenstown,KC03017,Barbara Lambert,,2006,alexandra,name:barbara lambeth|F,duv:643473,0.973,FALSE,FALSE
-similar spelling,KC00013,Barry Anderson,1953,1988,mosgiel,KC03827,Garry Anderson,,2010,auckland,duv:1540595,duv:254269,0.952,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC02541,Ben Taylor,1974,2004 2008,christchurch/queenstown,KC07211,Ben Taylor,1984,2024,,duv:107960,duv:1550441,,,
-"same surname, short form of first name",KC00090,Bill Baker,1940,1988,christchurch,KC05733,William Shaw Baker,,2018,rangiora,duv:1539555,duv:1221072,0.744,FALSE,FALSE
-"same surname, short form of first name",KC04804,Brendon Frew,1976,2014 2015 2016,invercargill,KC07548,Brendon Fry,,2025,,duv:640643,duv:2148433,0.948,FALSE,FALSE
-"same name, but the name belongs to more than one person",KC01745,Brian Sheppard,,1998 1999,te anau,KC01954,Brian Sheppard,1949,2000 2002 2003 2004 2007 2008 2012 2013,te anau,name:brian sheppard|M,duv:368222,,,
-"same name, but the name belongs to more than one person",KC01745,Brian Sheppard,,1998 1999,te anau,KC03462,Brian Sheppard,,2008,te anau,name:brian sheppard|M,name:brian sheppard|M|2,,,
-"same name, conflicting year of birth or edition",KC01954,Brian Sheppard,1949,2000 2002 2003 2004 2007 2008 2012 2013,te anau,KC03462,Brian Sheppard,,2008,te anau,duv:368222,name:brian sheppard|M|2,,,
-"same surname, short form of first name",KC01238,Bruce Chisnall,,1995 1997,dunedin,KC04281,Bruce Hall,1971,2012,edinburgh,name:bruce chisnall|M,duv:87889,0.943,FALSE,FALSE
-"same surname, short form of first name",KC03433,Cameron Hall,,2008 2010,te anau/queenstown,KC04814,Cameron Hill,,2014,te puke,duv:254298,duv:640651,0.967,FALSE,FALSE
-"same surname, short form of first name",KC03433,Cameron Hall,,2008 2010,te anau/queenstown,KC07078,Cameron Hollis,,2023,,duv:254298,duv:2124812,0.94,FALSE,FALSE
-"same surname, short form of first name",KC04814,Cameron Hill,,2014,te puke,KC07078,Cameron Hollis,,2023,,duv:640651,duv:2124812,0.955,FALSE,FALSE
-"same surname, short form of first name",KC02780,Caroline Lane,,2005,queenstown,KC03305,Caroline Walden,1975,2008 2009,boulder/colorado,duv:642390,duv:47742,0.943,FALSE,FALSE
-"same surname, short form of first name",KC02780,Caroline Lane,,2005,queenstown,KC07089,Caroline Raynes,1982,2023 2024 2025,,duv:642390,duv:2124819,0.945,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC03327,Charles Cooper,1966,2008 2012 2013 2014,auckland,KC03585,Charles Cooper,1974,2009 2010,auckland,duv:368171,duv:119797,,,
-"same surname, short form of first name",KC01897,Chris Gates,1959,2001,nelson,KC02896,Chris Oates,,2006,bluff,duv:643510,duv:643406,0.964,FALSE,FALSE
-"same name, 15 seasons apart",KC00760,Chris Jones,,1992,christchurch,KC03224,Chris Jones,,2007,wellington,name:chris jones|M,duv:641765,,,
-"same name, conflicting year of birth or edition",KC04566,Chris Martin,1970,2013,tauranga,KC07556,Chris Martin,1982,2025,,duv:480737,duv:2223460,,,
-"same surname, short form of first name",KC02896,Chris Oates,,2006,bluff,KC04813,Chris Yates,1975,2014,sydney,duv:643406,duv:36620,0.964,FALSE,FALSE
-"same surname, short form of first name",KC00761,Christine Bell,,1992,invercargill,KC00883,Christine Nowell,,1993,kurow,name:christine bell|F,name:christine nowell|F,0.948,FALSE,FALSE
-"same surname, short form of first name",KC00883,Christine Nowell,,1993,kurow,KC00761,Christine Bell,1956,2004 2005 2006 2007,invercargill,name:christine nowell|F,duv:641782,0.948,FALSE,FALSE
-"same surname, short form of first name",KC00883,Christine Nowell,,1993,kurow,KC03050,Christine Olsen,,2006,tauranga,name:christine nowell|F,duv:643493,0.94,FALSE,FALSE
-"same surname, short form of first name",KC00883,Christine Nowell,,1993,kurow,KC03527,Christine Rowe,,2009 2010 2011 2012 2013,christchurch,name:christine nowell|F,duv:99365,0.948,FALSE,FALSE
-"same surname, short form of first name",KC04049,Christopher Bell,1983,2011,sydney,KC07117,Christopher Boyle,,2023 2025,,duv:250282,duv:1666050,0.951,FALSE,FALSE
-"same surname, short form of first name",KC01897,Christopher Gates,1959,2000 2002 2003 2004 2005 2011,nelson,KC04343,Christopher Eato,1958,2012 2018,auckland,duv:120782,duv:368152,0.944,FALSE,FALSE
-"same surname, short form of first name",KC01337,Christopher Johnstone,,1995,greytown,KC01611,Christopher Johnson,,1997,christchurch,name:christopher johnstone|M,name:christopher johnson|M,0.981,FALSE,FALSE
-"same surname, short form of first name",KC04967,Claire Corbett,,2015,auckland,KC07165,Claire Scott,1968,2023,,duv:752780,duv:2124868,0.94,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC03431,Clark Todd,,2008,auckland,KC03463,Clark Todd,,2008,auckland,duv:641614,name:clark todd|M|2,,,
-"same surname, short form of first name",KC01790,Daniel Barger,,1999,usa,KC03477,Dan Barger,1965,2009,san jose,name:daniel barger|M,duv:48728,0.876,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC01677,Daniel Wallace,,1998,christchurch,KC04839,Daniel Wallace,1987,2014 2015,christchurch,name:daniel wallace|M,duv:640669,,,
-"same surname, short form of first name",KC01677,Daniel Wallace,,1998,christchurch,KC02321,Daniel Allan,1971,2003,dunedin,name:daniel wallace|M,duv:642818,0.94,FALSE,FALSE
-"same surname, short form of first name",KC06530,Danny Brown,1985,2021,auckland,KC07288,Dan Brown,,2024,,duv:1199136,duv:746117,0.958,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC04266,Darryl Sutton,,2012 2013 2014 2015,dunedin/christchurch,KC04650,Darryl Sutton,,2013,christchurch,duv:368089,duv:480832,,,
-"same surname, short form of first name",KC02805,Dave Cowie,,2005,invercargill,KC05249,Dave Collie,1963,2016,rangiora,duv:642425,duv:167638,0.944,FALSE,FALSE
-"same surname, short form of first name",KC00184,Dave Kennedy,1946,1989,christchurch,KC03384,Dave Kennelly,,2008 2009,invercargill,duv:1485336,duv:254464,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00182,Dave McLean,1953,1989 1991 2004 2006 2007 2009 2011 2013 2017 2018 2023 2024 2025,dunedin,KC01538,Dave Coleman,,1997,christchurch,duv:167522,name:dave coleman|M,0.947,FALSE,FALSE
-"same surname, short form of first name",KC00182,Dave Mclean,,1992 1993,dunedin,KC01538,Dave Coleman,,1997,christchurch,name:dave mclean|M,name:dave coleman|M,0.947,FALSE,FALSE
-"same surname, short form of first name",KC07063,Dave Shadbolt,,2023 2024,,KC07644,David Shadbolt,,2025,,duv:2112479,duv:2531028,0.9,FALSE,FALSE
-"same surname, short form of first name",KC02093,David Allen,1983,2001,manapouri,KC05868,Dave Allen,,2018 2020,te anau,duv:643600,duv:1221151,0.934,FALSE,FALSE
-"same surname, short form of first name",KC05606,David Bond,,2017,blenheim,KC06163,David Brown,,2019,fairlight,duv:924745,duv:1440926,0.944,FALSE,FALSE
-"same name, but the name belongs to more than one person",KC01555,David Campbell,,1997 1998 1999,dunedin,KC01911,David Campbell,1955,2000 2001,dunedin,name:david campbell|M,duv:643135,,,
-"same name, but the name belongs to more than one person",KC01555,David Campbell,,1997 1998 1999,dunedin,KC02476,David Campbell,1948,2003 2004,wellington,name:david campbell|M,duv:642623,,,
-"same name, conflicting year of birth or edition",KC01911,David Campbell,1955,2000 2001,dunedin,KC02476,David Campbell,1948,2003 2004,wellington,duv:643135,duv:642623,,,
-"same surname, short form of first name",KC02751,David Cary,,2005 2006 2007,lumsden,KC05091,David Clark,,2015 2020,hamilton,duv:641712,duv:752867,0.944,FALSE,FALSE
-"same surname, short form of first name",KC02066,David Evans,,2001,dunedin,KC02171,David Kearns,1965,2002,christchurch,duv:643573,duv:643010,0.948,FALSE,FALSE
-"same surname, short form of first name",KC03836,David Gwynne Jones,,2010,dunedin,KC04371,David Jones,,2012,christchurch,duv:254275,duv:368185,0.886,FALSE,FALSE
-"same surname, short form of first name",KC00750,David Hulston,,1992 1993,christchurch,KC01378,David Hudson,,1995,dunedin,name:david hulston|M,name:david hudson|M,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00490,David Kerr,1950,1991,christchurch,KC06121,David Baker,,2019,south yarra,duv:1542855,duv:1062627,0.944,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC01550,David King,,1997 1998,wellington,KC02036,David King,1984,2001 2002,wellington/ashburton,name:david king|M,duv:643003,,,
-"same surname, short form of first name",KC05584,David Lamond,1971,2017,kambah,KC05839,David Salmon,,2018,tauranga,duv:810768,duv:1221130,0.948,FALSE,FALSE
-"same surname, short form of first name",KC00745,David Luoni,,1992 1993,invercargill,KC02585,David Long,1973,2004,auckland,name:david luoni|M,duv:642569,0.944,FALSE,FALSE
-"same surname, short form of first name",KC00706,David Pay,,1992,wellington,KC01706,David Hay,,1998 1999,invercargill,name:david pay|M,name:david hay|M,0.956,FALSE,FALSE
-"same name, 33 seasons apart",KC00524,David Winton,1950,1991,christchurch,KC07381,David Winter,,2024,,duv:1542882,duv:2216370,,,
-"same name, 16 seasons apart",KC00705,Dean Walsh,,1992,dunedin,KC03341,Dean Walsh,,2008,wellington,name:dean walsh|M,duv:641541,,,
-"same name, 23 seasons apart",KC00724,Dick Dutton,,1992 1993 1995,mosgiel,KC05890,Dick Dutton,,2018 2019,dunedin,name:dick dutton|M,duv:1221163,,,
-"same surname, short form of first name",KC03152,Duncan Crozier,,2007,ashburton,KC03731,Duncan Crosbie,,2010,temuka,duv:641691,duv:167468,0.943,FALSE,FALSE
-"same surname, short form of first name",KC03161,Eddie O'Conner,,2007,lower hutt,KC03766,Eddie Oconnor,,2010,wellington,duv:641701,duv:254211,0.969,FALSE,FALSE
-"same surname, short form of first name",KC05093,Elizabeth Goer,1981,2015,hamilton,KC05396,Liz Goer,,2016,auckland,duv:637701,name:liz goer|F,0.711,FALSE,FALSE
-"same surname, short form of first name",KC04776,Emma Johns,1989,2014,dunedin,KC07213,Emma Johnston,,2024,,duv:390507,duv:2317872,0.954,FALSE,FALSE
-similar spelling,KC03549,Emma de Lacey,,2009,christchrch,KC06365,Jemima de Lacey,1990,2020,,duv:254373,duv:1536582,0.956,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC06888,Eugene Joubert,1968,2022,,KC07663,Eugene Joubert,1959,2025,,duv:1126675,duv:1856049,,,
-"same name, conflicting year of birth or edition",KC03455,Gabriella Guy,1979,2008 2010 2011,auckland,KC03464,Gabriella Guy,,2008,auckland,duv:250448,name:gabriella guy|F|2,,,
-"same name, but the name belongs to more than one person",KC03455,Gabriella Guy,1979,2008 2010 2011,auckland,KC03701,Gabriella Guy,,2009,auckland,duv:250448,name:gabriella guy|F,,,
-"same name, but the name belongs to more than one person",KC03464,Gabriella Guy,,2008,auckland,KC03701,Gabriella Guy,,2009,auckland,name:gabriella guy|F|2,name:gabriella guy|F,,,
-"same surname, short form of first name",KC05690,Geoff Winter,,2018,christchurch,KC07621,Geoff White,,2025,,duv:1198464,duv:612016,0.948,FALSE,FALSE
-"same surname, short form of first name",KC00024,Gordon Baker,,1993,queenstown,KC02305,Gordon Walker,1972,2003 2004,auckland,name:gordon baker|M,duv:318824,0.953,FALSE,FALSE
-"same name, but the name belongs to more than one person",KC01861,Graeme Wilson,,1999,queentown,KC01956,Graeme Wilson,1950,2000,queentown,name:graeme wilson|M,duv:643194,,,
-"same name, but the name belongs to more than one person",KC01861,Graeme Wilson,,1999,queentown,KC06592,Graeme Wilson,1982,2021,auckland,name:graeme wilson|M,duv:1730823,,,
-"same name, conflicting year of birth or edition",KC01956,Graeme Wilson,1950,2000,queentown,KC06592,Graeme Wilson,1982,2021,auckland,duv:643194,duv:1730823,,,
-"same surname, short form of first name",KC01861,Graeme Wilson,,1999,queentown,KC07290,Graham Wilson,1976,2024,,name:graeme wilson|M,duv:1028945,0.928,FALSE,FALSE
-"same surname, short form of first name",KC02220,Graham Patterson,1975,2002 2003,wellington,KC04317,Graham Paterson,,2012,manukau,duv:642896,duv:368129,0.987,FALSE,FALSE
-"same surname, short form of first name",KC01465,Grant Bennett,,1996 1997 1998 1999,timaru,KC02143,Grant Bennet,1966,2002,,name:grant bennett|M,duv:642980,0.985,FALSE,FALSE
-"same name, 23 seasons apart",KC00901,Grant Edmondson,,1993 1995,invercargill,KC05873,Grant Edmondson,1971,2018 2020 2022 2023 2024 2025,fairlie,name:grant edmondson|M,duv:1221154,,,
-"same surname, short form of first name",KC02558,Greg Morris,1966,2004 2005 2006,christchurch,KC03826,Greg Norris,,2010 2012 2013 2020,porirua,duv:14775,duv:254268,0.964,FALSE,FALSE
-"same surname, short form of first name",KC03371,Hamish MacDonald,,2008 2012,scotland/aberdeen,KC04072,Hamish McDonald,,2011,timaru,duv:122976,duv:250320,0.954,FALSE,FALSE
-"same surname, short form of first name",KC04072,Hamish McDonald,,2011,timaru,KC03371,Hamish MacDonald,1981,2017,kensington,duv:250320,duv:388921,0.954,FALSE,FALSE
-"same name, 20 seasons apart",KC01431,Hamish Robb,,1996,timaru,KC05282,Hamish Robb,1976,2016,queenstown,name:hamish robb|M,duv:910776,,,
-"same surname, short form of first name",KC01529,Ian Corson,,1997,dunedin,KC07369,Ian Morison,1960,2024,,name:ian corson|M,duv:1684246,0.944,FALSE,FALSE
-"same surname, short form of first name",KC00135,Ian Lake,1957,1988,te anau,KC05993,Ian Clarke,,2019 2024,wellington,duv:1540735,duv:1440839,0.96,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC00191,Ian Robinson,1935,1989,waihi beach,KC05981,Ian Robinson,1971,2019,yeronga,duv:1541281,duv:684490,,,
-similar spelling,KC02597,Ivan Hill,1964,2004,taumarunui,KC05894,Ian Hill,,2018,te anau,duv:642576,duv:1221176,0.967,FALSE,FALSE
-"same surname, short form of first name",KC05510,Jacob Smyth,,2017,edendale,KC07497,Jacob Smith,,2025,,duv:998602,duv:2531062,0.964,FALSE,FALSE
-"same surname, short form of first name",KC01802,James Bell,,1999,havelock north,KC07487,James Brownell,,2025,,name:james bell|M,duv:2530978,0.943,FALSE,FALSE
-"same surname, short form of first name",KC01802,James Bell,1967,2000 2001 2002 2003,havelock north,KC07487,James Brownell,,2025,,duv:642825,duv:2530978,0.943,FALSE,FALSE
-"same surname, short form of first name",KC02935,James Kearns,1981,2006 2019,christchurch,KC04087,James Kean,,2011 2014,wellington,duv:643426,duv:250339,0.967,FALSE,FALSE
-"same surname, short form of first name",KC03316,James Langley,1957,2008,christchurch,KC05034,James Lang,,2015,dunedin,duv:33847,duv:752825,0.954,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC06387,James Rees,1987,2020 2021,wellington,KC06677,James Rees,,2021,auckland,duv:1536596,name:james rees|M|2,,,
-"same surname, short form of first name",KC01839,Jamie Cross,,1999,invercargill,KC03382,Jamie Russ,,2008 2010 2011,auckland/nelson,name:jamie cross|M,duv:250333,0.944,FALSE,FALSE
-"same surname, short form of first name",KC03382,Jamie Russ,,2008 2010 2011,auckland/nelson,KC01839,Jamie Cross,1976,2012 2013 2014 2015 2016,invercargill,duv:250333,duv:368165,0.944,FALSE,FALSE
-"same name, 11 seasons apart",KC03479,Jason Brown,1975,2009,lower hutt,KC06250,Jason Brown,,2020,,duv:99310,duv:1536517,,,
-"same surname, short form of first name",KC05682,Jason Hall,1984,2018,queenstown,KC05982,Jason Hatfull,,2019,auckland,duv:1221051,duv:1271203,0.954,FALSE,FALSE
-"same surname, short form of first name",KC06935,Jeff van der Sande Lacoste,1987,2023,,KC07462,Jeff Vandersandelacoste,,2025,,duv:1850262,duv:2530973,0.977,FALSE,FALSE
-"same surname, short form of first name",KC01841,John Adam,,1999,mosgiel,KC02746,John Adams,,2005,gore,name:john adam|M,duv:642355,0.98,FALSE,FALSE
-similar spelling,KC03399,John Harding,,2008,palmerston north,KC05703,Josh Harding,1985,2018,auckland,duv:119838,duv:1028494,0.956,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC00023,John Hasson,1953,1988,christchurch,KC00537,John Hasson,1963,1991,christchurch,duv:1540607,duv:1542894,,,
-"same surname, short form of first name",KC00394,John Kirk-Anderson,1964,1990 1991 2001 2002 2003,christchurch,KC03910,John Anderson,,2010 2011,invercargill,duv:642920,duv:250461,0.906,FALSE,FALSE
-"same surname, short form of first name",KC00394,John Kirk-Anderson,,1992 1993,christchurch,KC03910,John Anderson,,2010 2011,invercargill,name:john kirk anderson|M,duv:250461,0.906,FALSE,FALSE
-"same surname, short form of first name",KC04698,John Whiteford,1979,2014 2015 2017 2018,christchurch,KC05862,John White,,2020,,duv:508686,name:john white|M,0.943,FALSE,FALSE
-"same surname, short form of first name",KC00221,John Whitehead,1949,1989,te anau,KC05862,John White,,2020,,duv:1541302,name:john white|M,0.943,FALSE,FALSE
-"same surname, short form of first name",KC00043,John Whiteheed,1949,1988,,KC05862,John White,,2020,,duv:1540636,name:john white|M,0.943,FALSE,FALSE
-similar spelling,KC01551,John Williams,,1997 1999,dunedin,KC04230,Jono Williams,1976,2012,wellington,name:john williams|M,duv:183738,0.959,FALSE,FALSE
-"same surname, short form of first name",KC01350,John Wood,,1995 1996 1997,dunedin,KC03586,John Merwood,,2009 2010 2012 2013,auckland,name:john wood|M,duv:119796,0.95,FALSE,FALSE
-"same surname, short form of first name",KC01350,John Wood,1956,2001,dunedin,KC03586,John Merwood,,2009 2010 2012 2013,auckland,duv:643610,duv:119796,0.95,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC03328,Jon II Merwood,,2008 2012,auckland,KC03586,John Merwood,,2009 2010 2012 2013,auckland,duv:368225,duv:119796,,,
-"same surname, short form of first name",KC03186,Jon Scott,,2007,oamaru,KC05030,Jonathan Scott,1978,2015 2016 2017,auckland,duv:641723,duv:752822,0.852,FALSE,FALSE
-"same surname, short form of first name",KC03186,Jon Scott,,2007,oamaru,KC05030,Jonathan Scott,1979,2019,christchurch,duv:641723,duv:1113704,0.852,FALSE,FALSE
-"same surname, short form of first name",KC04945,Jonathan Allan,,2015,nsw,KC05314,Jonathan McLachlan,1984,2016,auckland,duv:752771,duv:910798,0.941,FALSE,FALSE
-"same surname, short form of first name",KC04841,Julia Cree,,2014 2015,auckland,KC07123,Julia Mercer,,2023 2024 2025,,duv:640671,duv:2124840,0.947,FALSE,FALSE
-"same surname, short form of first name",KC02407,Julian Real,1971,2003 2005,dunedin,KC06941,Julian Read,,2023 2024,,duv:642436,duv:2124729,0.964,FALSE,FALSE
-"same surname, short form of first name",KC00146,Karen Ryan,,1993 1995,christchurch,KC05245,Karen Rowan,1966,2016,wellington,name:karen ryan|F,duv:910750,0.944,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC03465,Karen Willcox,,2008,auckland,KC03466,Karen Willcox,,2008,auckland,name:karen willcox|F,name:karen willcox|F|2,,,
-"same name, conflicting year of birth or edition",KC02827,Karinne Gillespie,,2005 2006 2008 2009 2011,auckland,KC03467,Karinne Gillespie,,2008,auckland,duv:250451,name:karinne gillespie|F|2,,,
-"same surname, short form of first name",KC01606,Kathleen Page,,1997 1998,christchurch,KC03743,Kathleen Egan,1972,2010,seattle,name:kathleen page|F,duv:104610,0.953,FALSE,FALSE
-"same surname, short form of first name",KC01606,Kathleen Page,,2001,christchurch,KC03743,Kathleen Egan,1972,2010,seattle,duv:643579,duv:104610,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00626,Kathleen Palmer,1963,1991,queenstown,KC01606,Kathleen Page,,1997 1998,christchurch,duv:1542970,name:kathleen page|F,0.945,FALSE,FALSE
-"same surname, short form of first name",KC00626,Kathleen Palmer,1963,1991,queenstown,KC01606,Kathleen Page,,2001,christchurch,duv:1542970,duv:643579,0.945,FALSE,FALSE
-"same surname, short form of first name",KC05135,Kathryn Patten,1968,2015,auckland,KC05845,Kathryn Page,,2018,ashburton,duv:752901,duv:1221135,0.94,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC06870,Kelly Randall,1978,2022,,KC07326,Kelly Randall,1972,2024,,duv:1101220,duv:2145875,,,
-"same surname, short form of first name",KC03497,Kenji Maruta,,2009,nelson,KC04731,Kenji Kitamura,1967,2014,settsu-shi osaka,duv:99333,duv:434645,0.946,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC00141,Kenneth Pearce,1950,1988,otautau,KC00279,Kenneth Pearce,1953,1989,otautau,duv:1540741,duv:1541352,,,
-"same surname, short form of first name",KC02833,Kenton Winckles,,2005 2007,te anau,KC02982,Kenton Winkles,,2006,,duv:641693,duv:643451,0.987,FALSE,FALSE
-"same surname, short form of first name",KC01380,Kevin Loe,,1995,taupo,KC03020,Kevin Foyle,1963,2006 2008 2009 2010 2012 2013,christchurch,name:kevin loe|M,duv:254271,0.941,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC04738,Kim Hughes,1972,2014,auckland,KC07015,Kim Hughes,1982,2023,,duv:423280,duv:820711,,,
-"same surname, short form of first name",KC01495,Lesley Turner,,1996 1997 1999,queenstown,KC02753,Lesley Turner Hall,1972,2005 2006,auckland,name:lesley turner|F,duv:368228,0.944,FALSE,FALSE
-"same surname, short form of first name",KC02650,Lisa Williams,1966,2004,tauranga,KC03659,Lisa Willems,,2009,christchurch,duv:642618,duv:254460,0.953,FALSE,FALSE
-"same surname, short form of first name",KC01988,Liz Thomas,1961,2000,christchurch,KC07547,Lizzie Thomas,,2025,,duv:643225,duv:2530993,0.946,FALSE,FALSE
-"same surname, short form of first name",KC01591,Malcolm Rae,,1997 1998 1999,invercargill,KC03093,Malcolm Bradley,1964,2007,sydney,name:malcolm rae|M,duv:167531,0.947,FALSE,FALSE
-"same surname, short form of first name",KC01591,Malcolm Rae,1963,2004,invercargill,KC03093,Malcolm Bradley,1964,2007,sydney,duv:642644,duv:167531,0.947,FALSE,FALSE
-"same name, 22 seasons apart",KC02269,Mark Allen,1961,2002,murchison,KC07222,Mark Allen,,2024,,duv:643084,duv:2274225,,,
-"same surname, short form of first name",KC03828,Mark Burton,,2010,auckland,KC06844,Mark Churton,,2022,,duv:254270,duv:1835517,0.948,FALSE,FALSE
-"same surname, short form of first name",KC03802,Mark Connell,,2010 2014,tauranga/waihi beach,KC07322,Mark Cornell,1965,2024,,duv:254244,duv:2124910,0.967,FALSE,FALSE
-"same surname, short form of first name",KC03802,Mark Connell,,2010 2014,tauranga/waihi beach,KC07555,Mark O'Neill,1981,2025,,duv:254244,duv:2099339,0.948,FALSE,FALSE
-"same surname, short form of first name",KC01569,Mark Duncan,,1997,tapanui,KC06705,Mark Dunn,,2022,,name:mark duncan|M,duv:1706675,0.964,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC05227,Mark Gray,1976,2016,gore,KC05481,Mark Gray,1961,2017,gore,duv:910730,duv:57279,,,
-"same name, 14 seasons apart",KC00645,Mark Green,,1992 1993 1995 1997 1998 1999,te anau,KC04436,Mark Green,1973,2013 2014 2015,invercargill/sydney,name:mark green|M,duv:388920,,,
-"same surname, short form of first name",KC02611,Mark Horgan,1978,2004 2005,winton,KC04656,Mark Regan,,2013,christchurch,duv:642454,duv:480812,0.944,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC00260,Mark Howard,1969,1989 1990 1991 2000 2001 2003 2004,dunedin/mosgiel,KC05953,Mark Howard,1960,2019,dunedin,duv:642538,duv:746386,,,
-"same surname, short form of first name",KC04482,Mark O'Reilly,,2013,christchurch,KC07555,Mark O'Neill,1981,2025,,duv:480672,duv:2099339,0.948,FALSE,FALSE
-"same surname, short form of first name",KC04656,Mark Regan,,2013,christchurch,KC05823,Mark Morgan,1969,2018,upper hutt,duv:480812,duv:1028524,0.944,FALSE,FALSE
-"same surname, short form of first name",KC00667,Mark Sanders,,1992 1993 1997,christchurch,KC04820,Mark Saunders,,2014,ashburton,name:mark sanders|M,duv:640654,0.985,FALSE,FALSE
-"same name, but the name belongs to more than one person",KC00558,Mark Smith,1962,1991,christchurch,KC00700,Mark Smith,,1992 1993,christchurch,duv:1542914,name:mark smith|M,,,
-"same name, conflicting year of birth or edition",KC00558,Mark Smith,1962,1991,christchurch,KC04460,Mark Smith,1975,2013,auckland,duv:1542914,duv:480656,,,
-"same name, but the name belongs to more than one person",KC00558,Mark Smith,1962,1991,christchurch,KC04798,Mark Smith,,2014,alexandra,duv:1542914,duv:640638,,,
-"same name, but the name belongs to more than one person",KC00700,Mark Smith,,1992 1993,christchurch,KC04460,Mark Smith,1975,2013,auckland,name:mark smith|M,duv:480656,,,
-"same name, but the name belongs to more than one person",KC00700,Mark Smith,,1992 1993,christchurch,KC04798,Mark Smith,,2014,alexandra,name:mark smith|M,duv:640638,,,
-"same name, but the name belongs to more than one person",KC04460,Mark Smith,1975,2013,auckland,KC04798,Mark Smith,,2014,alexandra,duv:480656,duv:640638,,,
-"same surname, short form of first name",KC00565,Mark Winder,1953,1991,christchurch,KC02921,Mark Winter,,2006 2008,wellington,duv:1542920,duv:95372,0.964,FALSE,FALSE
-"same surname, short form of first name",KC00766,Mary Kirk-Anderson,,1992 1993,christchurch,KC03066,Mary Anderson,,2006 2007,greymouth,name:mary kirk anderson|F,duv:641752,0.906,FALSE,FALSE
-"same surname, short form of first name",KC00766,Mary Kirk-Anderson,,2001 2014 2018,christchurch,KC03066,Mary Anderson,,2006 2007,greymouth,duv:640727,duv:641752,0.906,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC05946,Mathew Williams,1975,2019,wellington,KC06222,Mathew Williams,1970,2020 2022 2024,,duv:910195,duv:1536500,,,
-"same surname, short form of first name",KC05695,Matt Bailey,1976,2018,auckland,KC07251,Matt Ley,,2024,,duv:507599,duv:2317895,0.945,FALSE,FALSE
-"same name, 12 seasons apart",KC02924,Matt Sumpter,,2006 2008,auckland/aucklans,KC06448,Matt Sumpter,,2020,,duv:107922,name:matt sumpter|M,,,
-"same surname, short form of first name",KC03611,Matthew Hall,1978,2009,queenstown,KC06485,Matthew Raill,,2021,auckland,duv:254423,duv:1730757,0.953,FALSE,FALSE
-"same surname, short form of first name",KC03730,Matthew Randall,,2010 2020,invercargill,KC06485,Matthew Raill,,2021,auckland,duv:167467,duv:1730757,0.945,FALSE,FALSE
-"same surname, short form of first name",KC02149,Matthew Turei,1974,2002,mt maunganui,KC03044,Matthew Reid,,2006 2020 2021 2022,invercargill/ashburton,duv:642989,duv:643488,0.953,FALSE,FALSE
-"same surname, short form of first name",KC02149,Matthew Turei,1974,2002,mt maunganui,KC03044,Matthew Reid,,2013,burnham,duv:642989,name:matthew reid|M,0.953,FALSE,FALSE
-"same surname, short form of first name",KC02253,Michael Baker,1977,2002,nelson,KC03721,Michael Walker,,2010,auckland,duv:643073,duv:167457,0.956,FALSE,FALSE
-"same surname, short form of first name",KC05056,Michael Bower,1967,2015,sydney,KC05651,Michael Brown,1968,2017,christchurch,duv:218875,duv:883911,0.944,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC05116,Michael Brown,1979,2015,christchurch,KC05651,Michael Brown,1968,2017,christchurch,duv:637786,duv:883911,,,
-"same name, conflicting year of birth or edition",KC03432,Michael Caird,,2008,auckland,KC03468,Michael Caird,,2008,auckland,duv:641615,name:michael caird|M|2,,,
-"same surname, short form of first name",KC00712,Michael Clement,,1992,christchurch,KC07254,Michael Lee,1966,2024,,name:michael clement|M,duv:1127499,0.947,FALSE,FALSE
-"same surname, short form of first name",KC02000,Michael Coombe,1973,2001,auckland,KC04807,Michael Boomer,,2014 2015,christchurch,duv:643513,duv:640646,0.948,FALSE,FALSE
-"same surname, short form of first name",KC02984,Michael Davies,1968,2006,queenstown,KC05495,Michael Imes,,2017,denver,duv:188709,duv:1039874,0.94,FALSE,FALSE
-"same surname, short form of first name",KC04073,Michael Hardie,1983,2011 2012 2015 2016 2017,sydney/new south wales/north rocks,KC06127,Michael Hyde,,2019 2023 2025,christchurch,duv:250321,duv:1440902,0.94,FALSE,FALSE
-"same surname, short form of first name",KC03295,Michael Harte,,2008,nelson,KC04073,Michael Hardie,1983,2011 2012 2015 2016 2017,sydney/new south wales/north rocks,duv:107956,duv:250321,0.956,FALSE,FALSE
-"same surname, short form of first name",KC03774,Michael James,1972,2010,melbourne,KC05495,Michael Imes,,2017,denver,duv:254220,duv:1039874,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00910,Michael Kelly,,1993,dunedin,KC05103,Michael O'Reilly,,2015,invercargill,name:michael kelly|M,duv:752875,0.945,FALSE,FALSE
-"same surname, short form of first name",KC02824,Michael Kerr,1965,2005,,KC03721,Michael Walker,,2010,auckland,duv:36604,duv:167457,0.94,FALSE,FALSE
-"same surname, short form of first name",KC03969,Michael Lees,,2011,australia,KC06307,Michael Geddes,1992,2020,,duv:120783,duv:1536545,0.94,FALSE,FALSE
-"same surname, short form of first name",KC03969,Michael Lees,,2011,australia,KC07254,Michael Lee,1966,2024,,duv:120783,duv:1127499,0.983,FALSE,FALSE
-"same surname, short form of first name",KC02383,Michael Moodie,,2003,hamilton,KC07058,Michael Wood,,2023,,duv:642863,duv:1853707,0.94,FALSE,FALSE
-"same surname, short form of first name",KC04339,Michael Stuart,1981,2012,christchurch,KC06528,Michael Stewart,,2021,leeston,duv:271409,duv:1730789,0.959,FALSE,FALSE
-"same surname, short form of first name",KC03721,Michael Walker,,2010,auckland,KC05482,Mike Walker,,2017,arrowtown,duv:167457,duv:1039868,0.833,FALSE,FALSE
-"same surname, short form of first name",KC01487,Michelle Collie,,1996,dunedin,KC06290,Michelle Rolley,,2020,,name:michelle collie|F,duv:1536536,0.947,FALSE,FALSE
-"same surname, short form of first name",KC04591,Michelle Walton,1967,2013,porirua,KC04825,Michelle Watt,,2014 2015,queenstown/arrowtown,duv:423364,duv:640657,0.945,FALSE,FALSE
-"same surname, short form of first name",KC02304,Mike Causer,1972,2003,christchurch,KC06514,Mike Casey,,2021 2022 2024,cromwell,duv:642807,duv:400097,0.944,FALSE,FALSE
-"same surname, short form of first name",KC02901,Mike Heron,,2006,lower hutt,KC04218,Mike Heydon,1978,2012 2020,wellington,duv:643408,duv:368047,0.944,FALSE,FALSE
-"same surname, short form of first name",KC05120,Mike Jones,,2015,north shore city,KC06937,Michael Jones,1989,2023,,duv:746456,duv:786640,0.891,FALSE,FALSE
-"same surname, short form of first name",KC00336,Mike Marfell-Jones,1947,1990,upper hutt,KC05120,Mike Jones,,2015,north shore city,duv:1542137,duv:746456,0.871,FALSE,FALSE
-"same surname, short form of first name",KC01750,Mike Mead,,1998 1999,dunedin,KC02385,Mike Eady,1964,2003,auckland,name:mike mead|M,duv:642865,0.956,FALSE,FALSE
-"same surname, short form of first name",KC00792,Mike Reid,,1993,dunedin,KC02254,Mike Reed,1969,2002,te anau,name:mike reid|M,duv:643074,0.956,FALSE,FALSE
-"same surname, short form of first name",KC03345,Mike White,,2008,wellington,KC06449,Michael White,,2020,,duv:641543,name:michael white|M,0.832,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC03329,Murray Coates,,2008,christchurch,KC03445,Murray Coates,,2008,christchurch,name:murray coates|M,duv:641630,,,
-"same surname, short form of first name",KC00675,Murray Watson,,1992,christchurch,KC03729,Murray Alston,,2010,auckland,name:murray watson|M,duv:167466,0.953,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC05083,Naoki Matsumura,1979,2015 2016 2018 2019 2021 2022 2024 2025,queenstown,KC05580,Naoki Matsumura,1969,2017,queenstown,duv:752862,duv:309577,,,
-"same name, conflicting year of birth or edition",KC03443,Natalie Hogg,,2008,auckland,KC03469,Natalie Hogg,,2008,wellington,duv:641627,name:natalie hogg|F|2,,,
-"same surname, short form of first name",KC03913,Nathan Mawkes,,2010,auckland,KC04457,Nathan Fawkes,1983,2013,rockingham,duv:254340,duv:21763,0.969,FALSE,FALSE
-"same surname, short form of first name",KC01277,Neil Brown,,1995,queenstown,KC00785,Neil Burrow,1962,2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2022 2023 2024 2025,dunedin,name:neil brown|M,duv:99343,0.944,FALSE,FALSE
-"same surname, short form of first name",KC01705,Nicholas Cowie,,1998,oamaru,KC02424,Nicholas Bowe,1974,2003,invercargill,name:nicholas cowie|M,duv:642900,0.956,FALSE,FALSE
-"same surname, short form of first name",KC06461,Nicholas Cox,1989,2021,porirua,KC07612,Nicholas Choat,,2025,,duv:1328589,duv:2531017,0.94,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC01746,Nicholas Humphries,,1998 2017,christchurch/te anau,KC05318,Nicholas Humphries,1997,2016 2023 2025,te anau,name:nicholas humphries|M,duv:910802,,,
-"same surname, short form of first name",KC00097,Nicholas Speight,1966,1988,dunedin,KC06805,Nicholas (Nik) Leigh,,2022,,duv:1540707,duv:1835490,0.948,FALSE,FALSE
-"same surname, short form of first name",KC01234,Nick Boyes,,1995 1997,christchurch,KC06383,Nick Boyens,,2020 2021,queenstown,name:nick boyes|M,duv:1536593,0.982,FALSE,FALSE
-"same surname, short form of first name",KC01234,Nick Boyes,1976,2003 2005,christchurch,KC06383,Nick Boyens,,2020 2021,queenstown,duv:642315,duv:1536593,0.982,FALSE,FALSE
-"same surname, short form of first name",KC05581,Nick Foley,,2017,bristol,KC06287,Nick Rolley,1973,2020,,duv:1039924,duv:1026162,0.944,FALSE,FALSE
-"same surname, short form of first name",KC05543,Nick Pett,,2017,auckland,KC06816,Nick Punnett,2000,2022,,duv:1039903,duv:1666051,0.95,FALSE,FALSE
-"same surname, short form of first name",KC01394,Nigel Hurley,,1995,invercargill,KC05998,Nigel Riley,1959,2019 2020 2021,wellington,name:nigel hurley|M,duv:1121658,0.948,FALSE,FALSE
-"same surname, short form of first name",KC01394,Nigel Hurley,,1995,invercargill,KC06775,Nigel Riley,1966,2022 2023 2024 2025,,name:nigel hurley|M,duv:1730889,0.948,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC05998,Nigel Riley,1959,2019 2020 2021,wellington,KC06775,Nigel Riley,1966,2022 2023 2024 2025,,duv:1121658,duv:1730889,,,
-"same surname, short form of first name",KC04232,Paul Dalley,1973,2012,wellington,KC06773,Paul Daly,,2024,,duv:368059,duv:2317934,0.964,FALSE,FALSE
-"same surname, short form of first name",KC01345,Paul Knight,,1995,christchurch,KC01527,Paul King,,1997 1998,dunedin,name:paul knight|M,name:paul king|M,0.941,FALSE,FALSE
-"same surname, short form of first name",KC01587,Paul Rogers,,1997,queenstown,KC02734,Paul Roberts,1972,2005 2006 2007 2008 2010 2011,christchurch,name:paul rogers|M,duv:95370,0.948,FALSE,FALSE
-"same surname, short form of first name",KC04616,Paula Owen,,2013 2014,invercargill,KC06426,Paula Brown,,2020 2022,,duv:480781,duv:1536615,0.944,FALSE,FALSE
-"same surname, short form of first name",KC00810,Peter Adamski,,1993 1995 1996 1997 1998,taranaki,KC03560,Peter Adams,1967,2009 2010 2011 2013 2015,christchurch/spreydon,name:peter adamski|M,duv:231249,0.969,FALSE,FALSE
-"same surname, short form of first name",KC00087,Peter Baker,1962,1988,otautau,KC07490,Peter Blake,,2025,,duv:1540687,duv:2124891,0.964,FALSE,FALSE
-"same surname, short form of first name",KC02157,Peter Barnes,1971,2002,queenstown,KC03513,Peter Banks,,2009,christchurch,duv:642995,duv:99350,0.948,FALSE,FALSE
-"same surname, short form of first name",KC02577,Peter Eastwood,1963,2004,invercargill,KC05086,Peter Attwood,1964,2015 2019,auckland,duv:642563,duv:390517,0.956,FALSE,FALSE
-"same surname, short form of first name",KC01833,Peter Green,,1999,wanganui,KC04269,Peter Breen,,2012 2014,alexandra,name:peter green|M,duv:368091,0.964,FALSE,FALSE
-"same surname, short form of first name",KC01944,Peter Griffin,1958,2000 2001 2003 2004 2005 2007 2009 2010 2011 2012 2015,fielding/feilding/te anau,KC06959,Peter Griffiths,,2023,,duv:250335,duv:2124741,0.945,FALSE,FALSE
-"same surname, short form of first name",KC00526,Peter Hamilton,1952,1991,oamaru,KC06722,Peter Hatton,,2022,,duv:1542884,duv:1835444,0.94,FALSE,FALSE
-"same surname, short form of first name",KC01459,Peter O'Brien,,1996,christchurch,KC04269,Peter Breen,,2012 2014,alexandra,name:peter obrien|M,duv:368091,0.948,FALSE,FALSE
-"same surname, short form of first name",KC02664,Peter Raymond,1963,2004,auckland,KC03165,Peter Maynard,,2007,invercargill,duv:642629,duv:641705,0.944,FALSE,FALSE
-"same surname, short form of first name",KC01493,Peter Ryan,,1996,palmerston nth,KC02936,Peter Ray,1960,2006 2007 2008,christchurch,name:peter ryan|M,duv:33846,0.958,FALSE,FALSE
-"same surname, short form of first name",KC00012,Peter Willsman,1936,1988,,KC02294,Peter Williams,,2002,auckland,duv:1540594,duv:643106,0.956,FALSE,FALSE
-"same surname, short form of first name",KC02654,Rebecca Williams,1973,2004,auckland,KC06364,Bec Williams,,2020,,duv:642622,duv:1311233,0.806,FALSE,FALSE
-"same surname, short form of first name",KC01856,Reuben Sim,,1999,queenstown,KC04308,Reuben Syme,1970,2012 2013 2014 2015 2016 2017,ashburton,name:reuben sim|M,duv:368121,0.944,FALSE,FALSE
-"same surname, short form of first name",KC01856,Reuben Sim,,2001,queenstown,KC04308,Reuben Syme,1970,2012 2013 2014 2015 2016 2017,ashburton,duv:643564,duv:368121,0.944,FALSE,FALSE
-"same surname, short form of first name",KC03737,Richard Ainley,1974,2010,manchester,KC03991,Richard Hine,,2011,taupo,duv:113856,duv:250221,0.94,FALSE,FALSE
-"same surname, short form of first name",KC03522,Richard Anderson,1973,2009,auckland,KC07041,Richard Henderson,,2023,,duv:99359,duv:2124792,0.944,FALSE,FALSE
-"same surname, short form of first name",KC00110,Richard Bailey,1943,1988,alexandra,KC01873,Richard Balm,,1999,auckland,duv:1540714,name:richard balm|M,0.94,FALSE,FALSE
-"same surname, short form of first name",KC00110,Richard Bailey,1943,1988,alexandra,KC02034,Richard Blakely,,2001,wellington,duv:1540714,duv:643545,0.944,FALSE,FALSE
-"same surname, short form of first name",KC01873,Richard Balm,,1999,auckland,KC06330,Richard Barman,1970,2020,,name:richard balm|M,duv:1528235,0.94,FALSE,FALSE
-"same surname, short form of first name",KC01347,Richard Crean,,1995 1996 1997 1998 1999,invercargill,KC07067,Richard Ireland,,2023,,name:richard crean|M,duv:2124804,0.945,FALSE,FALSE
-"same surname, short form of first name",KC01347,Richard Crean,1962,2004 2005 2007 2008,invercargill/dipton,KC07067,Richard Ireland,,2023,,duv:641530,duv:2124804,0.945,FALSE,FALSE
-"same surname, short form of first name",KC02737,Richard Finnie,,2005 2006,dunedin,KC03297,Richard Ginn,1970,2008,york,duv:642345,duv:107957,0.94,FALSE,FALSE
-"same surname, short form of first name",KC02737,Richard Finnie,,2005 2006,dunedin,KC03991,Richard Hine,,2011,taupo,duv:642345,duv:250221,0.94,FALSE,FALSE
-"same surname, short form of first name",KC00862,Richard Fogarty,,1993 1995 1996 1997 1998,dunedin,KC04739,Richard Fry,,2014,auckland,name:richard fogarty|M,duv:390479,0.947,FALSE,FALSE
-"same surname, short form of first name",KC04739,Richard Fry,,2014,auckland,KC00862,Richard Fogarty,1965,2019 2021,dunedin,duv:390479,duv:1440836,0.947,FALSE,FALSE
-"same surname, short form of first name",KC04739,Richard Fry,,2014,auckland,KC06695,Richard Ford,,2022 2023 2024 2025,,duv:390479,duv:1835430,0.948,FALSE,FALSE
-"same surname, short form of first name",KC05259,Richard Hall,1963,2016,auckland,KC06379,Richard Wanhill,,2020,,duv:910761,duv:1536590,0.943,FALSE,FALSE
-"same surname, short form of first name",KC02830,Richard Hishon,,2005,otautau,KC03991,Richard Hine,,2011,taupo,duv:642457,duv:250221,0.94,FALSE,FALSE
-"same surname, short form of first name",KC03122,Richard Law,1963,2007 2009 2010 2011 2012 2013,blenheim,KC03271,Richard Plew,,2008,christchurch,duv:81735,duv:107928,0.948,FALSE,FALSE
-"same surname, short form of first name",KC03122,Richard Law,1963,2007 2009 2010 2011 2012 2013,blenheim,KC05784,Richard Lang,,2018,rotorua,duv:81735,duv:746298,0.948,FALSE,FALSE
-"same surname, short form of first name",KC01322,Richard Leppard,,1995 1996,nelson lakes,KC04507,Richard Leary,1979,2013 2016 2017,christchurch,name:richard leppard|M,duv:167640,0.945,FALSE,FALSE
-"same surname, short form of first name",KC01322,Richard Leppard,,2006,nelson lakes,KC04507,Richard Leary,1979,2013 2016 2017,christchurch,duv:643481,duv:167640,0.945,FALSE,FALSE
-"same surname, short form of first name",KC03936,Richard Wall,1974,2010,wellington,KC06379,Richard Wanhill,,2020,,duv:45480,duv:1536590,0.96,FALSE,FALSE
-"same surname, short form of first name",KC00212,Richard Wilson,1963,1989 1990 1991 2003 2004 2005,wellington,KC02942,Richard Wing,,2006,,duv:642316,duv:643428,0.94,FALSE,FALSE
-"same surname, short form of first name",KC00212,Richard Wilson,1963,1989 1990 1991 2003 2004 2005,wellington,KC06694,Richard Ellison,,2022,,duv:642316,duv:1552569,0.944,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC04489,Richard Young,1960,2013 2014 2020 2022 2023,christchurch,KC05424,Richard Young,1991,2017,christchurch,duv:480677,duv:1026188,,,
-"same name, conflicting year of birth or edition",KC04489,Richard Young,1960,2013 2014 2020 2022 2023,christchurch,KC05951,Richard Young,1963,2019,christchurch,duv:480677,duv:786649,,,
-"same name, conflicting year of birth or edition",KC05424,Richard Young,1991,2017,christchurch,KC05951,Richard Young,1963,2019,christchurch,duv:1026188,duv:786649,,,
-"same surname, short form of first name",KC01752,Robert Bester,,1998,invercargill,KC01991,Robert Webster,,2001,christchurch,name:robert bester|M,duv:643507,0.97,FALSE,FALSE
-"same surname, short form of first name",KC01433,Robert Campbell,,1996,christchurch,KC03848,Robert Bell,,2010 2011 2012 2013 2014,melbourne/sunshine nth,name:robert campbell|M,duv:250294,0.947,FALSE,FALSE
-"same surname, short form of first name",KC00133,Robert Kay,1938,1988,christchurch,KC00895,Robert Daly,,1993,dunedin,duv:1540733,name:robert daly|M,0.944,FALSE,FALSE
-"same surname, short form of first name",KC00733,Robert Scott,,1992 1993 1995 1996 1997 1998 1999,mangawai heads,KC04023,Robert Stout,,2011,dunedin,name:robert scott|M,duv:250254,0.948,FALSE,FALSE
-"same surname, short form of first name",KC00733,Robert Scott,1965,2000 2001 2002 2003 2004 2005,mangawai heads,KC04023,Robert Stout,,2011,dunedin,duv:642440,duv:250254,0.948,FALSE,FALSE
-"same surname, short form of first name",KC01566,Robyn Perrin,,1997,christchurch,KC06313,Robyn Perkins,1965,2020,,name:robyn perrin|F,duv:815178,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00144,Roger Baille,1952,2002,invercargill,KC02801,Roger Allen,,2005,glenure,duv:643101,duv:642419,0.948,FALSE,FALSE
-similar spelling,KC04341,Roger Henderson,,2012,auckland,KC05900,Robert Henderson,1947,2018,palmerston north,duv:368150,duv:509784,0.949,FALSE,FALSE
-"same surname, short form of first name",KC01695,Roger Levie,,1998,auckland,KC03863,Roger Leslie,1955,2010 2011 2013 2014 2015 2020,dunedin/mosgiel,name:roger levie|M,duv:250309,0.948,FALSE,FALSE
-"same surname, short form of first name",KC00354,Russell Price,1957,1990,napier,KC00001,Russell Prince,,1992 1993 1995 1996 1997,christchurch,duv:1542152,name:russell prince|M,0.986,FALSE,FALSE
-"same surname, short form of first name",KC01726,Russell Strong,,1998,christchurch,KC02448,Russell Troy,1961,2003,auckland,name:russell strong|M,duv:114061,0.94,FALSE,FALSE
-"same surname, short form of first name",KC02855,Sarah Bary,,2005,nelson,KC07135,Sarah Aubrey,,2023,,duv:642486,duv:2124850,0.947,FALSE,FALSE
-"same surname, short form of first name",KC05078,Sarah Hillary,1956,2015 2020 2021,auckland,KC06885,Sarah Hill,,2022 2023,,duv:746312,duv:1835537,0.954,FALSE,FALSE
-"same name, 18 seasons apart",KC02162,Sia Svendsen,1977,2002,christchurch,KC06455,Sia Svendsen,,2020,,duv:643001,name:sia svendsen|F,,,
-"same surname, short form of first name",KC04336,Simon Dearsly,,2012,porirua,KC06555,Simon Earl,,2021,canterbury,duv:368146,duv:1730795,0.954,FALSE,FALSE
-"same surname, short form of first name",KC04437,Simon Green,,2013,invercargill,KC05123,Simon Rees,,2015,timaru,duv:479757,duv:752890,0.944,FALSE,FALSE
-"same name, 20 seasons apart",KC02517,Simon Hall,1971,2004 2005,christchurch,KC07542,Simon Hall,,2025,,duv:642310,duv:2531068,,,
-"same surname, short form of first name",KC06329,Simon Hay,,2020,,KC07030,Simon Ashby,1983,2023,,duv:1536558,duv:1250495,0.941,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC07406,Sophie Richardson,1998,2024,,KC07675,Sophie Richardson,1992,2025,,duv:2120882,duv:2333152,,,
-"same surname, short form of first name",KC02699,Stephen Blum,1957,2004 2005,usa,KC04902,Stephen Balme,,2014,hamilton,duv:134245,duv:640718,0.953,FALSE,FALSE
-"same surname, short form of first name",KC01264,Stephen Dyer,,1995 1996 1997 1998,otautau,KC02722,Stephen Reed,,2005 2006,lumsden/christchurch,name:stephen dyer|M,duv:642327,0.948,FALSE,FALSE
-"same surname, short form of first name",KC01377,Stephen Gray,,1995 1996 1997 1998,dunedin,KC01733,Stephen Graham,1966,2000 2001 2002 2003 2004 2005 2006 2008,te anau,name:stephen gray|M,duv:641608,0.94,FALSE,FALSE
-"same surname, short form of first name",KC03500,Stephen Horn,,2009,te anau,KC04382,Stephen Halvorson,1963,2012,bozeman,duv:99335,duv:117012,0.941,FALSE,FALSE
-"same surname, short form of first name",KC02396,Stephen Hoskin,1976,2003,nelson,KC03500,Stephen Horn,,2009,te anau,duv:642871,duv:99335,0.94,FALSE,FALSE
-"same surname, short form of first name",KC01246,Stephen John,,1995,rangiora,KC03500,Stephen Horn,,2009,te anau,name:stephen john|M,duv:99335,0.948,FALSE,FALSE
-"same surname, short form of first name",KC02640,Stephen King,1960,2004 2005,invercargill,KC03206,Stephen Ng,,2007,hamilton,duv:642384,duv:641749,0.967,FALSE,FALSE
-"same surname, short form of first name",KC03206,Stephen Ng,,2007,hamilton,KC05498,Stephen Mwangi,,2017,christchurch,duv:641749,duv:1039877,0.943,FALSE,FALSE
-"same surname, short form of first name",KC00842,Stephen Peat,,1993,auckland,KC00848,Stephen Petty,1949,2000 2002,christchurch,name:stephen peat|M,duv:643027,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00163,Stephen Pinker,1956,1989,gore,KC00813,Stephen Winter,,1993 1995,queenstown,duv:1541260,name:stephen winter|M,0.943,FALSE,FALSE
-"same surname, short form of first name",KC01387,Stephen Robertson,,1995,auckland,KC06639,Stephen Roberts,1971,2021,christchurch,name:stephen robertson|M,duv:1388085,0.976,FALSE,FALSE
-"same surname, short form of first name",KC02519,Stephen Smith,1950,2004 2005 2007,dunedin/christchurch,KC04363,Steve Smith,,2012,winton,duv:641684,duv:368176,0.925,FALSE,FALSE
-"same surname, short form of first name",KC00813,Stephen Winter,,1993 1995,queenstown,KC03915,Stephen Weir,,2010,christchurch,name:stephen winter|M,duv:254343,0.955,FALSE,FALSE
-"same surname, short form of first name",KC00639,Steve Bentley,,1992 1993 1995 1996 1999,dunedin,KC05008,Stephen Bentley,,2015,te anau,name:steve bentley|M,duv:752806,0.896,FALSE,FALSE
-"same surname, short form of first name",KC02531,Steve Sim,1983,2004,ashburton,KC04363,Steve Smith,,2012,winton,duv:642539,duv:368176,0.941,FALSE,FALSE
-"same surname, short form of first name",KC01652,Stuart Taylor,,1997,dunedin,KC02665,Stewart Taylor,1975,2004,havelock north,name:stuart taylor|M,duv:642630,0.941,FALSE,FALSE
-"same surname, short form of first name",KC05087,Susan MacLachlan,,2015,christchurch,KC05333,Susan McLachlan,1972,2016,auckland,duv:752865,duv:509758,0.941,FALSE,FALSE
-similar spelling,KC05877,Swamo Smith,,2018,kumeu,KC07144,Sam Smith,1984,2023,,duv:883774,duv:1547674,0.945,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC00032,Terry McDonald,1946,1988 1989,invercargill,KC06991,Terry McDonald,1974,2023,,duv:1540623,duv:1552493,,,
-"same name, conflicting year of birth or edition",KC01936,Tim Anderson,1951,2000,riverton,KC02278,Timothy Anderson,1970,2002 2003 2004 2005 2007,invercargill/christchurch,duv:643173,duv:641739,,,
-"same name, but the name belongs to more than one person",KC01936,Tim Anderson,1951,2000,riverton,KC02709,Tim J. Anderson,,2005 2006 2007,christchurch,duv:643173,duv:167529,,,
-"same surname, short form of first name",KC01936,Tim Anderson,1951,2000,riverton,KC05864,Tim Andersen,,2018,whangarei,duv:643173,duv:1221148,0.967,FALSE,FALSE
-"same surname, short form of first name",KC02583,Tim Barker,1974,2004 2005,te anau,KC06986,Tim Harker,,2023 2024,,duv:642398,duv:2124754,0.96,FALSE,FALSE
-"same surname, short form of first name",KC02709,Tim J. Anderson,,2005 2006 2007,christchurch,KC05864,Tim Andersen,,2018,whangarei,duv:167529,duv:1221148,0.94,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC02278,Timothy Anderson,1970,2002 2003 2004 2005 2007,invercargill/christchurch,KC02709,Tim J. Anderson,,2005 2006 2007,christchurch,duv:641739,duv:167529,,,
-"same surname, short form of first name",KC00351,Timothy Graham,1964,1990,dunedin,KC04985,Tim Graham,1963,2015,rangiora,duv:1542149,duv:241272,0.875,FALSE,FALSE
-"same surname, short form of first name",KC03293,Timothy Makin,1962,2008,darlington,KC04516,Timothy King,,2013 2014 2020 2022 2023 2024,dunedin,duv:29026,duv:480697,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00153,Tony Good,1953,1989 1990 2014,christchurch,KC01999,Tony Hood,,2001,timaru,duv:640701,duv:643512,0.956,FALSE,FALSE
-"same surname, short form of first name",KC01328,Tracey Watson,,1995,christchurch,KC02487,Tracey Paton,1971,2003,invercargill,name:tracey watson|F,duv:642951,0.953,FALSE,FALSE
-"same surname, short form of first name",KC00435,Trevor Warr,1951,1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2012 2013 2014,christchurch/australia/noosaville/noosa/sunshine coast,KC01616,Trevor Ward,,1997 1998 1999,dunedin,duv:115557,name:trevor ward|M,0.964,FALSE,FALSE
-"same surname, short form of first name",KC00435,Trevor Warr,,1992 1993 1995 1996 1997 1998 1999 2015,christchurch/noosa,KC01616,Trevor Ward,1944,2000,dunedin,name:trevor warr|M,duv:643192,0.964,FALSE,FALSE
-"same surname, short form of first name",KC02282,Warren Herlihy,1958,2002,paraparaumu,KC03097,Warren Riley,,2007,rangiora,duv:643095,duv:167535,0.946,FALSE,FALSE
-"same name, 18 seasons apart",KC01403,Warren Ross,,1996,queenstown,KC04724,Warren Ross,,2014 2015,wyndham,name:warren ross|M,duv:640542,,,
-"same surname, short form of first name",KC03423,Wayne Bell,,2008 2009 2011,invercargill,KC05491,Wayne Campbell,1962,2017 2019 2020 2021 2022 2023 2025,christchurch,duv:250395,duv:1039872,0.943,FALSE,FALSE
-"same name, but the name belongs to more than one person",KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,duv:643165,name:wayne green|M,,,
-"same name, conflicting year of birth or edition",KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,KC03220,Wayne Green,1971,2007 2008 2009 2010 2012 2013,invercargill/sydney,duv:643165,duv:254318,,,
-"same name, but the name belongs to more than one person",KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,KC03220,Wayne Green,1971,2007 2008 2009 2010 2012 2013,invercargill/sydney,name:wayne green|M,duv:254318,,,
-"same name, conflicting year of birth or edition",KC01318,Wayne Jones,,1995 1996,invercargill,KC01392,Wayne Jones,,1995 1996,christchurch,name:wayne jones|M,name:wayne jones|M|2,,,
-"same surname, short form of first name",KC04607,Will Styles,1984,2013,invercargill,KC06457,William Styles,,2020,,duv:341567,name:william styles|M,0.957,FALSE,FALSE
-"same name, but the name belongs to more than one person",KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,duv:642657,name:william henstock|M,,,
-"same name, conflicting year of birth or edition",KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,KC06311,William Henstock,1997,2020 2022 2023 2024,,duv:642657,duv:1536546,,,
-"same name, conflicting year of birth or edition",KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,KC06311,William Henstock,1997,2020 2022 2023 2024,,name:william henstock|M,duv:1536546,,,
-"same surname, short form of first name",KC05021,William Reeve,,2015,christchurch,KC07370,William Everett,,2024,,duv:752816,duv:2318806,0.95,FALSE,FALSE
-"same surname, short form of first name",KC03765,William Sams,,2010 2012,dunedin/hamilton,KC07099,William Masters,,2023 2024 2025,,duv:254210,duv:2124826,0.943,FALSE,FALSE
+reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,town_b,key_a,key_b,same_yob,same_town
+"same surname, short form of first name",KC02373,Joseph Harrison,1973,2003,wellington,KC05524,Joe Harrison,1973,2017,fairlie,duv:642857,duv:1039893,TRUE,FALSE
+"same surname, similar first name",KC00383,Alistair Murray,1962,1990 1991,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,duv:1542176,name:alastair murray|M,FALSE,TRUE
+"first name unknown, same surname and town",KC01195,Bath,,1994,invercargill,KC01244,Dave Bath,,1995 1996,invercargill,name:1994_bath|M,name:dave bath|M,,TRUE
+"first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00521,Peter Bowers,1947,1991,christchurch,name:1994_bowers|M,duv:1542881,,TRUE
+"first name unknown, same surname and town",KC01066,Bowers,,1994,christchurch,KC00864,Leon Bowers,,1993,christchurch,name:1994_bowers|M,name:leon bowers|M,,TRUE
+"same first name, similar surname",KC02178,Brad Williamson,1966,2002,christchurch,KC04943,Brad Williams,,2015,christchurch,duv:643016,duv:241271,FALSE,TRUE
+"same surname, short form of first name",KC01490,Dan Batchelor,,1996,dunedin,KC05336,Daniel Batchelor,1976,2016,dunedin,name:dan batchelor|M,duv:910816,FALSE,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00296,Ian Dawson,1931,1989 1990 1991,invercargill,name:1994_dawson|M,duv:1541366,,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC00840,Paul Dawson,,1993 1995 1997 1998,invercargill,name:1994_dawson|M,name:paul dawson|M,,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC01366,Stephen Dawson,,1995 1996 1997 1998 1999,invercargill,name:1994_dawson|M,name:stephen dawson|M,,TRUE
+"first name unknown, same surname and town",KC01111,Dawson,,1994,invercargill,KC01876,Jim Dawson,,1999,invercargill,name:1994_dawson|M,name:jim dawson|M,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC00296,Ian Dawson,1931,1989 1990 1991,invercargill,name:1994_dawson|M|2,duv:1541366,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC00840,Paul Dawson,,1993 1995 1997 1998,invercargill,name:1994_dawson|M|2,name:paul dawson|M,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC01366,Stephen Dawson,,1995 1996 1997 1998 1999,invercargill,name:1994_dawson|M|2,name:stephen dawson|M,,TRUE
+"first name unknown, same surname and town",KC01189,Dawson,,1994,invercargill,KC01876,Jim Dawson,,1999,invercargill,name:1994_dawson|M|2,name:jim dawson|M,,TRUE
+"first name unknown, same surname and town",KC01121,Doak,,1994,invercargill,KC00876,Neil Doak,,1993 1995 1996,invercargill,name:1994_doak|M,name:neil doak|M,,TRUE
+"first name unknown, same surname and town",KC01121,Doak,,1994,invercargill,KC01308,Anthony Doak,,1995 1996,invercargill,name:1994_doak|M,name:anthony doak|M,,TRUE
+"first name unknown, same surname and town",KC01148,Duncan,,1994,dunedin,KC00850,Warwick Duncan,,1993 1998,dunedin,name:1994_duncan|M|2,name:warwick duncan|M,,TRUE
+"first name unknown, same surname and town",KC01148,Duncan,,1994,dunedin,KC00926,Ian Duncan,,1993,dunedin,name:1994_duncan|M|2,name:ian duncan|M,,TRUE
+"first name unknown, same surname and town",KC01117,Ford,,1994,dunedin,KC00683,Martin Ford,,1992,dunedin,name:1994_ford|M,name:martin ford|M,,TRUE
+"first name unknown, same surname and town",KC01117,Ford,,1994,dunedin,KC01440,Peter Ford,,1996 1997 1999,dunedin,name:1994_ford|M,name:peter ford|M,,TRUE
+"first name unknown, same surname and town",KC01211,Gorza,,1994,gisborne,KC00207,Walter Gorza,1937,1989,gisborne,name:1994_gorza|M,duv:1541294,,TRUE
+"first name unknown, same surname and town",KC01172,Gray,,1994,dunedin,KC01377,Stephen Gray,,1995 1996 1997 1998,dunedin,name:1994_gray|M,name:stephen gray|M,,TRUE
+"first name unknown, same surname and town",KC01172,Gray,,1994,dunedin,KC01680,Murray Gray,,1998,dunedin,name:1994_gray|M,name:murray gray|M,,TRUE
+"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00148,Ross Green,1943,1988 1989 1990 1991,invercargill,name:1994_green|M|2,duv:1540745,,TRUE
+"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,name:1994_green|M|2,duv:643165,,TRUE
+"first name unknown, same surname and town",KC01060,Green,,1994,invercargill,KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,name:1994_green|M|2,name:wayne green|M,,TRUE
+"same first name, similar surname",KC00343,Guy de Lacey,1955,1990,christchurch,KC01541,Guy De Lacy,,1997,christchurch,duv:791165,name:guy de lacy|M,FALSE,TRUE
+"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,name:1994_henstock|M,duv:642657,,TRUE
+"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00516,Michael Henstock,1968,1991,invercargill,name:1994_henstock|M,duv:1542877,,TRUE
+"first name unknown, same surname and town",KC01230,Henstock,,1994,invercargill,KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,name:1994_henstock|M,name:william henstock|M,,TRUE
+"first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC00658,Jeff Hill,,1992 1999,christchurch,name:1994_hill|M,name:jeff hill|M,,TRUE
+"first name unknown, same surname and town",KC00949,Hill,,1994,christchurch,KC01371,Stewart Hill,,1995 1996 1997 1998 1999,christchurch,name:1994_hill|M,name:stewart hill|M,,TRUE
+"same surname, short form of first name",KC03196,Jim Langley,,2007,christchurch,KC03316,James Langley,1957,2008,christchurch,duv:641740,duv:33847,FALSE,TRUE
+"first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC00760,Chris Jones,,1992,christchurch,name:1994_jones|M,name:chris jones|M,,TRUE
+"first name unknown, same surname and town",KC01213,Jones,,1994,christchurch,KC01392,Wayne Jones,,1995 1996,christchurch,name:1994_jones|M,name:wayne jones|M|2,,TRUE
+"same surname, similar first name",KC00696,Kynan Bazley,,1992 1993 1995 1997 1999,christchurch,KC02131,Kyan Bazley,1970,2002,christchurch,name:kynan bazley|M,duv:642972,FALSE,TRUE
+"first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00308,Anne McDonald,1936,1989 1991,invercargill,name:1994_mcdonald|F,duv:1538226,,TRUE
+"first name unknown, same surname and town",KC01229,McDonald,,1994,invercargill,KC00773,Sharon McDonald,,1992 1993,invercargill,name:1994_mcdonald|F,name:sharon mcdonald|F,,TRUE
+"same first name, similar surname",KC03001,Michelle McMillan,,2006 2008,christchurch,KC03153,Michelle McMillam,,2007,christchurch,duv:641535,duv:641694,FALSE,TRUE
+"same first name, similar surname",KC00344,Miles de Lacey,1953,1990,dunedin,KC00660,Miles de Lacy,,1992 1995 1996,dunedin,duv:1542142,name:miles de lacy|M,FALSE,TRUE
+"first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC00515,Symon Mitchell,1958,1991,christchurch,name:1994_mitchell|M|2,duv:1542876,,TRUE
+"first name unknown, same surname and town",KC01044,Mitchell,,1994,christchurch,KC01237,Greg Mitchell,,1995 1996 1997 1998,christchurch,name:1994_mitchell|M|2,name:greg mitchell|M,,TRUE
+"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00383,Alistair Murray,1962,1990 1991,auckland,name:1994_murray|M,duv:1542176,,TRUE
+"first name unknown, same surname and town",KC01108,Murray,,1994,auckland,KC00672,Alastair Murray,,1992 1993 1996,auckland,name:1994_murray|M,name:alastair murray|M,,TRUE
+"same surname, short form of first name",KC03459,Nikki Reid,,2008,invercargill,KC03918,Nicola Reid,,2010 2011 2012 2013 2014,invercargill/perth,duv:641642,duv:250477,FALSE,TRUE
+"same surname, short form of first name",KC00006,Peter Hughes,,2016,dunedin,KC02723,Pete Hughes,,2005,dunedin,name:peter hughes|M,duv:642328,FALSE,TRUE
+"same first name, similar surname",KC00232,Peter MacKinnon,1959,1989 1990 1991 2001,christchurch,KC03451,Peter McKinnon,,2008,christchurch,duv:643578,duv:641633,FALSE,TRUE
+"same surname, short form of first name",KC01424,Phillip Stedman,,1996 1998,christchurch,KC05592,Phil Stedman,,2017,christchurch,name:phillip stedman|M,duv:1039929,FALSE,TRUE
+"first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M,name:donald ramsay|M,,TRUE
+"first name unknown, same surname and town",KC01089,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M,name:craig ramsay|M,,TRUE
+"first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC00912,Donald Ramsay,,1993 1995,gore,name:1994_ramsay|M|2,name:donald ramsay|M,,TRUE
+"first name unknown, same surname and town",KC01188,Ramsay,,1994,gore,KC01282,Craig Ramsay,,1995 1996,gore,name:1994_ramsay|M|2,name:craig ramsay|M,,TRUE
+"first name unknown, same surname and town",KC01170,Rice,,1994,auckland,KC01794,Jed Rice,,1999,auckland,name:1994_rice|M,name:jed rice|M,,TRUE
+"same first name, similar surname",KC03714,Sarah Coglan,,2010,queenstown,KC03950,Sarah Coghlan,,2011,queenstown,duv:167453,duv:250183,FALSE,TRUE
+"first name unknown, same surname and town",KC00974,Scott,,1994,mangawai heads,KC00733,Robert Scott,,1992 1993 1995 1996 1997 1998 1999,mangawai heads,name:1994_scott|M,name:robert scott|M,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00104,Tom Smith,1940,1988 1989 1990,christchurch,name:1994_smith|M|2,duv:1533527,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00389,Frank Smith,1946,1990,christchurch,name:1994_smith|M|2,duv:1542181,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00558,Mark Smith,1962,1991,christchurch,name:1994_smith|M|2,duv:1542914,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00692,Neil Smith,,1992 1993 1995 1996,christchurch,name:1994_smith|M|2,name:neil smith|M,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC00700,Mark Smith,,1992 1993,christchurch,name:1994_smith|M|2,name:mark smith|M,,TRUE
+"first name unknown, same surname and town",KC01064,Smith,,1994,christchurch,KC01399,Lloyd Smith,,1995,christchurch,name:1994_smith|M|2,name:lloyd smith|M,,TRUE
+"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00002,Eion Smith,1960,1988 1989 1991,invercargill,name:1994_smith|M|3,duv:1540578,,TRUE
+"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00002,Elon Smith,1960,1990,invercargill,name:1994_smith|M|3,duv:1542129,,TRUE
+"first name unknown, same surname and town",KC01192,Smith,,1994,invercargill,KC00918,Lindsay Smith,,1993,invercargill,name:1994_smith|M|3,name:lindsay smith|M,,TRUE
+"first name unknown, same surname and town",KC01220,Toole,,1994,invercargill,KC00614,David Toole,1956,1991,invercargill,name:1994_toole|M,duv:1542958,,TRUE
+"same surname, similar first name",KC02970,Warrick Smith,,2006 2007,auckland,KC03392,Warwick Smith,,2008,auckland,duv:641710,duv:641586,FALSE,TRUE
+"same surname, similar first name",KC01822,Alistair Campbell,,1999,dunedin,KC02937,Alastair Campbell,,2006,wellington,name:alistair campbell|M,duv:643427,FALSE,FALSE
+"same name, 17 seasons apart",KC00707,Alistair Cross,,1992,dunedin,KC03483,Alistair Cross,,2009,lower hutt,name:alistair cross|M,duv:99315,,
+"same name, conflicting year of birth or edition",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC01669,Andrea Murray,,1998,christchurch,name:andrea murray|F,name:andrea murray|F|2,,
+"same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F,duv:642970,,
+"same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC02316,Andrea Murray,1964,2003,christchurch,name:andrea murray|F,duv:175286,,
+"same name, but the name belongs to more than one person",KC01669,Andrea Murray,,1998,christchurch,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F|2,duv:642970,,
+"same name, but the name belongs to more than one person",KC01669,Andrea Murray,,1998,christchurch,KC02316,Andrea Murray,1964,2003,christchurch,name:andrea murray|F|2,duv:175286,,
+"same name, conflicting year of birth or edition",KC01995,Andrea Murray,1971,2001 2002,invercargill,KC02316,Andrea Murray,1964,2003,christchurch,duv:642970,duv:175286,,
+"same name, conflicting year of birth or edition",KC04260,Andrew Marshall,1967,2012,derbyshire,KC05674,Andrew Marshall,1976,2018,derbyshire,duv:368083,duv:513866,,
+"same surname, similar first name",KC02809,Andrew Mitchell,1973,2005,auckland,KC06301,Andre Mitchell,,2020,,duv:642428,duv:1536542,FALSE,FALSE
+"same first name, similar surname",KC01691,Andrew Peart,1968,2000 2001 2002 2003,auckland,KC03368,Andrew Pears,,2008,wreys bush,duv:642808,duv:641562,FALSE,FALSE
+"same first name, similar surname",KC03524,Angela McEwan,,2009 2019 2020,hamilton/christchurch,KC04509,Angela McEwen,,2013,waikato,duv:99360,duv:480690,FALSE,FALSE
+"same first name and surname, extra name in one",KC06413,Anne Gansebohm,,2020,,KC06876,Anne-Katrin Gansebohm,,2022,,duv:1536610,duv:1835531,FALSE,FALSE
+"same surname, similar first name",KC00013,Barry Anderson,1953,1988,mosgiel,KC03827,Garry Anderson,,2010,auckland,duv:1540595,duv:254269,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC02541,Ben Taylor,1974,2004 2008,christchurch/queenstown,KC07211,Ben Taylor,1984,2024,,duv:107960,duv:1550441,,
+"same surname, short form of first name",KC00090,Bill Baker,1940,1988,christchurch,KC05733,William Shaw Baker,,2018,rangiora,duv:1539555,duv:1221072,FALSE,FALSE
+"same name, but the name belongs to more than one person",KC01745,Brian Sheppard,,1998 1999,te anau,KC01954,Brian Sheppard,1949,2000 2002 2003 2004 2007 2008 2012 2013,te anau,name:brian sheppard|M,duv:368222,,
+"same name, but the name belongs to more than one person",KC01745,Brian Sheppard,,1998 1999,te anau,KC03462,Brian Sheppard,,2008,te anau,name:brian sheppard|M,name:brian sheppard|M|2,,
+"same name, conflicting year of birth or edition",KC01954,Brian Sheppard,1949,2000 2002 2003 2004 2007 2008 2012 2013,te anau,KC03462,Brian Sheppard,,2008,te anau,duv:368222,name:brian sheppard|M|2,,
+"same first name, similar surname",KC01525,Bruce Henderson,,1997,ashburton,KC04870,Bruce Anderson,,2014,wellington,name:bruce henderson|M,duv:269529,FALSE,FALSE
+"same first name, similar surname",KC03433,Cameron Hall,,2008 2010,te anau/queenstown,KC04814,Cameron Hill,,2014,te puke,duv:254298,duv:640651,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC03327,Charles Cooper,1966,2008 2012 2013 2014,auckland,KC03585,Charles Cooper,1974,2009 2010,auckland,duv:368171,duv:119797,,
+"same name, 15 seasons apart",KC00760,Chris Jones,,1992,christchurch,KC03224,Chris Jones,,2007,wellington,name:chris jones|M,duv:641765,,
+"same name, conflicting year of birth or edition",KC04566,Chris Martin,1970,2013,tauranga,KC07556,Chris Martin,1982,2025,,duv:480737,duv:2223460,,
+"same first name, similar surname",KC02896,Chris Oates,,2006,bluff,KC04813,Chris Yates,1975,2014,sydney,duv:643406,duv:36620,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC03431,Clark Todd,,2008,auckland,KC03463,Clark Todd,,2008,auckland,duv:641614,name:clark todd|M|2,,
+"same surname, short form of first name",KC01790,Daniel Barger,,1999,usa,KC03477,Dan Barger,1965,2009,san jose,name:daniel barger|M,duv:48728,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC01677,Daniel Wallace,,1998,christchurch,KC04839,Daniel Wallace,1987,2014 2015,christchurch,name:daniel wallace|M,duv:640669,,
+"same surname, short form of first name",KC06530,Danny Brown,1985,2021,auckland,KC07288,Dan Brown,,2024,,duv:1199136,duv:746117,FALSE,FALSE
+"same surname, similar first name",KC03769,Darren Jones,,2010,te anau,KC04683,Darron Jones,1979,2014,nelson,duv:254216,duv:640517,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC04266,Darryl Sutton,,2012 2013 2014 2015,dunedin/christchurch,KC04650,Darryl Sutton,,2013,christchurch,duv:368089,duv:480832,,
+"same surname, short form of first name",KC07063,Dave Shadbolt,,2023 2024,,KC07644,David Shadbolt,,2025,,duv:2112479,duv:2531028,FALSE,FALSE
+"same surname, short form of first name",KC02093,David Allen,1983,2001,manapouri,KC05868,Dave Allen,,2018 2020,te anau,duv:643600,duv:1221151,FALSE,FALSE
+"same name, but the name belongs to more than one person",KC01555,David Campbell,,1997 1998 1999,dunedin,KC01911,David Campbell,1955,2000 2001,dunedin,name:david campbell|M,duv:643135,,
+"same name, but the name belongs to more than one person",KC01555,David Campbell,,1997 1998 1999,dunedin,KC02476,David Campbell,1948,2003 2004,wellington,name:david campbell|M,duv:642623,,
+"same name, conflicting year of birth or edition",KC01911,David Campbell,1955,2000 2001,dunedin,KC02476,David Campbell,1948,2003 2004,wellington,duv:643135,duv:642623,,
+"same first name and surname, extra name in one",KC03836,David Gwynne Jones,,2010,dunedin,KC04371,David Jones,,2012,christchurch,duv:254275,duv:368185,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC01550,David King,,1997 1998,wellington,KC02036,David King,1984,2001 2002,wellington/ashburton,name:david king|M,duv:643003,,
+"same name, 33 seasons apart",KC00524,David Winton,1950,1991,christchurch,KC07381,David Winter,,2024,,duv:1542882,duv:2216370,,
+"same name, 16 seasons apart",KC00705,Dean Walsh,,1992,dunedin,KC03341,Dean Walsh,,2008,wellington,name:dean walsh|M,duv:641541,,
+"same name, 23 seasons apart",KC00724,Dick Dutton,,1992 1993 1995,mosgiel,KC05890,Dick Dutton,,2018 2019,dunedin,name:dick dutton|M,duv:1221163,,
+"same first name, similar surname",KC03161,Eddie O'Conner,,2007,lower hutt,KC03766,Eddie Oconnor,,2010,wellington,duv:641701,duv:254211,FALSE,FALSE
+"same surname, short form of first name",KC05093,Elizabeth Goer,1981,2015,hamilton,KC05396,Liz Goer,,2016,auckland,duv:637701,name:liz goer|F,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC06888,Eugene Joubert,1968,2022,,KC07663,Eugene Joubert,1959,2025,,duv:1126675,duv:1856049,,
+"same name, conflicting year of birth or edition",KC03455,Gabriella Guy,1979,2008 2010 2011,auckland,KC03464,Gabriella Guy,,2008,auckland,duv:250448,name:gabriella guy|F|2,,
+"same name, but the name belongs to more than one person",KC03455,Gabriella Guy,1979,2008 2010 2011,auckland,KC03701,Gabriella Guy,,2009,auckland,duv:250448,name:gabriella guy|F,,
+"same name, but the name belongs to more than one person",KC03464,Gabriella Guy,,2008,auckland,KC03701,Gabriella Guy,,2009,auckland,name:gabriella guy|F|2,name:gabriella guy|F,,
+"same surname, similar first name",KC00074,Gary Anderson,1951,1988 1989,gore,KC03827,Garry Anderson,,2010,auckland,duv:1540670,duv:254269,FALSE,FALSE
+"same name, but the name belongs to more than one person",KC01861,Graeme Wilson,,1999,queentown,KC01956,Graeme Wilson,1950,2000,queentown,name:graeme wilson|M,duv:643194,,
+"same name, but the name belongs to more than one person",KC01861,Graeme Wilson,,1999,queentown,KC06592,Graeme Wilson,1982,2021,auckland,name:graeme wilson|M,duv:1730823,,
+"same name, conflicting year of birth or edition",KC01956,Graeme Wilson,1950,2000,queentown,KC06592,Graeme Wilson,1982,2021,auckland,duv:643194,duv:1730823,,
+"same surname, short form of first name",KC01861,Graeme Wilson,,1999,queentown,KC07290,Graham Wilson,1976,2024,,name:graeme wilson|M,duv:1028945,FALSE,FALSE
+"same first name, similar surname",KC02220,Graham Patterson,1975,2002 2003,wellington,KC04317,Graham Paterson,,2012,manukau,duv:642896,duv:368129,FALSE,FALSE
+"same name, 23 seasons apart",KC00901,Grant Edmondson,,1993 1995,invercargill,KC05873,Grant Edmondson,1971,2018 2020 2022 2023 2024 2025,fairlie,name:grant edmondson|M,duv:1221154,,
+"same first name, similar surname",KC02558,Greg Morris,1966,2004 2005 2006,christchurch,KC03826,Greg Norris,,2010 2012 2013 2020,porirua,duv:14775,duv:254268,FALSE,FALSE
+"same first name, similar surname",KC03371,Hamish MacDonald,1981,2017,kensington,KC04072,Hamish McDonald,,2011,timaru,duv:388921,duv:250320,FALSE,FALSE
+"same name, 20 seasons apart",KC01431,Hamish Robb,,1996,timaru,KC05282,Hamish Robb,1976,2016,queenstown,name:hamish robb|M,duv:910776,,
+"same name, conflicting year of birth or edition",KC00191,Ian Robinson,1935,1989,waihi beach,KC05981,Ian Robinson,1971,2019,yeronga,duv:1541281,duv:684490,,
+"same first name, similar surname",KC05510,Jacob Smyth,,2017,edendale,KC07497,Jacob Smith,,2025,,duv:998602,duv:2531062,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC06387,James Rees,1987,2020 2021,wellington,KC06677,James Rees,,2021,auckland,duv:1536596,name:james rees|M|2,,
+"same surname, similar first name",KC01807,Janice Paynter,,1999,auckland,KC05949,Janine Paynter,1970,2019,tauranga,name:janice paynter|F,duv:912953,FALSE,FALSE
+"same name, 11 seasons apart",KC03479,Jason Brown,1975,2009,lower hutt,KC06250,Jason Brown,,2020,,duv:99310,duv:1536517,,
+"same name, conflicting year of birth or edition",KC00023,John Hasson,1953,1988,christchurch,KC00537,John Hasson,1963,1991,christchurch,duv:1540607,duv:1542894,,
+"same first name and surname, extra name in one",KC00394,John Kirk-Anderson,1964,1990 1991 2001 2002 2003,christchurch,KC03910,John Anderson,,2010 2011,invercargill,duv:642920,duv:250461,FALSE,FALSE
+"same first name, similar surname",KC00123,John McConnell,1956,1988 1991,waimate,KC03049,John O'Connell,,2006,christchurch,duv:1540724,duv:643492,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC03328,Jon II Merwood,,2008 2012,auckland,KC03586,John Merwood,,2009 2010 2012 2013,auckland,duv:368225,duv:119796,,
+"same surname, short form of first name",KC03186,Jon Scott,,2007,oamaru,KC05030,Jonathan Scott,1979,2019,christchurch,duv:641723,duv:1113704,FALSE,FALSE
+"same first name, similar surname",KC02407,Julian Real,1971,2003 2005,dunedin,KC06941,Julian Read,,2023 2024,,duv:642436,duv:2124729,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC03465,Karen Willcox,,2008,auckland,KC03466,Karen Willcox,,2008,auckland,name:karen willcox|F,name:karen willcox|F|2,,
+"same name, conflicting year of birth or edition",KC02827,Karinne Gillespie,,2005 2006 2008 2009 2011,auckland,KC03467,Karinne Gillespie,,2008,auckland,duv:250451,name:karinne gillespie|F|2,,
+"same name, conflicting year of birth or edition",KC06870,Kelly Randall,1978,2022,,KC07326,Kelly Randall,1972,2024,,duv:1101220,duv:2145875,,
+"same name, conflicting year of birth or edition",KC00141,Kenneth Pearce,1950,1988,otautau,KC00279,Kenneth Pearce,1953,1989,otautau,duv:1540741,duv:1541352,,
+"same first name, similar surname",KC02833,Kenton Winckles,,2005 2007,te anau,KC02982,Kenton Winkles,,2006,,duv:641693,duv:643451,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC04738,Kim Hughes,1972,2014,auckland,KC07015,Kim Hughes,1982,2023,,duv:423280,duv:820711,,
+"same surname, short form of first name",KC01988,Liz Thomas,1961,2000,christchurch,KC07547,Lizzie Thomas,,2025,,duv:643225,duv:2530993,FALSE,FALSE
+"same name, 22 seasons apart",KC02269,Mark Allen,1961,2002,murchison,KC07222,Mark Allen,,2024,,duv:643084,duv:2274225,,
+"same first name, similar surname",KC03802,Mark Connell,,2010 2014,tauranga/waihi beach,KC07322,Mark Cornell,1965,2024,,duv:254244,duv:2124910,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC05227,Mark Gray,1976,2016,gore,KC05481,Mark Gray,1961,2017,gore,duv:910730,duv:57279,,
+"same name, 14 seasons apart",KC00645,Mark Green,,1992 1993 1995 1997 1998 1999,te anau,KC04436,Mark Green,1973,2013 2014 2015,invercargill/sydney,name:mark green|M,duv:388920,,
+"same name, conflicting year of birth or edition",KC00260,Mark Howard,1969,1989 1990 1991 2000 2001 2003 2004,dunedin/mosgiel,KC05953,Mark Howard,1960,2019,dunedin,duv:642538,duv:746386,,
+"same first name, similar surname",KC00667,Mark Sanders,,1992 1993 1997,christchurch,KC04820,Mark Saunders,,2014,ashburton,name:mark sanders|M,duv:640654,FALSE,FALSE
+"same name, but the name belongs to more than one person",KC00558,Mark Smith,1962,1991,christchurch,KC00700,Mark Smith,,1992 1993,christchurch,duv:1542914,name:mark smith|M,,
+"same name, conflicting year of birth or edition",KC00558,Mark Smith,1962,1991,christchurch,KC04460,Mark Smith,1975,2013,auckland,duv:1542914,duv:480656,,
+"same name, but the name belongs to more than one person",KC00558,Mark Smith,1962,1991,christchurch,KC04798,Mark Smith,,2014,alexandra,duv:1542914,duv:640638,,
+"same name, but the name belongs to more than one person",KC00700,Mark Smith,,1992 1993,christchurch,KC04460,Mark Smith,1975,2013,auckland,name:mark smith|M,duv:480656,,
+"same name, but the name belongs to more than one person",KC00700,Mark Smith,,1992 1993,christchurch,KC04798,Mark Smith,,2014,alexandra,name:mark smith|M,duv:640638,,
+"same name, but the name belongs to more than one person",KC04460,Mark Smith,1975,2013,auckland,KC04798,Mark Smith,,2014,alexandra,duv:480656,duv:640638,,
+"same first name, similar surname",KC00565,Mark Winder,1953,1991,christchurch,KC02921,Mark Winter,,2006 2008,wellington,duv:1542920,duv:95372,FALSE,FALSE
+"same first name and surname, extra name in one",KC00766,Mary Kirk-Anderson,,2001 2014 2018,christchurch,KC03066,Mary Anderson,,2006 2007,greymouth,duv:640727,duv:641752,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC05946,Mathew Williams,1975,2019,wellington,KC06222,Mathew Williams,1970,2020 2022 2024,,duv:910195,duv:1536500,,
+"same name, 12 seasons apart",KC02924,Matt Sumpter,,2006 2008,auckland/aucklans,KC06448,Matt Sumpter,,2020,,duv:107922,name:matt sumpter|M,,
+"same name, conflicting year of birth or edition",KC05116,Michael Brown,1979,2015,christchurch,KC05651,Michael Brown,1968,2017,christchurch,duv:637786,duv:883911,,
+"same name, conflicting year of birth or edition",KC03432,Michael Caird,,2008,auckland,KC03468,Michael Caird,,2008,auckland,duv:641615,name:michael caird|M|2,,
+"same surname, short form of first name",KC03721,Michael Walker,,2010,auckland,KC05482,Mike Walker,,2017,arrowtown,duv:167457,duv:1039868,FALSE,FALSE
+"same first name, similar surname",KC00792,Mike Reid,,1993,dunedin,KC02254,Mike Reed,1969,2002,te anau,name:mike reid|M,duv:643074,FALSE,FALSE
+"same surname, short form of first name",KC03345,Mike White,,2008,wellington,KC06449,Michael White,,2020,,duv:641543,name:michael white|M,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC03329,Murray Coates,,2008,christchurch,KC03445,Murray Coates,,2008,christchurch,name:murray coates|M,duv:641630,,
+"same name, conflicting year of birth or edition",KC05083,Naoki Matsumura,1979,2015 2016 2018 2019 2021 2022 2024 2025,queenstown,KC05580,Naoki Matsumura,1969,2017,queenstown,duv:752862,duv:309577,,
+"same name, conflicting year of birth or edition",KC03443,Natalie Hogg,,2008,auckland,KC03469,Natalie Hogg,,2008,wellington,duv:641627,name:natalie hogg|F|2,,
+"same first name, similar surname",KC03913,Nathan Mawkes,,2010,auckland,KC04457,Nathan Fawkes,1983,2013,rockingham,duv:254340,duv:21763,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC01746,Nicholas Humphries,,1998 2017,christchurch/te anau,KC05318,Nicholas Humphries,1997,2016 2023 2025,te anau,name:nicholas humphries|M,duv:910802,,
+"same first name, similar surname",KC01234,Nick Boyes,1976,2003 2005,christchurch,KC06383,Nick Boyens,,2020 2021,queenstown,duv:642315,duv:1536593,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC05998,Nigel Riley,1959,2019 2020 2021,wellington,KC06775,Nigel Riley,1966,2022 2023 2024 2025,,duv:1121658,duv:1730889,,
+"same surname, similar first name",KC01734,Paul Martin,,1998 1999,christchurch,KC05197,Raul Castro Martin,1976,2016,spain,name:paul martin|M,duv:199787,FALSE,FALSE
+"same first name, similar surname",KC01833,Peter Green,,1999,wanganui,KC04269,Peter Breen,,2012 2014,alexandra,name:peter green|M,duv:368091,FALSE,FALSE
+"same surname, short form of first name",KC02654,Rebecca Williams,1973,2004,auckland,KC06364,Bec Williams,,2020,,duv:642622,duv:1311233,FALSE,FALSE
+"same first name, similar surname",KC03522,Richard Anderson,1973,2009,auckland,KC07041,Richard Henderson,,2023,,duv:99359,duv:2124792,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC04489,Richard Young,1960,2013 2014 2020 2022 2023,christchurch,KC05424,Richard Young,1991,2017,christchurch,duv:480677,duv:1026188,,
+"same name, conflicting year of birth or edition",KC04489,Richard Young,1960,2013 2014 2020 2022 2023,christchurch,KC05951,Richard Young,1963,2019,christchurch,duv:480677,duv:786649,,
+"same name, conflicting year of birth or edition",KC05424,Richard Young,1991,2017,christchurch,KC05951,Richard Young,1963,2019,christchurch,duv:1026188,duv:786649,,
+"same name, 18 seasons apart",KC02162,Sia Svendsen,1977,2002,christchurch,KC06455,Sia Svendsen,,2020,,duv:643001,name:sia svendsen|F,,
+"same name, 20 seasons apart",KC02517,Simon Hall,1971,2004 2005,christchurch,KC07542,Simon Hall,,2025,,duv:642310,duv:2531068,,
+"same name, conflicting year of birth or edition",KC07406,Sophie Richardson,1998,2024,,KC07675,Sophie Richardson,1992,2025,,duv:2120882,duv:2333152,,
+"same surname, short form of first name",KC02519,Stephen Smith,1950,2004 2005 2007,dunedin/christchurch,KC04363,Steve Smith,,2012,winton,duv:641684,duv:368176,FALSE,FALSE
+"same surname, short form of first name",KC00639,Steve Bentley,,1992 1993 1995 1996 1999,dunedin,KC05008,Stephen Bentley,,2015,te anau,name:steve bentley|M,duv:752806,FALSE,FALSE
+"same surname, short form of first name",KC01652,Stuart Taylor,,1997,dunedin,KC02665,Stewart Taylor,1975,2004,havelock north,name:stuart taylor|M,duv:642630,FALSE,FALSE
+"same first name, similar surname",KC05087,Susan MacLachlan,,2015,christchurch,KC05333,Susan McLachlan,1972,2016,auckland,duv:752865,duv:509758,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC00032,Terry McDonald,1946,1988 1989,invercargill,KC06991,Terry McDonald,1974,2023,,duv:1540623,duv:1552493,,
+"same name, conflicting year of birth or edition",KC01936,Tim Anderson,1951,2000,riverton,KC02278,Timothy Anderson,1970,2002 2003 2004 2005 2007,invercargill/christchurch,duv:643173,duv:641739,,
+"same name, but the name belongs to more than one person",KC01936,Tim Anderson,1951,2000,riverton,KC02709,Tim J. Anderson,,2005 2006 2007,christchurch,duv:643173,duv:167529,,
+"same first name, similar surname",KC01936,Tim Anderson,1951,2000,riverton,KC05864,Tim Andersen,,2018,whangarei,duv:643173,duv:1221148,FALSE,FALSE
+"same first name, similar surname",KC02583,Tim Barker,1974,2004 2005,te anau,KC06986,Tim Harker,,2023 2024,,duv:642398,duv:2124754,FALSE,FALSE
+"same name, conflicting year of birth or edition",KC02278,Timothy Anderson,1970,2002 2003 2004 2005 2007,invercargill/christchurch,KC02709,Tim J. Anderson,,2005 2006 2007,christchurch,duv:641739,duv:167529,,
+"same surname, short form of first name",KC00351,Timothy Graham,1964,1990,dunedin,KC04985,Tim Graham,1963,2015,rangiora,duv:1542149,duv:241272,FALSE,FALSE
+"same first name, similar surname",KC00153,Tony Good,1953,1989 1990 2014,christchurch,KC01999,Tony Hood,,2001,timaru,duv:640701,duv:643512,FALSE,FALSE
+"same name, 18 seasons apart",KC01403,Warren Ross,,1996,queenstown,KC04724,Warren Ross,,2014 2015,wyndham,name:warren ross|M,duv:640542,,
+"same name, but the name belongs to more than one person",KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,duv:643165,name:wayne green|M,,
+"same name, conflicting year of birth or edition",KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,KC03220,Wayne Green,1971,2007 2008 2009 2010 2012 2013,invercargill/sydney,duv:643165,duv:254318,,
+"same name, but the name belongs to more than one person",KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,KC03220,Wayne Green,1971,2007 2008 2009 2010 2012 2013,invercargill/sydney,name:wayne green|M,duv:254318,,
+"same name, conflicting year of birth or edition",KC01318,Wayne Jones,,1995 1996,invercargill,KC01392,Wayne Jones,,1995 1996,christchurch,name:wayne jones|M,name:wayne jones|M|2,,
+"same surname, short form of first name",KC04607,Will Styles,1984,2013,invercargill,KC06457,William Styles,,2020,,duv:341567,name:william styles|M,FALSE,FALSE
+"same name, but the name belongs to more than one person",KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,duv:642657,name:william henstock|M,,
+"same name, conflicting year of birth or edition",KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,KC06311,William Henstock,1997,2020 2022 2023 2024,,duv:642657,duv:1536546,,
+"same name, conflicting year of birth or edition",KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,KC06311,William Henstock,1997,2020 2022 2023 2024,,name:william henstock|M,duv:1536546,,

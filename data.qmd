@@ -51,9 +51,10 @@ results |>
 Each runner has a `person_id`, such as `KC00001`, that stays the same when the data is rebuilt.
 
 1. Results that share a DUV runner number belong to one runner.
-2. Results with exactly the same name and sex are merged when nothing conflicts: no two results in one race, birth years within one year, and no gap over ten years unless the town or birth year also matches. The `r big(nrow(merged))` merges from this step and the next are listed in `identity_merged.csv`.
+2. Results with exactly the same name and sex are merged when nothing conflicts: no two results in one race, birth years within one year, and no gap over ten years unless the town or birth year also matches. The `r big(nrow(merged))` merges from steps 2 to 4 are listed in `identity_merged.csv`.
 3. Most 1994 results, where the first name is unknown, are linked by surname and town as described above.
-4. Everything weaker stays separate and goes on a review list of `r big(nrow(review))` possible duplicates. That covers short forms such as Mike and Michael, similar spellings, long gaps, surname-only results and conflicting birth years.
+4. Similar names, meaning short forms such as Mike and Michael or likely misspellings, are merged only with supporting evidence: the same birth year or the same small town, results within ten years, similar speed, and no other candidate. Among pairs known to be different people, fewer than 1 in 200 pass this test.
+5. Everything weaker stays separate and goes on a review list of `r big(nrow(review))` possible duplicates. That covers similar names without enough evidence, long gaps, surname-only results and conflicting birth years.
 
 Decisions made by hand go in `data/manual_links.csv` and are applied on the next build.
 
@@ -61,7 +62,7 @@ Decisions made by hand go in `data/manual_links.csv` and are applied on the next
 people |>
   count(id_status) |>
   mutate(Meaning = recode_values(id_status,
-    "ok" ~ "No known duplicate", "auto_merged" ~ "Merged automatically on an exact name, or on surname and town for 1994",
+    "ok" ~ "No known duplicate", "auto_merged" ~ "Merged automatically by one of the rules above",
     "manual_merge" ~ "Merged by hand", "surname_only" ~ "First name unknown (1994)",
     "needs_review" ~ "May have a duplicate, or share a name with someone else"
   )) |>

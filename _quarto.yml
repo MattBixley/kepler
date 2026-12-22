@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: _site
+  render: ["*.qmd"]
+  resources:
+    - data/*.csv
+  post-render: Rscript scripts/04_build_app.R
+
+website:
+  title: "Kepler Challenge results"
+  description: "Unofficial results archive for the Kepler Challenge mountain run, Te Anau, New Zealand"
+  repo-url: https://github.com/MattBixley/kepler
+  repo-actions: [issue]
+  navbar:
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: explore.qmd
+        text: Explore results
+      - href: data.qmd
+        text: Data and methods
+  page-footer: "Unofficial. Results from the Kepler Challenge and DUV Ultra Marathon Statistics."
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+
+execute:
+  echo: false
+  warning: false
+  message: false

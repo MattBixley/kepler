@@ -1,0 +1,20 @@
+Package: kepler
+Title: Kepler Challenge Results
+Version: 0.1.0
+Description: Lists the R packages used by this project so that GitHub Actions
+    can install them. This is not an installable package.
+Imports:
+    bslib,
+    dplyr (>= 1.2.0),
+    DT,
+    knitr,
+    plotly,
+    readxl,
+    rmarkdown,
+    rvest,
+    shiny,
+    shinylive,
+    stringdist,
+    stringi,
+    testthat,
+    tidyverse

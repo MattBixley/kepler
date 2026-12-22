@@ -1,0 +1,81 @@
+---
+title: "Data and methods"
+---
+
+```{r}
+library(tidyverse)
+editions <- read_csv("data/editions.csv", show_col_types = FALSE)
+results <- read_csv("data/results.csv", show_col_types = FALSE, guess_max = 20000)
+people <- read_csv("data/people.csv", show_col_types = FALSE, guess_max = 20000)
+review <- read_csv("data/identity_review.csv", show_col_types = FALSE)
+merged <- read_csv("data/identity_merged.csv", show_col_types = FALSE)
+finished <- filter(results, status == "finished")
+pct <- \(x) scales::percent(x, accuracy = 1)
+big <- \(x) format(x, big.mark = ",")
+```
+
+This is an unofficial archive. If your result or name is wrong, or you want your entry changed or removed, please [open an issue](https://github.com/MattBixley/kepler/issues).
+
+## Sources
+
+- The [Kepler Challenge results page](https://keplerchallenge.co.nz/kepler-challenge-results/) publishes spreadsheets for 1988 to 2021. They include home towns, bib numbers and some non-finishers.
+- [DUV Ultra Marathon Statistics](https://statistik.d-u-v.org/eventdetail.php?event=119803) (Deutsche Ultramarathon-Vereinigung) lists finishers for 1988 to 1992 and 2000 to 2025. It adds year of birth, nationality and its own runner numbers.
+
+Where both sources have a runner, the row uses the DUV name and time. `name_official` keeps the race's spelling, and `time_conflict` marks times that differ by more than two seconds.
+
+```{r}
+results |>
+  filter(status == "finished") |>
+  mutate(source = recode_values(source, "both" ~ "Both", "duv" ~ "DUV only", "official" ~ "Race only")) |>
+  count(season, source) |>
+  pivot_wider(names_from = source, values_from = n, values_fill = 0) |>
+  left_join(summarise(finished, `Year of birth known` = pct(mean(!is.na(yob))), .by = season), by = "season") |>
+  left_join(transmute(editions, season, Course = str_to_sentence(course)), by = "season") |>
+  arrange(desc(season)) |>
+  rename(Year = season) |>
+  knitr::kable(caption = "Finishers by source")
+```
+
+## Things to know
+
+- **Year** is the race year. The 2021 race was postponed to 15 January 2022 and is still counted as 2021.
+- **Course changes.** The race lists 2004, 2019, 2020 and 2026 as adjusted courses. Records and best times on this site leave those years out.
+- **Age is approximate.** Only the year of birth is known, so `age` is race year minus birth year and can be one year too high. A birth year found in one result is applied to all of that runner's results. Age is known for `r pct(mean(!is.na(finished$age)))` of finishes.
+- **2026 is not included yet.** Those results are only on SportSplits, which blocks automated downloads.
+- **1990 names.** The race's 1990 spreadsheet has the wrong first name for many runners, although surnames and times agree with DUV. This site uses the DUV name, and `name_conflict` marks those rows.
+- **1994 names.** The first names in the race's 1994 spreadsheet are also wrong, and there is no second source to correct them. Those runners are listed by surname only, apart from the two winners.
+- **Non-finishers are incomplete.** They appear only in some of the race's spreadsheets from 2008 onwards.
+
+## How runners are identified
+
+Each runner has a `person_id`, such as `KC00001`, that stays the same when the data is rebuilt.
+
+1. Results that share a DUV runner number belong to one runner.
+2. Results with exactly the same name and sex are merged when nothing conflicts: no two results in one race, birth years within one year, and no gap over ten years unless the town or birth year also matches. These `r big(nrow(merged))` merges are listed in `identity_merged.csv`.
+3. Everything weaker stays separate and goes on a review list of `r big(nrow(review))` possible duplicates. That covers short forms such as Mike and Michael, similar spellings, long gaps, surname-only results and conflicting birth years.
+
+Decisions made by hand go in `data/manual_links.csv` and are applied on the next build.
+
+```{r}
+people |>
+  count(id_status) |>
+  mutate(Meaning = recode_values(id_status,
+    "ok" ~ "No known duplicate", "auto_merged" ~ "Merged automatically on an exact name",
+    "manual_merge" ~ "Merged by hand", "surname_only" ~ "First name unknown (1994)",
+    "needs_review" ~ "May have a duplicate, or share a name with someone else"
+  )) |>
+  transmute(Status = id_status, Meaning, Runners = big(n)) |>
+  knitr::kable(caption = "Identity status of runners")
+```
+
+## Downloads
+
+| File | Contents |
+|---|---|
+| [results.csv](data/results.csv) | One row per runner per race |
+| [people.csv](data/people.csv) | One row per runner |
+| [editions.csv](data/editions.csv) | One row per race year |
+| [identity_merged.csv](data/identity_merged.csv) | Automatic merges and the reason for each |
+| [identity_review.csv](data/identity_review.csv) | Possible duplicates waiting for a decision |
+
+The results belong to their sources. Please credit the Kepler Challenge and DUV if you use them.

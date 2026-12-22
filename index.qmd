@@ -1,0 +1,99 @@
+---
+title: "Kepler Challenge results"
+---
+
+```{r}
+library(tidyverse)
+library(plotly)
+
+editions <- read_csv("data/editions.csv", show_col_types = FALSE)
+results <- read_csv("data/results.csv", show_col_types = FALSE, guess_max = 20000)
+people <- read_csv("data/people.csv", show_col_types = FALSE, guess_max = 20000)
+
+finished <- results |>
+  filter(status == "finished") |>
+  mutate(field = recode_values(sex, "F" ~ "Women", "M" ~ "Men"))
+sex_colours <- c(Women = "#f47230", Men = "#257de0")
+format_time <- \(s) sprintf("%d:%02d:%02d", s %/% 3600, (s %% 3600) %/% 60, s %% 60)
+big <- \(x) format(x, big.mark = ",")
+quiet_axis <- \(title, ...) list(title = title, gridcolor = "#e6e5e1", zeroline = FALSE, ...)
+```
+
+The [Kepler Challenge](https://keplerchallenge.co.nz/) is a 60 km mountain run around the Kepler Track in Fiordland, New Zealand. This site collects **`r big(nrow(finished))` finishes** by **`r big(sum(people$finishes > 0))` runners** across `r nrow(editions)` races, `r min(editions$season)` to `r max(editions$season)`.
+
+[Explore results by year or runner](explore.qmd){.btn .btn-primary} [How the data was built](data.qmd){.btn .btn-outline-primary}
+
+## Finishers each year
+
+```{r}
+finished |>
+  count(season, field) |>
+  mutate(field = factor(field, c("Men", "Women"))) |>
+  plot_ly(
+    x = ~season, y = ~n, color = ~field, colors = sex_colours, type = "bar",
+    marker = list(line = list(color = "white", width = 1)),
+    text = ~ paste0(season, " ", field, ": ", n), textposition = "none", hoverinfo = "text"
+  ) |>
+  layout(barmode = "stack", xaxis = list(title = "Race year"), yaxis = quiet_axis("Finishers"),
+    legend = list(orientation = "h", y = 1.12)) |>
+  config(displayModeBar = FALSE)
+```
+
+## Winning and median times
+
+Solid lines are winners and dotted lines are the median finisher. Open markers are adjusted courses (`r editions |> filter(course == "adjusted") |> pull(season) |> str_flatten_comma(last = " and ")`), where times are not comparable.
+
+```{r}
+times <- finished |>
+  filter(!is.na(time_s)) |>
+  summarise(Winner = min(time_s), Median = median(time_s), .by = c(season, course, field)) |>
+  pivot_longer(c(Winner, Median), names_to = "measure", values_to = "time_s") |>
+  arrange(season) |>
+  mutate(
+    series = paste(field, str_to_lower(measure)), hours = time_s / 3600,
+    label = paste0(season, " ", series, ": ", format_time(round(time_s)), if_else(course == "adjusted", " (adjusted course)", ""))
+  )
+
+# Standard years are joined by a line; adjusted years are separate points.
+chart <- plot_ly()
+for (s in unique(times$series)) {
+  d <- filter(times, series == s)
+  colour <- sex_colours[[d$field[1]]]
+  standard <- complete(filter(d, course == "standard"), season = full_seq(times$season, 1))
+  chart <- chart |>
+    add_trace(data = standard, x = ~season, y = ~hours, type = "scatter", mode = "lines+markers", name = s,
+      legendgroup = s, connectgaps = FALSE, text = ~label, hoverinfo = "text",
+      line = list(color = colour, width = 2, dash = if (d$measure[1] == "Median") "dot" else "solid"),
+      marker = list(color = colour, size = 8)) |>
+    add_trace(data = filter(d, course == "adjusted"), x = ~season, y = ~hours, type = "scatter", mode = "markers",
+      legendgroup = s, showlegend = FALSE, text = ~label, hoverinfo = "text",
+      marker = list(color = colour, size = 9, symbol = "circle-open", line = list(width = 2)))
+}
+chart |>
+  layout(xaxis = list(title = "Race year", showgrid = FALSE), yaxis = quiet_axis("Finish time (hours)"),
+    legend = list(orientation = "h", y = 1.12)) |>
+  config(displayModeBar = FALSE)
+```
+
+## Winners
+
+```{r}
+finished |>
+  filter(position_sex == 1) |>
+  arrange(desc(season)) |>
+  transmute(season, field, winner = str_glue("{name} ({format_time(time_s)})"), course) |>
+  summarise(winner = str_flatten(winner, " and "), .by = c(season, course, field)) |>
+  pivot_wider(names_from = field, values_from = winner) |>
+  transmute(Year = season, Women, Men, Course = str_to_sentence(course)) |>
+  knitr::kable()
+```
+
+## Most finishes
+
+```{r}
+people |>
+  slice_max(finishes, n = 15) |>
+  transmute(Runner = name, Finishes = finishes, First = first_season, Latest = last_season,
+    `Best time` = format_time(best_time_s)) |>
+  knitr::kable()
+```

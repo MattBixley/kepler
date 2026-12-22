@@ -43,6 +43,10 @@ split,duv:333,name:jane doe|F,Different people
 
 Then run `scripts/03_build_data.R`. Keep `data/person_registry.csv` in git: it is what keeps each `person_id` stable.
 
+## Add a birth year
+
+Add a row to `data/birth_years.csv` with the runner's `identity_key` from `data/results.csv`. Use the year only, never a full date of birth, and set `estimated` to `TRUE` if it is worked out from a reported age. Then run `scripts/03_build_data.R`.
+
 ## Credit
 
 Results come from the Kepler Challenge Organising Committee and [DUV Ultra Marathon Statistics](https://statistik.d-u-v.org/), and belong to them.

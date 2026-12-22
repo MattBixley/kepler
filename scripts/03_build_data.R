@@ -100,6 +100,14 @@ records <- records |>
     str_c("duv:", duv_runner_id)
   ))
 
+# Birth years found by hand replace whatever the source has.
+birth_years <- read_csv("data/birth_years.csv", col_types = "ccilc")
+unknown <- setdiff(birth_years$identity_key, records$identity_key)
+if (length(unknown)) stop("Unknown keys in data/birth_years.csv: ", str_flatten_comma(unknown))
+records <- records |>
+  left_join(select(birth_years, identity_key, yob_manual = yob, estimated), by = "identity_key") |>
+  mutate(yob = coalesce(yob_manual, yob))
+
 manual <- read_csv("data/manual_links.csv", col_types = "cccc")
 splits <- manual |> filter(action == "split") |> mutate(p = pair_key(key_a, key_b)) |> pull(p)
 keys <- summarise_keys(records)
@@ -150,7 +158,13 @@ records <- records |>
   arrange(season) |>
   mutate(
     name = if_else(name_unreliable & any(!name_unreliable), last(name[!name_unreliable]), name),
-    person_yob = suppressWarnings(as.integer(names(which.max(table(yob))))[1]),
+    person_yob = coalesce(
+      first(yob_manual, na_rm = TRUE), suppressWarnings(as.integer(names(which.max(table(yob))))[1])
+    ),
+    yob_source = case_when(
+      is.na(person_yob) ~ NA, any(estimated, na.rm = TRUE) ~ "estimated", any(!is.na(yob_manual)) ~ "supplied",
+      .default = "duv"
+    ),
     .by = person_id
   )
 
@@ -177,7 +191,7 @@ results <- records |>
   mutate(position_sex = if_else(status == "finished" & !is.na(time_s), min_rank(time_s), NA), .by = c(season, status, sex)) |>
   transmute(
     season, person_id, name, sex, status, position, position_sex, time_s, course,
-    yob = person_yob,
+    yob = person_yob, yob_source,
     # Only the year of birth is known. Races are in early December, so this is
     # right unless the birthday falls later that month. Using the season, not the
     # race date, also suits the 2021 race, which was run in January 2022.
@@ -189,7 +203,7 @@ results <- records |>
 people <- results |>
   arrange(desc(season)) |>
   summarise(
-    name = first(name), sex = first(na.omit(sex)), yob = first(yob),
+    name = first(name), sex = first(na.omit(sex)), yob = first(yob), yob_source = first(yob_source),
     name_variants = str_flatten(unique(na.omit(c(name, name_official[!name_conflict & !name_unreliable]))), "; "),
     # Starts include DNF but not DNS. A finish needs a finish time.
     starts = sum(status %in% c("finished", "DNF")),

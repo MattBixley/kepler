@@ -27,7 +27,7 @@ top_ten <- function(who) {
     cat("\n\n### ", who, " ", g, "\n\n", sep = "")
     veterans |>
       filter(field == who, age_group == g, rank <= 10) |>
-      transmute(Rank = rank, Name = name, Time = format_time(time_s), Age = age, Year = season) |>
+      transmute(Rank = rank, Name = name, Time = format_time(time_s), Age = if_else(yob_source == "estimated", str_c("about ", age), as.character(age)), Year = season) |>
       knitr::kable(align = "rlrrr") |>
       print()
   }

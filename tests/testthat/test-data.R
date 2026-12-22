@@ -79,3 +79,11 @@ test_that("finish counts include only runs with a finish time", {
   expect_equal(check$first_season, check$first)
   expect_equal(check$last_season, check$last)
 })
+
+test_that("birth years added by hand are used", {
+  added <- read_table("birth_years.csv")
+  used <- results |> distinct(identity_key, yob, yob_source) |> inner_join(added, by = "identity_key", suffix = c("", "_added"))
+  expect_equal(nrow(used), nrow(added))
+  expect_equal(used$yob, used$yob_added)
+  expect_equal(used$yob_source == "estimated", used$estimated)
+})

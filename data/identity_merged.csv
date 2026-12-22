@@ -141,7 +141,7 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town, similar time",KC01242,Parr,,1994,christchurch,KC01242,Nigel Parr,,1995,christchurch,name:1994_parr|M,name:nigel parr|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00456,Pascoe,,1994,auckland,KC00456,Kerry Pascoe,1958,1991 2002 2003,auckland,name:1994_pascoe|M,duv:79065,,TRUE
 "first name unknown, same surname and town, similar time",KC00506,Penniall,,1994,invercargill,KC00506,Peter Penniall,1949,1991,invercargill,name:1994_penniall|M,duv:1542869,,TRUE
-"first name unknown, same surname and town, similar time",KC00774,Peskett,,1994,dunedin,KC00774,Andrew Peskett,,1993,dunedin,name:1994_peskett|M,name:andrew peskett|M,,TRUE
+"first name unknown, same surname and town, similar time",KC00774,Peskett,,1994,dunedin,KC00774,Andrew Peskett,1969,1993,dunedin,name:1994_peskett|M,name:andrew peskett|M,,TRUE
 "first name unknown, same surname and town, similar time",KC01472,Peters,,1994,timaru,KC01472,Mark Peters,,1996,timaru,name:1994_peters|M,name:mark peters|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00848,Petty,,1994,christchurch,KC00848,Stephen Petty,,1993 1995 1996 1997 1999,christchurch,name:1994_petty|M,name:stephen petty|M,,TRUE
 "same surname, short form of first name, same town",KC02468,Phillip Everest,1959,2003 2004 2005 2006 2007 2011 2012 2015,ashburton,KC02468,Phil Everest,,2018,ashburton,duv:250423,name:phil everest|M,FALSE,TRUE

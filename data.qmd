@@ -40,7 +40,7 @@ results |>
 
 - **Year** is the race year. The 2021 race was postponed to 15 January 2022 and is still counted as 2021.
 - **Course changes.** The race lists 2004, 2019, 2020 and 2026 as adjusted courses. 1997 was also different: runners went to Iris Burn and back. Records and best times on this site leave those years out.
-- **Age is approximate.** Only the year of birth is known, so `age` is race year minus birth year and can be one year too high. A birth year found in one result is applied to all of that runner's results. Age is known for `r pct(mean(!is.na(finished$age)))` of finishes.
+- **Age is approximate.** Only the year of birth is known, so `age` is race year minus birth year and can be one year too high. A birth year found in one result is applied to all of that runner's results. Some birth years were added by hand and are listed in `birth_years.csv`; `yob_source` shows where each one came from, and `estimated` means worked out from an age in a news report. Age is known for `r pct(mean(!is.na(finished$age)))` of finishes.
 - **2026 is not included yet.** Those results are only on SportSplits, which blocks automated downloads.
 - **1990 names.** The race's 1990 spreadsheet has the wrong first name for many runners, although surnames and times agree with DUV. This site uses the DUV name, and `name_conflict` marks those rows.
 - **1994 names.** The first names in the race's 1994 spreadsheet are also wrong, and there is no second source to correct them. A runner is linked to someone with the same surname, sex and town when that is the only candidate, they raced within five years, and their times are within about 20%. The same rule was tested on 1993 and 1995 to 1998 with first names hidden, and it was right for 925 of 928 runners. The rest are listed by surname only. `name_unreliable` marks all of these rows.
@@ -78,6 +78,7 @@ people |>
 | [results.csv](data/results.csv) | One row per runner per race |
 | [people.csv](data/people.csv) | One row per runner |
 | [editions.csv](data/editions.csv) | One row per race year |
+| [birth_years.csv](data/birth_years.csv) | Birth years added by hand |
 | [identity_merged.csv](data/identity_merged.csv) | Automatic merges and the reason for each |
 | [identity_review.csv](data/identity_review.csv) | Possible duplicates waiting for a decision |
 

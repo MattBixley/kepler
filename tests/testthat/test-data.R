@@ -104,3 +104,12 @@ test_that("only people who started are recorded", {
   expect_setequal(results$status, c("finished", "DNF"))
   expect_false("dns" %in% names(editions))
 })
+
+test_that("wrong first names from the 1994 sheet are not shown as variants", {
+  corrected <- read_table("name_corrections.csv")
+  rows <- results |> semi_join(corrected, by = c("season", "time_s"))
+  wrong <- rows |> filter(name_conflict)
+  expect_true(all(c("Neil Burrow", "Sandra Mewett") %in% wrong$name))
+  variants <- people$name_variants[match(wrong$person_id, people$person_id)]
+  expect_false(any(str_detect(variants, fixed(wrong$name_official))))
+})

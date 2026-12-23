@@ -216,7 +216,11 @@ results <- records |>
     # race date, also suits the 2021 race, which was run in January 2022.
     age = season - yob,
     city, country, club, bib, source, source_match, name_official = na_if(name_official, ""),
-    time_conflict, name_conflict, name_unreliable, sex_conflict, identity_key
+    time_conflict,
+    # A corrected 1994 first name means the recorded one was wrong, so it is not a variant.
+    name_conflict = name_conflict | (season %in% bad_first_name_seasons & !name_unreliable & !is.na(name_official) &
+      !names_compatible(normalise_name(name), normalise_name(name_official))),
+    name_unreliable, sex_conflict, identity_key
   )
 
 people <- results |>

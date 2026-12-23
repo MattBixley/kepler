@@ -1490,7 +1490,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1994,KC00948,Cameron,M,finished,21,21,20852,standard,,,,Dunedin,,,,official,,Tony Cameron,FALSE,FALSE,TRUE,FALSE,name:1994_cameron|M
 1994,KC00949,Hill,M,finished,22,22,20868,standard,,,,Christchurch,,,,official,,David Hill,FALSE,FALSE,TRUE,FALSE,name:1994_hill|M
 1994,KC00563,Ross Telfer,M,finished,23,23,20882,standard,1958,duv,36,Invercargill,,,,official,,Mark Telfer,FALSE,FALSE,TRUE,FALSE,name:1994_telfer|M
-1994,KC00785,Neil Burrow,M,finished,24,24,21133,standard,1962,duv,32,Dunedin,,,,official,,Geoff Burrow,FALSE,FALSE,TRUE,FALSE,name:1994_burrow|M
+1994,KC00785,Neil Burrow,M,finished,24,24,21133,standard,1962,duv,32,Dunedin,,,,official,,Geoff Burrow,FALSE,FALSE,FALSE,FALSE,name:neil burrow|M
 1994,KC00166,Bruce Robertson,M,finished,25,25,21154,standard,1959,duv,35,Mosgiel,,,,official,,Robert Robertson,FALSE,FALSE,TRUE,FALSE,name:1994_robertson|M
 1994,KC00953,Palm,M,finished,26,26,21231,standard,,,,Queenstown,,,,official,,Lawerence Palm,FALSE,FALSE,TRUE,FALSE,name:1994_palm|M
 1994,KC00647,Peter Tutty,M,finished,27,27,21361,standard,1965,duv,29,Dunedin,,,,official,,Eric Tutty,FALSE,FALSE,TRUE,FALSE,name:1994_tutty|M

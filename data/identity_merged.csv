@@ -21,7 +21,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town, similar time",KC00670,Brown,,1994,invercargill,KC00670,Herbie Brown,,1992 1993 1995 1996 1997,invercargill,name:1994_brown|M,name:herbie brown|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00687,Bruce,,1994,winton,KC00687,Lincoln Bruce,,1992 1995,winton,name:1994_bruce|M,name:lincoln bruce|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00710,Burnett,,1994,invercargill,KC00710,David Burnett,,1992 1993 1995 1997 1998 1999,invercargill,name:1994_burnett|M,name:david burnett|M,,TRUE
-"first name unknown, same surname and town, similar time",KC00785,Burrow,,1994,dunedin,KC00785,Neil Burrow,,1993 1995 1996 1997 1998 1999,dunedin,name:1994_burrow|M,name:neil burrow|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00919,Butel,,1994,cromwell,KC00919,Joanne Butel,,1993 1995,cromwell,name:1994_butel|F,name:joanne butel|F,,TRUE
 "first name unknown, same surname and town, similar time",KC00882,Callander,,1994,invercargill,KC00882,Andrew Callander,,1993 1995 1996 1997,invercargill,name:1994_callander|M,name:andrew callander|M,,TRUE
 "same surname, similar first name, same town",KC05962,Carl Beeby,,2019,timaru,KC05962,Karl Beeby,1986,2020 2021,timaru,duv:1345845,duv:1536510,FALSE,TRUE
@@ -574,7 +573,7 @@ same name,KC05120,Mike Jones,,2015,north shore city,KC05120,Mike Jones,1982,2025
 "same name, same town",KC00171,Murray Cairns,1957,1989 1990 1991 1992,dunedin,KC00171,Murray Cairns,,1993,dunedin,duv:1541267,name:murray cairns|M,,
 "same name, same town",KC00108,Murray Thomas,1962,1988 1989 1990 1991 2000 2001 2002 2003 2004 2005 2006 2007 2009 2016 2017 2018 2019 2021 2025,alexandra/doha/rolleston,KC00108,Murray Thomas,,1992 1993 1995 1996 1997 1998 1999,alexandra,duv:254401,name:murray thomas|M,,
 "same name, same town",KC01310,Nathan Facer,,1995 1996,nsw,KC01310,Nathan Facer,1971,2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2022 2023 2024 2025,nsw/helena valley/sydney/perth,name:nathan facer|M,duv:99363,,
-"same name, same town",KC00785,Neil Burrow,,1993 1995 1996 1997 1998 1999,dunedin,KC00785,Neil Burrow,1962,2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2022 2023 2024 2025,dunedin,name:neil burrow|M,duv:99343,,
+"same name, same town",KC00785,Neil Burrow,,1993 1994 1995 1996 1997 1998 1999,dunedin,KC00785,Neil Burrow,1962,2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2022 2023 2024 2025,dunedin,name:neil burrow|M,duv:99343,,
 "same name, same year of birth, same town",KC00037,Neil Coaley,1956,1988 1989 2002 2003,invercargill,KC00037,Neil Coakley,1956,1991,invercargill,duv:642880,duv:1542874,,
 "same name, same town",KC00037,Neil Coaley,1956,1988 1989 2002 2003,invercargill,KC00037,Neil Coaley,,1992 1993 1995 1996 1997,invercargill,duv:642880,name:neil coaley|M,,
 "same name, same town",KC00531,Neil Cowie,1945,1991,invercargill,KC00531,Neil Cowie,,1995 1997,invercargill,duv:1542889,name:neil cowie|M,,

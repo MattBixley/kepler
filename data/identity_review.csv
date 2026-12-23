@@ -153,7 +153,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same surname, short form of first name",KC00639,Steve Bentley,,1992 1993 1995 1996 1999,dunedin,KC05008,Stephen Bentley,,2015,te anau,name:steve bentley|M,duv:752806,FALSE,FALSE
 "same surname, short form of first name",KC01652,Stuart Taylor,,1997,dunedin,KC02665,Stewart Taylor,1975,2004,havelock north,name:stuart taylor|M,duv:642630,FALSE,FALSE
 "same first name, similar surname",KC05087,Susan MacLachlan,,2015,christchurch,KC05333,Susan McLachlan,1972,2016,auckland,duv:752865,duv:509758,FALSE,FALSE
-"same name, 20 seasons apart",KC01673,Terry Davis,,1998,dunedin,KC07705,Terry Davis,1972,2018 2022,cromwell,name:terry davis|M,duv:792022,,
 "same name, conflicting year of birth or edition",KC00032,Terry McDonald,1946,1988 1989,invercargill,KC06991,Terry McDonald,1974,2023,,duv:1540623,duv:1552493,,
 "same name, conflicting year of birth or edition",KC01936,Tim Anderson,1951,2000,riverton,KC02278,Timothy Anderson,1970,2002 2003 2004 2005 2007,invercargill/christchurch,duv:643173,duv:641739,,
 "same name, but the name belongs to more than one person",KC01936,Tim Anderson,1951,2000,riverton,KC02709,Tim J. Anderson,,2005 2006 2007,christchurch,duv:643173,duv:167529,,

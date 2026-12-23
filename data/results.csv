@@ -2705,7 +2705,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1998,KC00054,Ian Thorne,M,finished,25,21,22438,standard,1949,duv,49,Te Anau,,,,official,,Ian Thorne,FALSE,FALSE,FALSE,FALSE,name:ian thorne|M
 1998,KC01402,Doug Fox,M,finished,26,22,22439,standard,,,,Invercargill,,,,official,,Doug Fox,FALSE,FALSE,FALSE,FALSE,name:doug fox|M
 1998,KC00785,Neil Burrow,M,finished,27,23,22496,standard,1962,duv,36,Dunedin,,,,official,,Neil Burrow,FALSE,FALSE,FALSE,FALSE,name:neil burrow|M
-1998,KC01673,Terry Davis,M,finished,28,24,22569,standard,,,,Dunedin,,,,official,,Terry Davis,FALSE,FALSE,FALSE,FALSE,name:terry davis|M
+1998,KC01673,Terry Davis,M,finished,28,24,22569,standard,1972,duv,26,Dunedin,,,,official,,Terry Davis,FALSE,FALSE,FALSE,FALSE,name:terry davis|M
 1998,KC01674,Rob Oosthuizen,M,finished,29,25,22594,standard,,,,Invercargill,,,,official,,Rob Oosthuizen,FALSE,FALSE,FALSE,FALSE,name:rob oosthuizen|M
 1998,KC00649,Dave Gower-Rudman,M,finished,30,26,22658,standard,1958,duv,40,Hamilton,,,,official,,Dave Gower-Rudman,FALSE,FALSE,FALSE,FALSE,name:dave gower rudman|M
 1998,KC01526,Andrea Priestley,F,finished,31,5,22665,standard,,,,Christchurch,,,,official,,Andrea Priestley,FALSE,FALSE,FALSE,FALSE,name:andrea priestley|F
@@ -10462,7 +10462,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2018,KC03287,Guy Bonner,M,finished,15,15,21265,standard,1976,duv,42,Dunedin,NZL,,46,both,exact,Guy Bonner,FALSE,FALSE,FALSE,FALSE,duv:107946
 2018,KC05670,Nancy Jiang,F,finished,16,1,21292,standard,1990,duv,28,Queenstown,NZL,,220,both,exact,Nancy Jiang,FALSE,FALSE,FALSE,FALSE,duv:1028481
 2018,KC05409,Margie Campbell,F,finished,17,2,21898,standard,1984,duv,34,Otago,NZL,,72,both,exact,Margie Campbell,FALSE,FALSE,FALSE,FALSE,duv:916349
-2018,KC07705,Terry Davis,M,finished,18,16,22131,standard,1972,duv,46,Cromwell,AUS,,105,both,exact,Terry Davis,FALSE,FALSE,FALSE,FALSE,duv:792022
+2018,KC01673,Terry Davis,M,finished,18,16,22131,standard,1972,duv,46,Cromwell,AUS,,105,both,exact,Terry Davis,FALSE,FALSE,FALSE,FALSE,duv:792022
 2018,KC03708,Grant Guise,M,finished,19,17,22154,standard,1980,duv,38,Dunedin,NZL,,173,both,exact,Grant Guise,FALSE,FALSE,FALSE,FALSE,duv:95360
 2018,KC04958,Kieran Philip,M,finished,20,18,22310,standard,1982,duv,36,Cromwell,NZL,,331,both,exact,Kieran Philip,FALSE,FALSE,FALSE,FALSE,duv:752775
 2018,KC05671,Sam Dowthwaite,M,finished,21,19,22549,standard,,,,Australia,CAN,,115,both,exact,Sam Dowthwaite,FALSE,FALSE,FALSE,FALSE,duv:240421
@@ -12265,7 +12265,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2022,KC06699,Tim Ensor,M,finished,29,27,22737,standard,1979,duv,43,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1440948
 2022,KC06700,Alex McFarlane,M,finished,30,28,23087,standard,1985,duv,37,,GBR,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:550446
 2022,KC06701,Sam Burridge,M,finished,31,29,23136,standard,1983,duv,39,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:538509
-2022,KC07705,Terry Davis,M,finished,32,30,23204,standard,1972,duv,50,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:792022
+2022,KC01673,Terry Davis,M,finished,32,30,23204,standard,1972,duv,50,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:792022
 2022,KC06702,Matthew Rush,M,finished,33,31,23357,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1835433
 2022,KC06231,Michelle Ashley,F,finished,34,3,23533,standard,1992,duv,30,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1536506
 2022,KC06703,Michael Mitchell,M,finished,35,32,23780,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1835434

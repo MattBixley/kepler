@@ -920,7 +920,7 @@ KC00925,Keith Johnson,M,,,Keith Johnson,1,1,1993,1993,35306,297,ok
 KC00926,Ian Duncan,M,,,Ian Duncan,1,1,1993,1993,35370,298,needs_review
 KC00927,Tony Conway,M,,,Tony Conway,3,3,1993,1996,34305,263,ok
 KC00928,Brent Hills,M,,,Brent Hills,1,1,1993,1993,37495,303,ok
-KC00934,Were,M,,,Were,1,1,1994,1994,19028,7,surname_only
+KC00934,Richard Were,M,,,Richard Were,1,1,1994,1994,19028,7,ok
 KC00948,Cameron,M,,,Cameron,1,1,1994,1994,20852,21,surname_only
 KC00949,Hill,M,,,Hill,1,1,1994,1994,20868,22,surname_only
 KC00953,Palm,M,,,Palm,1,1,1994,1994,21231,26,surname_only
@@ -1077,7 +1077,7 @@ KC01279,Jamie Sinclair,M,1955,duv,Jamie Sinclair,10,10,1995,2005,23876,41,auto_m
 KC01280,Craig McCallum,M,,,Craig McCallum,2,2,1994,1995,24459,98,auto_merged
 KC01281,Bruce Winter,M,,,Bruce Winter,6,6,1994,1999,22207,16,auto_merged
 KC01282,Craig Ramsay,M,,,Craig Ramsay,2,2,1995,1996,24719,102,needs_review
-KC01283,Andrea Murray,F,,,Andrea Murray,6,6,1994,1999,20974,12,needs_review
+KC01283,Andrea Murray,F,1971,duv,Andrea Murray,8,8,1994,2002,20974,12,needs_review
 KC01284,Nancy Rehrer,F,,,Nancy Rehrer,1,1,1995,1995,24823,106,ok
 KC01285,Graham Sutherland,M,,,Graham Sutherland,1,1,1995,1995,24831,108,ok
 KC01286,Glenn Tadman,M,,,Glenn Tadman,1,1,1995,1995,24865,109,ok
@@ -1785,7 +1785,6 @@ KC01991,Bob Webster,M,1953,duv,Bob Webster; Robert Webster,2,2,2001,2003,20852,9
 KC01992,John Fitch,M,1964,duv,John Fitch,6,6,2001,2016,20244,5,ok
 KC01993,Eric Biloud,M,,,Eric Biloud,1,1,2001,2001,21234,12,ok
 KC01994,Marcus O'Melley,M,,,"Marcus O'Melley; Marcus O,Malley",1,1,2001,2001,21392,13,ok
-KC01995,Andrea Murray,F,1971,duv,Andrea Murray,2,2,2001,2002,21779,14,needs_review
 KC01996,Desmond O'Regan,M,1960,duv,Desmond O'Regan,2,2,2001,2003,21396,17,ok
 KC01997,Eveline Coombe,F,,,Eveline Coombe,2,2,2001,2008,22271,19,ok
 KC01998,Wayne Atkins,M,,,Wayne Atkins,1,1,2001,2001,22293,20,ok
@@ -2489,7 +2488,7 @@ KC02699,Stephen Blum,M,1957,duv,Stephen Blum,2,2,2004,2005,40697,381,ok
 KC02700,Stuart Cook,M,1974,duv,Stuart Cook,1,1,2004,2004,,384,ok
 KC02701,Gregory Ross Buchanan,M,1952,duv,Gregory Ross Buchanan; Gregory R Buchanan,1,1,2004,2004,,388,ok
 KC02702,Martin Cox,M,1969,duv,Martin Cox,2,2,2005,2012,18297,2,auto_merged
-KC02703,Todd Stevens,M,,,Todd Stevens,1,1,2005,2005,19432,3,ok
+KC02703,Todd Stevens,M,1970,supplied,Todd Stevens,1,1,2005,2005,19432,3,ok
 KC02704,Jacob Roberts,M,,,Jacob Roberts,1,1,2005,2005,19485,4,ok
 KC02705,Ian Thomas,M,,,Ian Thomas,1,1,2005,2005,19853,5,ok
 KC02706,Lee Moreton,M,1973,duv,Lee Moreton,5,5,2005,2009,20122,5,auto_merged

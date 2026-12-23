@@ -53,10 +53,9 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same surname, similar first name",KC01822,Alistair Campbell,,1999,dunedin,KC02937,Alastair Campbell,,2006,wellington,name:alistair campbell|M,duv:643427,FALSE,FALSE
 "same name, 17 seasons apart",KC00707,Alistair Cross,,1992,dunedin,KC03483,Alistair Cross,,2009,lower hutt,name:alistair cross|M,duv:99315,,
 "same name, conflicting year of birth or edition",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC00782,Andrea Murray,,1998,christchurch,name:andrea murray|F,name:andrea murray|F|2,,
-"same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F,duv:642970,,
 "same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC00782,Andrea Murray,1964,2003,christchurch,name:andrea murray|F,duv:175286,,
-"same name, but the name belongs to more than one person",KC00782,Andrea Murray,,1998,christchurch,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F|2,duv:642970,,
-"same name, conflicting year of birth or edition",KC01995,Andrea Murray,1971,2001 2002,invercargill,KC00782,Andrea Murray,1964,2003,christchurch,duv:642970,duv:175286,,
+"same name, but the name belongs to more than one person",KC00782,Andrea Murray,,1998,christchurch,KC01283,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F|2,duv:642970,,
+"same name, conflicting year of birth or edition",KC01283,Andrea Murray,1971,2001 2002,invercargill,KC00782,Andrea Murray,1964,2003,christchurch,duv:642970,duv:175286,,
 "same name, conflicting year of birth or edition",KC04260,Andrew Marshall,1967,2012,derbyshire,KC05674,Andrew Marshall,1976,2018,derbyshire,duv:368083,duv:513866,,
 "same surname, similar first name",KC02809,Andrew Mitchell,1973,2005,auckland,KC06301,Andre Mitchell,,2020,,duv:642428,duv:1536542,FALSE,FALSE
 "same first name, similar surname",KC01691,Andrew Peart,1968,2000 2001 2002 2003,auckland,KC03368,Andrew Pears,,2008,wreys bush,duv:642808,duv:641562,FALSE,FALSE

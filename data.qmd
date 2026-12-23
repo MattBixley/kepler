@@ -44,7 +44,7 @@ results |>
 - **2026 is not included yet.** Those results are only on SportSplits, which blocks automated downloads. Naomi Lang won in 4:40:32 and Timothy Jorgensen in 4:03:43, the fastest known times on the alternate course. The race's list of champions shows a different time for Naomi Lang (4:03:28), which is a mistake.
 - **1990 names.** The race's 1990 spreadsheet has the wrong first name for many runners, although surnames and times agree with DUV. This site uses the DUV name, and `name_conflict` marks those rows.
 - **1994 names.** The first names in the race's 1994 spreadsheet are also wrong, and there is no second source to correct them. A runner is linked to someone with the same surname, sex and town when that is the only candidate, they raced within five years, and their times are within about 20%. The same rule was tested on 1993 and 1995 to 1998 with first names hidden, and it was right for 925 of 928 runners. The rest are listed by surname only. `name_unreliable` marks all of these rows.
-- **Finish counts** include only runs with a finish time. `starts` adds DNFs. DNS entries are kept in `results.csv` but not counted in either.
+- **Finish counts** include only runs with a finish time. `starts` adds DNFs, which are only recorded for 2008 to 2018, 2020 and 2021. Entrants who did not start are not recorded.
 - **Non-finishers are incomplete.** They appear only in some of the race's spreadsheets from 2008 onwards.
 
 ## How runners are identified

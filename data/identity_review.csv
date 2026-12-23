@@ -54,10 +54,9 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same name, 17 seasons apart",KC00707,Alistair Cross,,1992,dunedin,KC03483,Alistair Cross,,2009,lower hutt,name:alistair cross|M,duv:99315,,
 "same name, conflicting year of birth or edition",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC00782,Andrea Murray,,1998,christchurch,name:andrea murray|F,name:andrea murray|F|2,,
 "same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F,duv:642970,,
-"same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC02316,Andrea Murray,1964,2003,christchurch,name:andrea murray|F,duv:175286,,
+"same name, but the name belongs to more than one person",KC01283,Andrea Murray,,1995 1996 1997 1998 1999,invercargill,KC00782,Andrea Murray,1964,2003,christchurch,name:andrea murray|F,duv:175286,,
 "same name, but the name belongs to more than one person",KC00782,Andrea Murray,,1998,christchurch,KC01995,Andrea Murray,1971,2001 2002,invercargill,name:andrea murray|F|2,duv:642970,,
-"same name, but the name belongs to more than one person",KC00782,Andrea Murray,,1998,christchurch,KC02316,Andrea Murray,1964,2003,christchurch,name:andrea murray|F|2,duv:175286,,
-"same name, conflicting year of birth or edition",KC01995,Andrea Murray,1971,2001 2002,invercargill,KC02316,Andrea Murray,1964,2003,christchurch,duv:642970,duv:175286,,
+"same name, conflicting year of birth or edition",KC01995,Andrea Murray,1971,2001 2002,invercargill,KC00782,Andrea Murray,1964,2003,christchurch,duv:642970,duv:175286,,
 "same name, conflicting year of birth or edition",KC04260,Andrew Marshall,1967,2012,derbyshire,KC05674,Andrew Marshall,1976,2018,derbyshire,duv:368083,duv:513866,,
 "same surname, similar first name",KC02809,Andrew Mitchell,1973,2005,auckland,KC06301,Andre Mitchell,,2020,,duv:642428,duv:1536542,FALSE,FALSE
 "same first name, similar surname",KC01691,Andrew Peart,1968,2000 2001 2002 2003,auckland,KC03368,Andrew Pears,,2008,wreys bush,duv:642808,duv:641562,FALSE,FALSE
@@ -66,16 +65,12 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same surname, similar first name",KC00013,Barry Anderson,1953,1988,mosgiel,KC03827,Garry Anderson,,2010,auckland,duv:1540595,duv:254269,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC02541,Ben Taylor,1974,2004 2008,christchurch/queenstown,KC07211,Ben Taylor,1984,2024,,duv:107960,duv:1550441,,
 "same surname, short form of first name",KC00090,Bill Baker,1940,1988,christchurch,KC05733,William Shaw Baker,,2018,rangiora,duv:1539555,duv:1221072,FALSE,FALSE
-"same name, but the name belongs to more than one person",KC01745,Brian Sheppard,,1998 1999,te anau,KC01954,Brian Sheppard,1949,2000 2002 2003 2004 2007 2008 2012 2013,te anau,name:brian sheppard|M,duv:368222,,
-"same name, but the name belongs to more than one person",KC01745,Brian Sheppard,,1998 1999,te anau,KC03462,Brian Sheppard,,2008,te anau,name:brian sheppard|M,name:brian sheppard|M|2,,
-"same name, conflicting year of birth or edition",KC01954,Brian Sheppard,1949,2000 2002 2003 2004 2007 2008 2012 2013,te anau,KC03462,Brian Sheppard,,2008,te anau,duv:368222,name:brian sheppard|M|2,,
 "same first name, similar surname",KC01525,Bruce Henderson,,1997,ashburton,KC04870,Bruce Anderson,,2014,wellington,name:bruce henderson|M,duv:269529,FALSE,FALSE
 "same first name, similar surname",KC03433,Cameron Hall,,2008 2010,te anau/queenstown,KC04814,Cameron Hill,,2014,te puke,duv:254298,duv:640651,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC03327,Charles Cooper,1966,2008 2012 2013 2014,auckland,KC03585,Charles Cooper,1974,2009 2010,auckland,duv:368171,duv:119797,,
 "same name, 15 seasons apart",KC00760,Chris Jones,,1992,christchurch,KC03224,Chris Jones,,2007,wellington,name:chris jones|M,duv:641765,,
 "same name, conflicting year of birth or edition",KC04566,Chris Martin,1970,2013,tauranga,KC07556,Chris Martin,1982,2025,,duv:480737,duv:2223460,,
 "same first name, similar surname",KC02896,Chris Oates,,2006,bluff,KC04813,Chris Yates,1975,2014,sydney,duv:643406,duv:36620,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC03431,Clark Todd,,2008,auckland,KC03463,Clark Todd,,2008,auckland,duv:641614,name:clark todd|M|2,,
 "same surname, short form of first name",KC01790,Daniel Barger,,1999,usa,KC03477,Dan Barger,1965,2009,san jose,name:daniel barger|M,duv:48728,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC01677,Daniel Wallace,,1998,christchurch,KC04839,Daniel Wallace,1987,2014 2015,christchurch,name:daniel wallace|M,duv:640669,,
 "same surname, short form of first name",KC06530,Danny Brown,1985,2021,auckland,KC07288,Dan Brown,,2024,,duv:1199136,duv:746117,FALSE,FALSE
@@ -94,9 +89,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same first name, similar surname",KC03161,Eddie O'Conner,,2007,lower hutt,KC03766,Eddie Oconnor,,2010,wellington,duv:641701,duv:254211,FALSE,FALSE
 "same surname, short form of first name",KC05093,Elizabeth Goer,1981,2015,hamilton,KC05396,Liz Goer,,2016,auckland,duv:637701,name:liz goer|F,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC06888,Eugene Joubert,1968,2022,,KC07663,Eugene Joubert,1959,2025,,duv:1126675,duv:1856049,,
-"same name, conflicting year of birth or edition",KC03455,Gabriella Guy,1979,2008 2010 2011,auckland,KC03464,Gabriella Guy,,2008,auckland,duv:250448,name:gabriella guy|F|2,,
-"same name, but the name belongs to more than one person",KC03455,Gabriella Guy,1979,2008 2010 2011,auckland,KC03701,Gabriella Guy,,2009,auckland,duv:250448,name:gabriella guy|F,,
-"same name, but the name belongs to more than one person",KC03464,Gabriella Guy,,2008,auckland,KC03701,Gabriella Guy,,2009,auckland,name:gabriella guy|F|2,name:gabriella guy|F,,
 "same surname, similar first name",KC00074,Gary Anderson,1951,1988 1989,gore,KC03827,Garry Anderson,,2010,auckland,duv:1540670,duv:254269,FALSE,FALSE
 "same name, but the name belongs to more than one person",KC01861,Graeme Wilson,,1999,queentown,KC01956,Graeme Wilson,1950,2000,queentown,name:graeme wilson|M,duv:643194,,
 "same name, but the name belongs to more than one person",KC01861,Graeme Wilson,,1999,queentown,KC06592,Graeme Wilson,1982,2021,auckland,name:graeme wilson|M,duv:1730823,,
@@ -109,7 +101,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same name, 20 seasons apart",KC01431,Hamish Robb,,1996,timaru,KC05282,Hamish Robb,1976,2016,queenstown,name:hamish robb|M,duv:910776,,
 "same name, conflicting year of birth or edition",KC00191,Ian Robinson,1935,1989,waihi beach,KC05981,Ian Robinson,1971,2019,yeronga,duv:1541281,duv:684490,,
 "same first name, similar surname",KC05510,Jacob Smyth,,2017,edendale,KC07497,Jacob Smith,,2025,,duv:998602,duv:2531062,FALSE,FALSE
-"same name, conflicting year of birth or edition",KC06387,James Rees,1987,2020 2021,wellington,KC06677,James Rees,,2021,auckland,duv:1536596,name:james rees|M|2,,
 "same surname, similar first name",KC01807,Janice Paynter,,1999,auckland,KC05949,Janine Paynter,1970,2019,tauranga,name:janice paynter|F,duv:912953,FALSE,FALSE
 "same name, 11 seasons apart",KC03479,Jason Brown,1975,2009,lower hutt,KC06250,Jason Brown,,2020,,duv:99310,duv:1536517,,
 "same name, conflicting year of birth or edition",KC00023,John Hasson,1953,1988,christchurch,KC00537,John Hasson,1963,1991,christchurch,duv:1540607,duv:1542894,,
@@ -119,7 +110,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same surname, short form of first name",KC03186,Jon Scott,,2007,oamaru,KC05030,Jonathan Scott,1979,2019,christchurch,duv:641723,duv:1113704,FALSE,FALSE
 "same first name, similar surname",KC02407,Julian Real,1971,2003 2005,dunedin,KC06941,Julian Read,,2023 2024,,duv:642436,duv:2124729,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC03465,Karen Willcox,,2008,auckland,KC03466,Karen Willcox,,2008,auckland,name:karen willcox|F,name:karen willcox|F|2,,
-"same name, conflicting year of birth or edition",KC02827,Karinne Gillespie,,2005 2006 2008 2009 2011,auckland,KC03467,Karinne Gillespie,,2008,auckland,duv:250451,name:karinne gillespie|F|2,,
 "same name, conflicting year of birth or edition",KC06870,Kelly Randall,1978,2022,,KC07326,Kelly Randall,1972,2024,,duv:1101220,duv:2145875,,
 "same name, conflicting year of birth or edition",KC00141,Kenneth Pearce,1950,1988,otautau,KC00279,Kenneth Pearce,1953,1989,otautau,duv:1540741,duv:1541352,,
 "same first name, similar surname",KC02833,Kenton Winckles,,2005 2007,te anau,KC02982,Kenton Winkles,,2006,,duv:641693,duv:643451,FALSE,FALSE
@@ -140,15 +130,12 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same first name, similar surname",KC00565,Mark Winder,1953,1991,christchurch,KC02921,Mark Winter,,2006 2008,wellington,duv:1542920,duv:95372,FALSE,FALSE
 "same first name and surname, extra name in one",KC00766,Mary Kirk-Anderson,,2001 2014 2018,christchurch,KC03066,Mary Anderson,,2006 2007,greymouth,duv:640727,duv:641752,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC05946,Mathew Williams,1975,2019,wellington,KC06222,Mathew Williams,1970,2020 2022 2024,,duv:910195,duv:1536500,,
-"same name, 12 seasons apart",KC02924,Matt Sumpter,,2006 2008,auckland/aucklans,KC06448,Matt Sumpter,,2020,,duv:107922,name:matt sumpter|M,,
 "same name, conflicting year of birth or edition",KC05116,Michael Brown,1979,2015,christchurch,KC05651,Michael Brown,1968,2017,christchurch,duv:637786,duv:883911,,
-"same name, conflicting year of birth or edition",KC03432,Michael Caird,,2008,auckland,KC03468,Michael Caird,,2008,auckland,duv:641615,name:michael caird|M|2,,
 "same surname, short form of first name",KC03721,Michael Walker,,2010,auckland,KC05482,Mike Walker,,2017,arrowtown,duv:167457,duv:1039868,FALSE,FALSE
 "same first name, similar surname",KC00792,Mike Reid,,1993,dunedin,KC02254,Mike Reed,1969,2002,te anau,name:mike reid|M,duv:643074,FALSE,FALSE
 "same surname, short form of first name",KC03345,Mike White,,2008,wellington,KC06449,Michael White,,2020,,duv:641543,name:michael white|M,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC03329,Murray Coates,,2008,christchurch,KC03445,Murray Coates,,2008,christchurch,name:murray coates|M,duv:641630,,
 "same name, conflicting year of birth or edition",KC05083,Naoki Matsumura,1979,2015 2016 2018 2019 2021 2022 2024 2025,queenstown,KC05580,Naoki Matsumura,1969,2017,queenstown,duv:752862,duv:309577,,
-"same name, conflicting year of birth or edition",KC03443,Natalie Hogg,,2008,auckland,KC03469,Natalie Hogg,,2008,wellington,duv:641627,name:natalie hogg|F|2,,
 "same first name, similar surname",KC03913,Nathan Mawkes,,2010,auckland,KC04457,Nathan Fawkes,1983,2013,rockingham,duv:254340,duv:21763,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC01746,Nicholas Humphries,,1998 2017,christchurch/te anau,KC05318,Nicholas Humphries,1997,2016 2023 2025,te anau,name:nicholas humphries|M,duv:910802,,
 "same first name, similar surname",KC01234,Nick Boyes,1976,2003 2005,christchurch,KC06383,Nick Boyens,,2020 2021,queenstown,duv:642315,duv:1536593,FALSE,FALSE
@@ -166,6 +153,7 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same surname, short form of first name",KC00639,Steve Bentley,,1992 1993 1995 1996 1999,dunedin,KC05008,Stephen Bentley,,2015,te anau,name:steve bentley|M,duv:752806,FALSE,FALSE
 "same surname, short form of first name",KC01652,Stuart Taylor,,1997,dunedin,KC02665,Stewart Taylor,1975,2004,havelock north,name:stuart taylor|M,duv:642630,FALSE,FALSE
 "same first name, similar surname",KC05087,Susan MacLachlan,,2015,christchurch,KC05333,Susan McLachlan,1972,2016,auckland,duv:752865,duv:509758,FALSE,FALSE
+"same name, 20 seasons apart",KC01673,Terry Davis,,1998,dunedin,KC07705,Terry Davis,1972,2018 2022,cromwell,name:terry davis|M,duv:792022,,
 "same name, conflicting year of birth or edition",KC00032,Terry McDonald,1946,1988 1989,invercargill,KC06991,Terry McDonald,1974,2023,,duv:1540623,duv:1552493,,
 "same name, conflicting year of birth or edition",KC01936,Tim Anderson,1951,2000,riverton,KC02278,Timothy Anderson,1970,2002 2003 2004 2005 2007,invercargill/christchurch,duv:643173,duv:641739,,
 "same name, but the name belongs to more than one person",KC01936,Tim Anderson,1951,2000,riverton,KC02709,Tim J. Anderson,,2005 2006 2007,christchurch,duv:643173,duv:167529,,
@@ -179,7 +167,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same name, conflicting year of birth or edition",KC00149,Wayne Green,1946,1988 1990 1991 2000,invercargill,KC03220,Wayne Green,1971,2007 2008 2009 2010 2012 2013,invercargill/sydney,duv:643165,duv:254318,,
 "same name, but the name belongs to more than one person",KC00691,Wayne Green,,1992 1995 1996 1997 1998,invercargill,KC03220,Wayne Green,1971,2007 2008 2009 2010 2012 2013,invercargill/sydney,name:wayne green|M,duv:254318,,
 "same name, conflicting year of birth or edition",KC01318,Wayne Jones,,1995 1996,invercargill,KC01392,Wayne Jones,,1995 1996,christchurch,name:wayne jones|M,name:wayne jones|M|2,,
-"same surname, short form of first name",KC04607,Will Styles,1984,2013,invercargill,KC06457,William Styles,,2020,,duv:341567,name:william styles|M,FALSE,FALSE
 "same name, but the name belongs to more than one person",KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,duv:642657,name:william henstock|M,,
 "same name, conflicting year of birth or edition",KC00145,William Henstock,1941,1988 1989 1990 1991 2004,invercargill,KC06311,William Henstock,1997,2020 2022 2023 2024,,duv:642657,duv:1536546,,
 "same name, conflicting year of birth or edition",KC00772,William Henstock,,1992 1993 1995 1996 1997 1998 1999,invercargill,KC06311,William Henstock,1997,2020 2022 2023 2024,,name:william henstock|M,duv:1536546,,

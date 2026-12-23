@@ -88,7 +88,9 @@ records <- full_join(
     # A birth year that makes the runner a small child is a source error.
     yob = if_else(season - yob < 12, NA, yob),
     country, club, city, bib, duv_runner_id
-  )
+  ) |>
+  # Entrants who did not start are not recorded.
+  filter(status != "DNS")
 
 # ---- Identity ----
 records <- records |>
@@ -198,12 +200,12 @@ editions <- full_join(
     # 58 km. The length of the 1997 course is not known.
     distance_km = case_when(course == "standard" ~ 60, course_note == alternate_route ~ 58),
     conditions = unname(conditions[as.character(season)]),
-    starters = finished + DNF, finishers = finished, dnf = DNF, dns = DNS, duv_event_id
+    starters = finished + DNF, finishers = finished, dnf = DNF, duv_event_id
   )
 
 results <- records |>
   left_join(select(editions, season, race_date, course), by = "season") |>
-  arrange(season, factor(status, c("finished", "DNF", "DNS")), time_s, name) |>
+  arrange(season, factor(status, c("finished", "DNF")), time_s, name) |>
   mutate(position = if_else(status == "finished" & !is.na(time_s), min_rank(time_s), NA), .by = c(season, status)) |>
   mutate(position_sex = if_else(status == "finished" & !is.na(time_s), min_rank(time_s), NA), .by = c(season, status, sex)) |>
   transmute(
@@ -222,7 +224,7 @@ people <- results |>
   summarise(
     name = first(name), sex = first(na.omit(sex)), yob = first(yob), yob_source = first(yob_source),
     name_variants = str_flatten(unique(na.omit(c(name, name_official[!name_conflict & !name_unreliable]))), "; "),
-    # Starts include DNF but not DNS. A finish needs a finish time.
+    # Starts include DNF. A finish needs a finish time.
     starts = sum(status %in% c("finished", "DNF")),
     finishes = sum(status == "finished" & !is.na(time_s)),
     first_season = if (finishes > 0) min(season[!is.na(time_s)]) else NA,

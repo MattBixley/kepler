@@ -1127,6 +1127,7 @@ name:steen knudsen|M,KC00779
 duv:400171,KC00780
 name:colin rolfe|M,KC00780
 name:john mckenzie|M,KC00781
+duv:175286,KC00782
 name:1994_devine|F,KC00782
 name:andrea devine|F,KC00782
 name:andrea murray|F|2,KC00782
@@ -2037,7 +2038,6 @@ name:james ure|M,KC01670
 name:joel baker|M,KC01671
 duv:643119,KC01672
 name:jenni adams|F,KC01672
-duv:792022,KC01673
 name:terry davis|M,KC01673
 name:rob oosthuizen|M,KC01674
 name:claire sykes|F,KC01675
@@ -2131,6 +2131,7 @@ name:rodney north|M,KC01742
 duv:643456,KC01743
 name:scott norman|M,KC01743
 name:vanessa lukes|F,KC01744
+duv:368222,KC01745
 name:brian sheppard|M,KC01745
 name:nicholas humphries|M,KC01746
 name:helen fox|F,KC01747
@@ -2405,7 +2406,6 @@ duv:643191,KC01951
 duv:642897,KC01952
 duv:642447,KC01953
 duv:643566,KC01953
-duv:368222,KC01954
 duv:643193,KC01955
 duv:643194,KC01956
 duv:643195,KC01957
@@ -2776,7 +2776,6 @@ duv:642814,KC02312
 name:chris geddes|M,KC02313
 duv:390527,KC02314
 duv:38140,KC02315
-duv:175286,KC02316
 duv:167464,KC02317
 duv:250178,KC02318
 duv:642816,KC02319
@@ -3945,6 +3944,7 @@ duv:250469,KC03452
 duv:641634,KC03453
 duv:641636,KC03454
 duv:250448,KC03455
+name:gabriella guy|F,KC03455
 duv:641637,KC03456
 duv:641640,KC03457
 duv:641641,KC03458
@@ -4192,7 +4192,6 @@ duv:254512,KC03697
 duv:254513,KC03698
 name:brendan meredith|M,KC03699
 name:dezma mcgregor|F,KC03700
-name:gabriella guy|F,KC03701
 name:graeme hill|M,KC03702
 name:harvey griggs|M,KC03703
 name:oringa barach|F,KC03704
@@ -8267,3 +8266,4 @@ duv:2274213,KC07701
 duv:2531050,KC07702
 duv:1664626,KC07703
 duv:2531051,KC07704
+duv:792022,KC07705

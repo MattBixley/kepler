@@ -73,7 +73,7 @@ test_that("finish counts include only runs with a finish time", {
     summarise(n = n(), first = min(season), last = max(season), .by = person_id)
   check <- left_join(people, timed, by = "person_id")
   expect_equal(check$finishes, coalesce(check$n, 0))
-  started <- results |> filter(status != "DNS") |> count(person_id, name = "started")
+  started <- results |> count(person_id, name = "started")
   check <- left_join(check, started, by = "person_id")
   expect_equal(check$starts, coalesce(check$started, 0))
   expect_equal(check$first_season, check$first)
@@ -98,4 +98,9 @@ test_that("display names apply to all of a runner's results", {
   used <- inner_join(results, select(shown, person_id, shown_name = name), by = "person_id")
   expect_setequal(used$person_id, shown$person_id)
   expect_equal(used$name, used$shown_name)
+})
+
+test_that("only people who started are recorded", {
+  expect_setequal(results$status, c("finished", "DNF"))
+  expect_false("dns" %in% names(editions))
 })

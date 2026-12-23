@@ -12681,7 +12681,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2023,KC06931,Michael McGleenan,M,finished,20,16,22047,standard,1993,duv,30,,GBR,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1202544
 2023,KC06932,Michael Beckmann,M,finished,21,17,22496,standard,1996,athletics_nz,27,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2124724
 2023,KC04486,James MacMillan Armstrong,M,finished,22,18,22667,standard,1978,duv,45,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:480675
-2023,KC06933,Elina Ussher,F,finished,23,5,22732,standard,1976,athletics_nz,47,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2124725
+2023,KC06933,Elina Ussher,F,finished,23,5,22732,standard,1976,supplied,47,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2124725
 2023,KC02306,Stephen O'Neill,M,finished,24,19,22800,standard,1969,duv,54,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:167511
 2023,KC06229,Jessica Campbell,F,finished,25,6,22925,standard,1986,duv,37,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2052429
 2023,KC06934,Hannah Bartram,F,finished,26,7,22989,standard,2001,athletics_nz,22,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2099602

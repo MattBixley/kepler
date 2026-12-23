@@ -45,8 +45,8 @@ Then run `scripts/03_build_data.R`. Keep `data/person_registry.csv` in git: it i
 
 ## Add a birth year
 
-Add a row to `data/birth_years.csv` with the runner's `identity_key` from `data/results.csv`. Use the year only, never a full date of birth, and set `estimated` to `TRUE` if it is worked out from a reported age. Then run `scripts/03_build_data.R`.
+Add a row to `data/birth_years.csv` with the runner's `identity_key` from `data/results.csv`. Use the year only, never a full date of birth, and set `estimated` to `TRUE` if it is worked out from a reported age. Set `source` to `supplied`, or to `athletics_nz` for an unconfirmed match by name with the Athletics NZ rankings. Then run `scripts/03_build_data.R`.
 
 ## Credit
 
-Results come from the Kepler Challenge Organising Committee and [DUV Ultra Marathon Statistics](https://statistik.d-u-v.org/), and belong to them.
+Results come from the Kepler Challenge Organising Committee and [DUV Ultra Marathon Statistics](https://statistik.d-u-v.org/), and belong to them. Some birth years come from the [Athletics New Zealand rankings](https://www.anzrankings.org.nz/).

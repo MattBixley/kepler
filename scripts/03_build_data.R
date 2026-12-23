@@ -106,12 +106,13 @@ records <- records |>
     str_c("duv:", duv_runner_id)
   ))
 
-# Birth years found by hand replace whatever the source has.
-birth_years <- read_csv("data/birth_years.csv", col_types = "ccilc")
+# Birth years found by hand replace whatever the source has. `source` is "supplied"
+# (confirmed) or "athletics_nz" (matched on name, not confirmed).
+birth_years <- read_csv("data/birth_years.csv", col_types = "ccilcc")
 unknown <- setdiff(birth_years$identity_key, records$identity_key)
 if (length(unknown)) stop("Unknown keys in data/birth_years.csv: ", str_flatten_comma(unknown))
 records <- records |>
-  left_join(select(birth_years, identity_key, yob_manual = yob, estimated), by = "identity_key") |>
+  left_join(select(birth_years, identity_key, yob_manual = yob, estimated, yob_origin = source), by = "identity_key") |>
   mutate(yob = coalesce(yob_manual, yob))
 
 manual <- read_csv("data/manual_links.csv", col_types = "cccc")
@@ -168,7 +169,7 @@ records <- records |>
       first(yob_manual, na_rm = TRUE), suppressWarnings(as.integer(names(which.max(table(yob))))[1])
     ),
     yob_source = case_when(
-      is.na(person_yob) ~ NA, any(estimated, na.rm = TRUE) ~ "estimated", any(!is.na(yob_manual)) ~ "supplied",
+      is.na(person_yob) ~ NA, any(estimated, na.rm = TRUE) ~ "estimated", any(!is.na(yob_manual)) ~ first(yob_origin, na_rm = TRUE),
       .default = "duv"
     ),
     .by = person_id

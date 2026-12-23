@@ -27,7 +27,7 @@ top_ten <- function(who) {
     cat("\n\n### ", who, " ", g, "\n\n", sep = "")
     veterans |>
       filter(field == who, age_group == g, rank <= 10) |>
-      transmute(Rank = rank, Name = name, Time = format_time(time_s), Age = if_else(yob_source == "estimated", str_c("about ", age), as.character(age)), Year = season) |>
+      transmute(Rank = rank, Name = name, Time = format_time(time_s), Age = case_when(yob_source == "estimated" ~ str_c("about ", age), yob_source == "athletics_nz" ~ str_c(age, "\\*"), .default = as.character(age)), Year = season) |>
       knitr::kable(align = "rlrrr") |>
       print()
   }
@@ -52,7 +52,7 @@ veterans |>
 Age comes from year of birth, which is missing for `r scales::percent(mean(is.na(finished$age)), accuracy = 1)` of standard-course finishes, so some fast veterans will not appear. Someone born late in December can be listed one year too old. The adjusted courses of 1997, 2004, 2019 and 2020 are left out. If you know of a missing time, please [open an issue](https://github.com/MattBixley/kepler/issues).
 :::
 
-Each runner appears once per age group, with their best time.
+Each runner appears once per age group, with their best time. An age marked \* uses a birth year matched by name from the Athletics New Zealand rankings, which has not been confirmed.
 
 ## Women
 

@@ -1,9 +1,46 @@
-identity_key,name,yob,estimated,evidence
-name:stuart mills|M,Stuart Mills,1963,FALSE,Supplied by Matt Bixley 2026-12-23
-duv:167509,Carsten Joergensen,1970,FALSE,Supplied by Matt Bixley 2026-12-23
-duv:1039820,Gene Beveridge,1991,FALSE,Supplied by Matt Bixley 2026-12-23
-duv:640515,Stafford Thompson,1980,FALSE,Supplied by Matt Bixley 2026-12-23
-duv:107903,Sam Wreford,1983,FALSE,Supplied by Matt Bixley 2026-12-23
-duv:2124720,Daniel Balchin,1990,FALSE,Supplied by Matt Bixley 2026-12-23
-name:andrew peskett|M,Andrew Peskett,1969,TRUE,Reported as 25 in June 1995 so born 1969 or 1970
-duv:99298,Norman Dunroy,1965,TRUE,Reported as 43 in April 2009 and 45 in April 2011 so born 1965 or early 1966
+identity_key,name,yob,estimated,evidence,source
+name:stuart mills|M,Stuart Mills,1963,FALSE,Supplied by Matt Bixley 2026-12-23,supplied
+duv:167509,Carsten Joergensen,1970,FALSE,Supplied by Matt Bixley 2026-12-23,supplied
+duv:1039820,Gene Beveridge,1991,FALSE,Supplied by Matt Bixley 2026-12-23,supplied
+duv:640515,Stafford Thompson,1980,FALSE,Supplied by Matt Bixley 2026-12-23,supplied
+duv:107903,Sam Wreford,1983,FALSE,Supplied by Matt Bixley 2026-12-23,supplied
+duv:2124720,Daniel Balchin,1990,FALSE,Supplied by Matt Bixley 2026-12-23,supplied
+name:andrew peskett|M,Andrew Peskett,1969,TRUE,Reported as 25 in June 1995 so born 1969 or 1970,supplied
+duv:99298,Norman Dunroy,1965,TRUE,Reported as 43 in April 2009 and 45 in April 2011 so born 1965 or early 1966,supplied
+duv:107908,Paul Crowhurst,1978,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:167448,Shireen Crumpton,1970,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:167451,Ryan Kiesanowski,1983,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:167453,Sarah Coghlan,1984,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:167455,Kristian Day,1990,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:250173,Daniel Clendon,1976,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:250176,Victoria Beck,1982,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:250177,Dallas Wichman,1980,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:250220,Michele Allison,1955,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:250234,Ross McIntyre,1964,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+name:sarah biss|F,Sarah Biss,1977,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:480672,Mark O'Reilly,1974,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:640518,Liam Scopes,1980,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1039943,Kristy Eyles,1983,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1536486,Cameron Goldsmid,1987,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1536487,Chris Lines,1993,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1536492,Devon Beckman,1997,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1536496,Sarah Riceman,1994,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1536511,Sagar Khemani,1992,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+name:sia svendsen|F,Sia Svendsen,1977,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1073357,Genevieve Coffey,1991,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1552569,Richard Ellison,1987,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1706674,Joel Carman,1999,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1523449,Clara Fergus,1997,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2124724,Michael Beckmann,1996,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2124725,Elina Ussher,1976,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2099602,Hannah Bartram,2001,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2124730,Mallory Wordell,1991,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2099608,Maggie Mcinnes,2000,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1393162,Jon Paul Heather,1982,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:588740,Daniel Bennetts,1984,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2314873,Thomas Callan,1995,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:1706707,Glen Chisholm,1983,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2531060,Andrew Curtayne,1987,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2530991,Logan Griffin,1995,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2530995,Fleur Walter,1981,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz
+duv:2531001,Todd Mansfield,1985,FALSE,Same name and sex in the Athletics NZ rankings; not confirmed,athletics_nz

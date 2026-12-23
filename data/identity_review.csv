@@ -160,7 +160,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same name, conflicting year of birth or edition",KC04489,Richard Young,1960,2013 2014 2020 2022 2023,christchurch,KC05424,Richard Young,1991,2017,christchurch,duv:480677,duv:1026188,,
 "same name, conflicting year of birth or edition",KC04489,Richard Young,1960,2013 2014 2020 2022 2023,christchurch,KC05951,Richard Young,1963,2019,christchurch,duv:480677,duv:786649,,
 "same name, conflicting year of birth or edition",KC05424,Richard Young,1991,2017,christchurch,KC05951,Richard Young,1963,2019,christchurch,duv:1026188,duv:786649,,
-"same name, 18 seasons apart",KC02162,Sia Svendsen,1977,2002,christchurch,KC06455,Sia Svendsen,,2020,,duv:643001,name:sia svendsen|F,,
 "same name, 20 seasons apart",KC02517,Simon Hall,1971,2004 2005,christchurch,KC07542,Simon Hall,,2025,,duv:642310,duv:2531068,,
 "same name, conflicting year of birth or edition",KC07406,Sophie Richardson,1998,2024,,KC07675,Sophie Richardson,1992,2025,,duv:2120882,duv:2333152,,
 "same surname, short form of first name",KC02519,Stephen Smith,1950,2004 2005 2007,dunedin/christchurch,KC04363,Steve Smith,,2012,winton,duv:641684,duv:368176,FALSE,FALSE

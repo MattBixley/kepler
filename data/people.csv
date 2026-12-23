@@ -1952,7 +1952,7 @@ KC02158,Iain Miller,M,1971,duv,Iain Miller,1,1,2002,2002,25781,79,ok
 KC02159,Blair Bermingham,M,1957,duv,Blair Bermingham,5,5,2002,2015,23576,41,ok
 KC02160,Wade Rollo,M,1972,duv,Wade Rollo,1,1,2002,2002,26032,83,ok
 KC02161,Mark Carpenter,M,1967,duv,Mark Carpenter,1,1,2002,2002,26068,85,ok
-KC02162,Sia Svendsen,F,1977,duv,Sia Svendsen,1,1,2002,2002,26089,86,needs_review
+KC02162,Sia Svendsen,F,1977,athletics_nz,Sia Svendsen,2,1,2002,2002,26089,86,auto_merged
 KC02163,Terry Mitchell,M,1959,duv,Terry Mitchell,1,1,2002,2002,26287,90,ok
 KC02164,Jim Hawkridge,M,1974,duv,Jim Hawkridge,2,2,2002,2005,21410,14,ok
 KC02165,Lewis Prebble,M,1971,duv,Lewis Prebble,1,1,2002,2002,26343,93,ok
@@ -3047,7 +3047,7 @@ KC03256,Hiroki Ishikawa,M,1975,duv,Hiroki Ishikawa,1,1,2008,2008,19078,5,ok
 KC03257,Terence Bell,M,1979,duv,Terence Bell,3,2,2008,2011,19823,6,auto_merged
 KC03258,Hiroaki Matsunaga,M,1980,duv,Hiroaki Matsunaga,1,1,2008,2008,20263,8,ok
 KC03259,Phil Wood,M,,,Phil Wood,1,1,2008,2008,21044,11,ok
-KC03260,Paul Crowhurst,M,,,Paul Crowhurst,1,1,2008,2008,21150,12,ok
+KC03260,Paul Crowhurst,M,1978,athletics_nz,Paul Crowhurst,1,1,2008,2008,21150,12,ok
 KC03261,Tom Hunt,M,1988,duv,Tom Hunt,5,5,2008,2016,20172,13,ok
 KC03262,James Kuegler,M,1987,duv,James Kuegler,3,3,2008,2025,19284,7,ok
 KC03263,David Craig,M,,,David Craig,1,1,2008,2008,22291,21,ok
@@ -3494,13 +3494,13 @@ KC03706,Whitney Dagg,F,,,Whitney Dagg,4,3,2011,2013,21785,24,auto_merged
 KC03707,Vajin Luke Armstrong,M,1980,duv,Vajin Luke Armstrong; Vajin Armstrong,12,10,2010,2022,17717,1,auto_merged
 KC03708,Grant Guise,M,1980,duv,Grant Guise,7,7,2010,2019,19640,4,ok
 KC03709,James Greenslade-Yeats,M,1984,duv,James Greenslade-Yeats,3,3,2010,2017,20395,7,ok
-KC03710,Shireen Crumpton,F,,,Shireen Crumpton,4,3,2010,2013,20762,9,auto_merged
+KC03710,Shireen Crumpton,F,1970,athletics_nz,Shireen Crumpton,4,3,2010,2013,20762,9,auto_merged
 KC03711,Julian Davidson,M,,,Julian Davidson,3,3,2010,2012,20009,7,ok
-KC03712,Ryan Kiesanowski,M,,,Ryan Kiesanowski,1,1,2010,2010,21285,13,ok
+KC03712,Ryan Kiesanowski,M,1983,athletics_nz,Ryan Kiesanowski,1,1,2010,2010,21285,13,ok
 KC03713,Chris Helliwell,M,1969,duv,Chris Helliwell,4,4,2010,2019,20867,15,ok
-KC03714,Sarah Coghlan,F,,,Sarah Coghlan; Sarah Coglan,2,2,2010,2011,22042,20,manual_merge
+KC03714,Sarah Coghlan,F,1984,athletics_nz,Sarah Coghlan; Sarah Coglan,2,2,2010,2011,22042,20,manual_merge
 KC03715,Dwight Grieve,M,1977,duv,Dwight Grieve,11,11,2010,2023,19145,5,ok
-KC03716,Kristian Day,M,,,Kristian Day,9,8,2010,2023,20735,4,auto_merged
+KC03716,Kristian Day,M,1990,athletics_nz,Kristian Day,9,8,2010,2023,20735,4,auto_merged
 KC03717,Gary Melhuish,M,,,Gary Melhuish,3,3,2010,2013,19555,6,ok
 KC03718,Glenn Clarke,M,1976,duv,Glenn Clarke,1,1,2010,2010,22976,27,ok
 KC03719,Adam Keen,M,1983,duv,Adam Keen,4,4,2010,2025,22606,30,ok
@@ -3723,10 +3723,10 @@ KC03936,Richard Wall,M,1974,duv,Richard Wall,1,1,2010,2010,42753,407,ok
 KC03937,Angelina Hamilton,F,,,Angelina Hamilton,1,1,2010,2010,42773,408,ok
 KC03938,Stephan Elser,M,1968,duv,Stephan Elser,1,1,2010,2010,42788,409,ok
 KC03939,Allister Macgregor,M,,,Allister Macgregor,1,0,,,,,ok
-KC03940,Daniel Clendon,M,,,Daniel Clendon,1,1,2011,2011,19066,3,ok
+KC03940,Daniel Clendon,M,1976,athletics_nz,Daniel Clendon,1,1,2011,2011,19066,3,ok
 KC03941,Nathan Bell,M,1990,duv,Nathan Bell,1,1,2011,2011,21067,12,ok
-KC03942,Victoria Beck,F,,,Victoria Beck,2,2,2011,2012,21088,14,ok
-KC03943,Dallas Wichman,M,,,Dallas Wichman,1,1,2011,2011,21160,15,ok
+KC03942,Victoria Beck,F,1982,athletics_nz,Victoria Beck,2,2,2011,2012,21088,14,ok
+KC03943,Dallas Wichman,M,1980,athletics_nz,Dallas Wichman,1,1,2011,2011,21160,15,ok
 KC03944,Timo Meyer,M,1978,duv,Timo Meyer,2,2,2011,2014,19113,4,ok
 KC03945,Bernard Robinson,M,1972,duv,Bernard Robinson,3,3,2011,2020,21440,18,ok
 KC03946,Shane Thrower,M,1968,duv,Shane Thrower,8,8,2011,2025,21952,20,ok
@@ -3772,7 +3772,7 @@ KC03986,Simon Fryer,M,,,Simon Fryer,1,1,2011,2011,25877,100,ok
 KC03987,Scott Hillman,M,1969,duv,Scott Hillman,3,3,2011,2015,25142,93,ok
 KC03988,Wayne Corbett,M,1963,duv,Wayne Corbett,2,2,2011,2012,25957,102,ok
 KC03989,Neil McAra,M,,,Neil McAra; Neil Mcara,1,1,2011,2011,25977,104,ok
-KC03990,Michele Allison,F,,,Michele Allison,1,1,2011,2011,26138,105,ok
+KC03990,Michele Allison,F,1955,athletics_nz,Michele Allison,1,1,2011,2011,26138,105,ok
 KC03991,Richard Hine,M,,,Richard Hine,1,1,2011,2011,26146,106,ok
 KC03992,Jim Houston,M,,,Jim Houston,4,3,2011,2024,26157,107,auto_merged
 KC03993,Genevieve Brebner,F,1973,duv,Genevieve Brebner,1,1,2011,2011,26171,108,ok
@@ -3788,7 +3788,7 @@ KC04002,Chris Chapman,M,1979,duv,Chris Chapman,5,5,2011,2020,26686,122,ok
 KC04003,Ian Sargent,M,1959,duv,Ian Sargent,1,1,2011,2011,26710,123,ok
 KC04004,Vicky Plaistowe,F,1974,duv,Vicky Plaistowe,1,1,2011,2011,26790,124,ok
 KC04005,Keith Passmore,M,1968,duv,Keith Passmore,2,2,2011,2012,26854,125,ok
-KC04006,Ross McIntyre,M,,,Ross McIntyre; Ross Mcintyre,1,1,2011,2011,26875,126,ok
+KC04006,Ross McIntyre,M,1964,athletics_nz,Ross McIntyre; Ross Mcintyre,1,1,2011,2011,26875,126,ok
 KC04007,Darren Tuna,M,,,Darren Tuna,1,1,2011,2011,26914,127,ok
 KC04008,Nicole Harrison,F,,,Nicole Harrison,4,4,2011,2025,26796,102,ok
 KC04009,Martin Knowler,M,1965,duv,Martin Knowler,1,1,2011,2011,27003,132,ok
@@ -4212,7 +4212,7 @@ KC04427,Geoff Hardy,M,,,Geoff Hardy,2,0,,,,,ok
 KC04428,Laura Updegraff,F,,,Laura Updegraff,1,0,,,,,ok
 KC04429,Patricia Mccarthy,F,,,Patricia Mccarthy,1,0,,,,,ok
 KC04430,Robert Scown,M,,,Robert Scown,1,0,,,,,ok
-KC04431,Sarah Biss,F,,,Sarah Biss,1,0,,,,,ok
+KC04431,Sarah Biss,F,1977,athletics_nz,Sarah Biss,1,0,,,,,ok
 KC04432,Sherron Tamatea,F,,,Sherron Tamatea,1,0,,,,,ok
 KC04433,Yoshie Sinclair,F,,,Yoshie Sinclair,1,0,,,,,ok
 KC04434,Martin Dent,M,1979,duv,Martin Dent,3,3,2013,2015,16417,1,ok
@@ -4263,7 +4263,7 @@ KC04478,Chantele Melchiori,F,1982,duv,Chantele Melchiori,1,1,2013,2013,25612,83,
 KC04479,Gareth Banks,M,1973,duv,Gareth Banks,1,1,2013,2013,25637,84,ok
 KC04480,Jonathon Carrivick,M,,,Jonathon Carrivick; Jonathan Carrivick,1,1,2013,2013,25640,85,ok
 KC04481,Michael Pennington,M,,,Michael Pennington,1,1,2013,2013,25656,87,ok
-KC04482,Mark O'Reilly,M,,,Mark O'Reilly,1,1,2013,2013,25681,88,ok
+KC04482,Mark O'Reilly,M,1974,athletics_nz,Mark O'Reilly,1,1,2013,2013,25681,88,ok
 KC04483,Hamish Cocks,M,,,Hamish Cocks,1,1,2013,2013,25810,93,ok
 KC04484,Doug Barton,M,1972,duv,Doug Barton,1,1,2013,2013,25825,94,ok
 KC04485,Robert Chadwick,M,,,Robert Chadwick,4,4,2013,2021,22708,30,ok
@@ -4465,7 +4465,7 @@ KC04681,Stafford Thompson,M,1980,supplied,Stafford Thompson,2,2,2014,2015,18497,
 KC04682,Danny Garrett,M,1990,duv,Danny Garrett,3,3,2014,2016,19550,5,ok
 KC04683,Darron Jones,M,1979,duv,Darron Jones,1,1,2014,2014,21006,8,needs_review
 KC04684,Manuel Schmid,M,1979,duv,Manuel Schmid,1,1,2014,2014,21111,11,ok
-KC04685,Liam Scopes,M,,,Liam Scopes,1,1,2014,2014,21225,14,ok
+KC04685,Liam Scopes,M,1980,athletics_nz,Liam Scopes,1,1,2014,2014,21225,14,ok
 KC04686,Kevin Bruffy,M,,,Kevin Bruffy,1,1,2014,2014,21293,15,ok
 KC04687,David Baldwin,M,1966,duv,David Baldwin,1,1,2014,2014,21345,16,ok
 KC04688,Scott Underhay,M,1977,duv,Scott Underhay,4,4,2014,2020,20951,17,ok
@@ -5394,7 +5394,7 @@ KC05612,Kathryn Menpes,F,1977,duv,Kathryn Menpes,2,2,2017,2020,35264,366,ok
 KC05613,Kylie Broxton,F,1974,duv,Kylie Broxton,2,1,2017,2017,35461,369,auto_merged
 KC05614,Mike Hall,M,,,Mike Hall,1,1,2017,2017,35525,370,ok
 KC05615,Aaron Eyles,M,,,Aaron Eyles,2,2,2017,2018,27462,111,ok
-KC05616,Kristy Eyles,F,,,Kristy Eyles,7,7,2017,2024,24001,40,ok
+KC05616,Kristy Eyles,F,1983,athletics_nz,Kristy Eyles,7,7,2017,2024,24001,40,ok
 KC05617,Connie Carlson,F,,,Connie Carlson,3,3,2017,2020,35123,325,ok
 KC05618,Jaime Mack,F,1967,duv,Jaime Mack,1,1,2017,2017,35908,378,ok
 KC05619,Glen Alexander,M,,,Glen Alexander,1,1,2017,2017,36065,379,ok
@@ -5970,8 +5970,8 @@ KC06189,Daniele Danesin,M,1985,duv,Daniele Danesin,2,2,2020,2021,19283,5,ok
 KC06190,Lewis Latham,M,1983,duv,Lewis Latham,1,1,2020,2020,,8,ok
 KC06191,Eliot Drake,M,1979,duv,Eliot Drake,1,1,2020,2020,,9,ok
 KC06192,Daniel Cox,M,,,Daniel Cox,1,1,2020,2020,,11,ok
-KC06193,Cameron Goldsmid,M,,,Cameron Goldsmid,2,2,2020,2023,20269,8,ok
-KC06194,Chris Lines,M,,,Chris Lines,1,1,2020,2020,,16,ok
+KC06193,Cameron Goldsmid,M,1987,athletics_nz,Cameron Goldsmid,2,2,2020,2023,20269,8,ok
+KC06194,Chris Lines,M,1993,athletics_nz,Chris Lines,1,1,2020,2020,,16,ok
 KC06195,Scotty Thornton,M,1991,duv,Scotty Thornton,1,1,2020,2020,,17,ok
 KC06196,Lukas Skrzypiec,M,,,Lukas Skrzypiec,1,1,2020,2020,,19,ok
 KC06197,Aaron Jackson,M,1988,duv,Aaron Jackson,1,1,2020,2020,,21,ok
@@ -5985,11 +5985,11 @@ KC06204,Connor Edwards,M,1996,duv,Connor Edwards,1,1,2020,2020,,38,ok
 KC06205,Thomas Sawyer,M,1991,duv,Thomas Sawyer; Tom Sawyer,1,1,2020,2020,,39,ok
 KC06206,Keith Poore,M,1971,duv,Keith Poore,1,1,2020,2020,,42,ok
 KC06207,Matthew Ansell,M,1993,duv,Matthew Ansell,1,1,2020,2020,,43,ok
-KC06208,Devon Beckman,M,,,Devon Beckman,2,2,2020,2023,23541,41,ok
+KC06208,Devon Beckman,M,1997,athletics_nz,Devon Beckman,2,2,2020,2023,23541,41,ok
 KC06209,Wyatt Stevens,M,1996,duv,Wyatt Stevens,1,1,2020,2020,,46,ok
 KC06210,Scott Anderson,M,,,Scott Anderson,1,1,2020,2020,,48,ok
 KC06211,Rhys Hill,M,,,Rhys Hill,1,1,2020,2020,,49,ok
-KC06212,Sarah Riceman,F,,,Sarah Riceman,1,1,2020,2020,,50,ok
+KC06212,Sarah Riceman,F,1994,athletics_nz,Sarah Riceman,1,1,2020,2020,,50,ok
 KC06213,Sue Crowley,F,1969,duv,Sue Crowley,1,1,2020,2020,,53,ok
 KC06214,Chris Brown,M,1970,duv,Chris Brown,1,1,2020,2020,,57,ok
 KC06215,Ian Richardson,M,1978,duv,Ian Richardson,1,1,2020,2020,,59,ok
@@ -6013,7 +6013,7 @@ KC06232,Kieran Rich,M,1987,duv,Kieran Rich,1,1,2020,2020,,85,ok
 KC06233,Trent Beckman-Cross,M,,,Trent Beckman-Cross,1,1,2020,2020,,86,ok
 KC06234,Kris Jarvis,F,,,Kris Jarvis,1,1,2020,2020,,91,ok
 KC06235,Gwilym Rivett,M,,,Gwilym Rivett,1,1,2020,2020,,92,ok
-KC06237,Sagar Khemani,M,,,Sagar Khemani,2,2,2020,2021,31816,97,ok
+KC06237,Sagar Khemani,M,1992,athletics_nz,Sagar Khemani,2,2,2020,2021,31816,97,ok
 KC06238,Laura Crossan,F,1990,duv,Laura Crossan,2,2,2020,2021,28308,100,ok
 KC06239,Joe Benbow,M,1977,duv,Joe Benbow,1,1,2020,2020,,101,ok
 KC06240,Jack Gordge,M,,,Jack Gordge,1,1,2020,2020,,103,ok
@@ -6230,7 +6230,6 @@ KC06451,Paul Brown,M,,,Paul Brown,0,0,,,,,ok
 KC06452,Robbie Ford,M,,,Robbie Ford,0,0,,,,,ok
 KC06453,Ron Braselton,M,,,Ron Braselton,1,0,,,,,ok
 KC06454,Sarah O'Grady,F,,,Sarah O'Grady,1,0,,,,,ok
-KC06455,Sia Svendsen,F,,,Sia Svendsen,1,0,,,,,needs_review
 KC06456,Tim Gould,M,,,Tim Gould,1,0,,,,,ok
 KC06457,William Styles,M,,,William Styles,0,0,,,,,needs_review
 KC06458,David Haunschmidt,M,1989,duv,David Haunschmidt,3,3,2021,2023,17112,2,ok
@@ -6248,7 +6247,7 @@ KC06469,Stuart Munro,M,1985,duv,Stuart Munro,3,3,2021,2024,21217,9,ok
 KC06470,Ben Phillipson,M,,,Ben Phillipson,1,1,2021,2021,22477,23,ok
 KC06471,Ben Gatting,M,1996,duv,Ben Gatting,1,1,2021,2021,22496,24,ok
 KC06472,Thomas Wardhaugh,M,,,Thomas Wardhaugh,1,1,2021,2021,22601,25,ok
-KC06473,Genevieve Coffey,F,,,Genevieve Coffey,2,2,2021,2023,22696,26,ok
+KC06473,Genevieve Coffey,F,1991,athletics_nz,Genevieve Coffey,2,2,2021,2023,22696,26,ok
 KC06474,Evan Caygill,M,,,Evan Caygill,1,1,2021,2021,22920,28,ok
 KC06475,Kit Bennett,M,1991,duv,Kit Bennett,1,1,2021,2021,23033,29,ok
 KC06476,Joshua Murray,M,,,Joshua Murray,1,1,2021,2021,23725,34,ok
@@ -6468,9 +6467,9 @@ KC06690,Dai Lawson,M,1994,duv,Dai Lawson,1,1,2022,2022,21058,8,ok
 KC06691,Hamish Cropper,M,1982,duv,Hamish Cropper,1,1,2022,2022,21315,10,ok
 KC06692,Oliver Linscott,M,1997,duv,Oliver Linscott,1,1,2022,2022,21633,12,ok
 KC06693,Tom Peck,M,1980,duv,Tom Peck,2,2,2022,2023,21636,13,ok
-KC06694,Richard Ellison,M,,,Richard Ellison,1,1,2022,2022,21771,17,ok
+KC06694,Richard Ellison,M,1987,athletics_nz,Richard Ellison,1,1,2022,2022,21771,17,ok
 KC06695,Richard Ford,M,,,Richard Ford,4,4,2022,2025,22124,20,ok
-KC06696,Joel Carman,M,,,Joel Carman,1,1,2022,2022,22586,24,ok
+KC06696,Joel Carman,M,1999,athletics_nz,Joel Carman,1,1,2022,2022,22586,24,ok
 KC06697,Anthony Sowerby,M,,,Anthony Sowerby,1,1,2022,2022,22650,25,ok
 KC06698,Tom Barr,M,1990,duv,Tom Barr,1,1,2022,2022,22698,28,ok
 KC06699,Tim Ensor,M,1979,duv,Tim Ensor,2,2,2022,2023,21345,14,ok
@@ -6511,7 +6510,7 @@ KC06733,Tim Bain,M,,,Tim Bain,1,1,2022,2022,26318,85,ok
 KC06734,Shane Heffernan,M,,,Shane Heffernan,1,1,2022,2022,26357,87,ok
 KC06735,Shane Minogue,M,,,Shane Minogue,1,1,2022,2022,26368,88,ok
 KC06736,Catherine Poulter,F,,,Catherine Poulter,1,1,2022,2022,26407,90,ok
-KC06737,Clara Fergus,F,,,Clara Fergus,1,1,2022,2022,26432,92,ok
+KC06737,Clara Fergus,F,1997,athletics_nz,Clara Fergus,1,1,2022,2022,26432,92,ok
 KC06738,Will Alexander,M,,,Will Alexander,1,1,2022,2022,26457,93,ok
 KC06739,Josh Lokes,M,,,Josh Lokes,1,1,2022,2022,26507,95,ok
 KC06740,Sean Beale,M,,,Sean Beale,1,1,2022,2022,26521,97,ok
@@ -6706,9 +6705,9 @@ KC06928,Christopher O'Connell,M,,,Christopher O'Connell,1,1,2023,2023,21202,12,o
 KC06929,Conor Keane,M,1993,duv,Conor Keane,1,1,2023,2023,21670,17,ok
 KC06930,Edward Eaton,M,1998,duv,Edward Eaton,2,2,2023,2024,20267,6,ok
 KC06931,Michael McGleenan,M,1993,duv,Michael McGleenan,1,1,2023,2023,22047,20,ok
-KC06932,Michael Beckmann,M,,,Michael Beckmann,1,1,2023,2023,22496,21,ok
-KC06933,Elina Ussher,F,,,Elina Ussher,1,1,2023,2023,22732,23,ok
-KC06934,Hannah Bartram,F,,,Hannah Bartram,1,1,2023,2023,22989,26,ok
+KC06932,Michael Beckmann,M,1996,athletics_nz,Michael Beckmann,1,1,2023,2023,22496,21,ok
+KC06933,Elina Ussher,F,1976,athletics_nz,Elina Ussher,1,1,2023,2023,22732,23,ok
+KC06934,Hannah Bartram,F,2001,athletics_nz,Hannah Bartram,1,1,2023,2023,22989,26,ok
 KC06935,Jeff van der Sande Lacoste,M,1987,duv,Jeff van der Sande Lacoste,1,1,2023,2023,23069,27,ok
 KC06936,Josh Atkins,M,,,Josh Atkins,1,1,2023,2023,23205,30,ok
 KC06937,Michael Jones,M,1989,duv,Michael Jones,1,1,2023,2023,23229,31,ok
@@ -6716,7 +6715,7 @@ KC06938,Ruairidh Nixon,M,1993,duv,Ruairidh Nixon,1,1,2023,2023,23256,32,ok
 KC06939,Jeremy Rutherford,M,,,Jeremy Rutherford,1,1,2023,2023,23356,33,ok
 KC06940,James Spence,M,1984,duv,James Spence,1,1,2023,2023,23417,36,ok
 KC06941,Julian Read,M,,,Julian Read,2,2,2023,2024,23439,37,needs_review
-KC06942,Mallory Wordell,F,,,Mallory Wordell,1,1,2023,2023,23464,38,ok
+KC06942,Mallory Wordell,F,1991,athletics_nz,Mallory Wordell,1,1,2023,2023,23464,38,ok
 KC06943,Todd Woods,M,1983,duv,Todd Woods,1,1,2023,2023,23532,40,ok
 KC06944,Timothy Illes,M,1991,duv,Timothy Illes,1,1,2023,2023,23626,44,ok
 KC06945,Malcolm Jackson,M,1975,duv,Malcolm Jackson,1,1,2023,2023,23777,45,ok
@@ -6761,7 +6760,7 @@ KC06983,Rob Millar,M,,,Rob Millar,1,1,2023,2023,27010,117,ok
 KC06984,Hadley Wick,M,1979,duv,Hadley Wick,1,1,2023,2023,27201,119,ok
 KC06985,Mike Roigard,M,,,Mike Roigard,1,1,2023,2023,27207,120,ok
 KC06986,Tim Harker,M,,,Tim Harker,2,2,2023,2024,25971,71,needs_review
-KC06987,Maggie Mcinnes,F,,,Maggie Mcinnes,1,1,2023,2023,27231,122,ok
+KC06987,Maggie Mcinnes,F,2000,athletics_nz,Maggie Mcinnes,1,1,2023,2023,27231,122,ok
 KC06988,Gareth Evans,M,2000,duv,Gareth Evans,1,1,2023,2023,27233,123,ok
 KC06989,Lachlan Read,M,,,Lachlan Read,1,1,2023,2023,27237,124,ok
 KC06990,James Heerdegen,M,,,James Heerdegen,1,1,2023,2023,27249,126,ok
@@ -6957,7 +6956,7 @@ KC07179,Luke Mckenzie,M,1981,duv,Luke Mckenzie,1,1,2024,2024,22182,13,ok
 KC07180,Beth McKenzie,F,1980,duv,Beth McKenzie,1,1,2024,2024,22183,14,ok
 KC07182,Ehsan Lorestani,M,1990,duv,Ehsan Lorestani,1,1,2024,2024,22446,16,ok
 KC07183,Julian Gray,M,1979,duv,Julian Gray,1,1,2024,2024,22774,19,ok
-KC07184,Jon Paul Heather,M,,,Jon Paul Heather,1,1,2024,2024,22873,20,ok
+KC07184,Jon Paul Heather,M,1982,athletics_nz,Jon Paul Heather,1,1,2024,2024,22873,20,ok
 KC07185,Paul Overend,M,,,Paul Overend,2,2,2024,2025,22895,21,ok
 KC07186,Craig Buddle,M,,,Craig Buddle,1,1,2024,2024,22911,22,ok
 KC07187,Maghnus Collins Smyth,M,1984,duv,Maghnus Collins Smyth,1,1,2024,2024,23130,23,ok
@@ -7002,7 +7001,7 @@ KC07225,Adam Brown,M,1980,duv,Adam Brown,1,1,2024,2024,27015,94,ok
 KC07226,Hadleigh Stephenson,M,,,Hadleigh Stephenson,1,1,2024,2024,27024,95,ok
 KC07227,Bailey Taylor,M,1996,duv,Bailey Taylor,1,1,2024,2024,27037,96,ok
 KC07228,Chris Elliffe,M,1988,duv,Chris Elliffe,1,1,2024,2024,27047,97,ok
-KC07229,Daniel Bennetts,M,,,Daniel Bennetts,1,1,2024,2024,27081,98,ok
+KC07229,Daniel Bennetts,M,1984,athletics_nz,Daniel Bennetts,1,1,2024,2024,27081,98,ok
 KC07230,Edward Cromwell,M,,,Edward Cromwell,1,1,2024,2024,27129,99,ok
 KC07231,Maximilian Gardner,M,1996,duv,Maximilian Gardner,1,1,2024,2024,27161,100,ok
 KC07232,Cole Bennetts,M,1986,duv,Cole Bennetts,1,1,2024,2024,27256,103,ok
@@ -7222,7 +7221,7 @@ KC07446,Quentin Succo,M,,,Quentin Succo,1,1,2025,2025,17925,2,ok
 KC07447,Timothy Jorgensen,M,2002,duv,Timothy Jorgensen,1,1,2025,2025,18812,4,ok
 KC07448,Aditya Kesarcodi-Watson,M,1976,duv,Aditya Kesarcodi-Watson,1,1,2025,2025,19142,5,ok
 KC07449,James Nipperess,M,,,James Nipperess,1,1,2025,2025,19275,6,ok
-KC07450,Thomas Callan,M,,,Thomas Callan,1,1,2025,2025,19472,7,ok
+KC07450,Thomas Callan,M,1995,athletics_nz,Thomas Callan,1,1,2025,2025,19472,7,ok
 KC07451,Douglas Golding,M,1990,duv,Douglas Golding,1,1,2025,2025,19532,8,ok
 KC07452,Sasha Chepelin,M,1997,duv,Sasha Chepelin,1,1,2025,2025,20288,10,ok
 KC07453,Martin Strelka,M,,,Martin Strelka,1,1,2025,2025,21158,12,ok
@@ -7236,7 +7235,7 @@ KC07460,Josh Barry,M,,,Josh Barry,1,1,2025,2025,22480,24,ok
 KC07461,Annabelle Bramwell,F,1990,duv,Annabelle Bramwell,1,1,2025,2025,22802,27,ok
 KC07462,Jeff Vandersandelacoste,M,,,Jeff Vandersandelacoste,1,1,2025,2025,22962,29,ok
 KC07463,Ben Swift,M,1995,duv,Ben Swift,1,1,2025,2025,22980,30,ok
-KC07464,Glen Chisholm,M,,,Glen Chisholm,1,1,2025,2025,23019,31,ok
+KC07464,Glen Chisholm,M,1983,athletics_nz,Glen Chisholm,1,1,2025,2025,23019,31,ok
 KC07465,Nathan Wakefield,M,1992,duv,Nathan Wakefield,1,1,2025,2025,23253,35,ok
 KC07466,Miriam Clark,F,,,Miriam Clark,1,1,2025,2025,23465,37,ok
 KC07467,Jason Brooks,M,,,Jason Brooks,1,1,2025,2025,23470,38,ok
@@ -7264,7 +7263,7 @@ KC07488,Estelle Ellery,F,,,Estelle Ellery,1,1,2025,2025,25863,74,ok
 KC07489,Simon Munro,M,1975,duv,Simon Munro,1,1,2025,2025,26026,77,ok
 KC07490,Peter Blake,M,,,Peter Blake,1,1,2025,2025,26060,78,ok
 KC07491,Jisse Kranen,M,,,Jisse Kranen,1,1,2025,2025,26098,79,ok
-KC07492,Andrew Curtayne,M,,,Andrew Curtayne,1,1,2025,2025,26196,80,ok
+KC07492,Andrew Curtayne,M,1987,athletics_nz,Andrew Curtayne,1,1,2025,2025,26196,80,ok
 KC07493,Nicholas Winder,M,1988,duv,Nicholas Winder,1,1,2025,2025,26464,86,ok
 KC07494,Nathan Cohen,M,,,Nathan Cohen,1,1,2025,2025,26482,87,ok
 KC07495,Emily Morris,F,,,Emily Morris,1,1,2025,2025,26495,89,ok
@@ -7310,7 +7309,7 @@ KC07534,Shontelle Curtis,F,1985,duv,Shontelle Curtis,1,1,2025,2025,28558,151,ok
 KC07535,Dave Fuller,M,1974,duv,Dave Fuller,1,1,2025,2025,28569,152,ok
 KC07536,Jennifer Hancock,F,1985,duv,Jennifer Hancock,1,1,2025,2025,28583,153,ok
 KC07537,Joshua Inger,M,,,Joshua Inger,1,1,2025,2025,28663,154,ok
-KC07538,Logan Griffin,M,,,Logan Griffin,1,1,2025,2025,28665,155,ok
+KC07538,Logan Griffin,M,1995,athletics_nz,Logan Griffin,1,1,2025,2025,28665,155,ok
 KC07539,Allison Bechtel,F,,,Allison Bechtel,1,1,2025,2025,28669,156,ok
 KC07540,Shane Dorman,M,1968,duv,Shane Dorman,1,1,2025,2025,28742,158,ok
 KC07541,Robert Tomkies,M,1995,duv,Robert Tomkies,1,1,2025,2025,28773,160,ok
@@ -7329,7 +7328,7 @@ KC07553,Robin Verhellen,M,1994,duv,Robin Verhellen,1,1,2025,2025,29710,187,ok
 KC07554,Jack Gibbons,M,1997,duv,Jack Gibbons,1,1,2025,2025,29829,189,ok
 KC07555,Mark O'Neill,M,1981,duv,Mark O'Neill,1,1,2025,2025,29829,189,ok
 KC07556,Chris Martin,M,1982,duv,Chris Martin,1,1,2025,2025,29844,191,needs_review
-KC07557,Fleur Walter,F,,,Fleur Walter,1,1,2025,2025,29845,192,ok
+KC07557,Fleur Walter,F,1981,athletics_nz,Fleur Walter,1,1,2025,2025,29845,192,ok
 KC07558,Nicole Hawkes,F,,,Nicole Hawkes,1,1,2025,2025,29862,193,ok
 KC07559,Sophie Bonarius,F,,,Sophie Bonarius,1,1,2025,2025,29881,194,ok
 KC07560,Eva Wilson,F,1974,duv,Eva Wilson,1,1,2025,2025,29912,195,ok
@@ -7346,7 +7345,7 @@ KC07570,Cameron Rosie,M,1969,duv,Cameron Rosie,1,1,2025,2025,30764,210,ok
 KC07571,Harry Smith,M,1982,duv,Harry Smith,1,1,2025,2025,30776,211,ok
 KC07572,Chantal Cote,F,1995,duv,Chantal Cote,1,1,2025,2025,30831,213,ok
 KC07573,Jono Twyman,M,1983,duv,Jono Twyman,1,1,2025,2025,30873,214,ok
-KC07574,Todd Mansfield,M,,,Todd Mansfield,1,1,2025,2025,30944,216,ok
+KC07574,Todd Mansfield,M,1985,athletics_nz,Todd Mansfield,1,1,2025,2025,30944,216,ok
 KC07575,Ieuan Edwards,M,,,Ieuan Edwards,1,1,2025,2025,30965,219,ok
 KC07576,Heulwen Simm,F,1976,duv,Heulwen Simm,1,1,2025,2025,31058,221,ok
 KC07577,Michael Wilson,M,1982,duv,Michael Wilson,1,1,2025,2025,31112,222,ok

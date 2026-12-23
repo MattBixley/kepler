@@ -85,7 +85,7 @@ test_that("birth years added by hand are used", {
   used <- results |> distinct(identity_key, yob, yob_source) |> inner_join(added, by = "identity_key", suffix = c("", "_added"))
   expect_equal(nrow(used), nrow(added))
   expect_equal(used$yob, used$yob_added)
-  expect_equal(used$yob_source == "estimated", used$estimated)
+  expect_equal(used$yob_source, if_else(used$estimated, "estimated", used$source))
 })
 
 test_that("every adjusted course has its route recorded", {

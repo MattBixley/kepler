@@ -118,7 +118,6 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "same name, 22 seasons apart",KC02269,Mark Allen,1961,2002,murchison,KC07222,Mark Allen,,2024,,duv:643084,duv:2274225,,
 "same first name, similar surname",KC03802,Mark Connell,,2010 2014,tauranga/waihi beach,KC07322,Mark Cornell,1965,2024,,duv:254244,duv:2124910,FALSE,FALSE
 "same name, conflicting year of birth or edition",KC05227,Mark Gray,1976,2016,gore,KC05481,Mark Gray,1961,2017,gore,duv:910730,duv:57279,,
-"same name, 14 seasons apart",KC00645,Mark Green,,1992 1993 1995 1997 1998 1999,te anau,KC04436,Mark Green,1973,2013 2014 2015,invercargill/sydney,name:mark green|M,duv:388920,,
 "same name, conflicting year of birth or edition",KC00260,Mark Howard,1969,1989 1990 1991 2000 2001 2003 2004,dunedin/mosgiel,KC05953,Mark Howard,1960,2019,dunedin,duv:642538,duv:746386,,
 "same first name, similar surname",KC00667,Mark Sanders,,1992 1993 1997,christchurch,KC04820,Mark Saunders,,2014,ashburton,name:mark sanders|M,duv:640654,FALSE,FALSE
 "same name, but the name belongs to more than one person",KC00558,Mark Smith,1962,1991,christchurch,KC00700,Mark Smith,,1992 1993,christchurch,duv:1542914,name:mark smith|M,,

@@ -899,10 +899,10 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1992,KC00150,Thomas Whitehead,M,finished,4,4,17572,standard,1959,duv,33,Te Awamutu,NZL,,,both,exact,Thomas Whitehead,FALSE,FALSE,FALSE,FALSE,duv:125515
 1992,KC00171,Murray Cairns,M,finished,5,5,17910,standard,1957,duv,35,Dunedin,NZL,,,both,exact,Murray Cairns,FALSE,FALSE,FALSE,FALSE,duv:1541267
 1992,KC00630,Paul Ballinger,M,finished,6,6,18265,standard,1953,duv,39,New Plymouth,NZL,,,both,exact,Paul Ballinger,FALSE,FALSE,FALSE,FALSE,duv:1542657
-1992,KC00631,John Knight,M,finished,7,7,18654,standard,,,,Dunedin,,,,official,,John Knight,FALSE,FALSE,FALSE,FALSE,name:john knight|M
+1992,KC00631,John Knight,M,finished,7,7,18654,standard,1958,supplied,34,Dunedin,,,,official,,John Knight,FALSE,FALSE,FALSE,FALSE,name:john knight|M
 1992,KC00632,Stuart Mills,M,finished,8,8,18682,standard,1963,supplied,29,Lower Hutt,,,,official,,Stuart Mills,FALSE,FALSE,FALSE,FALSE,name:stuart mills|M
 1992,KC00458,Daniel Simes,M,finished,9,9,18809,standard,1968,duv,24,Invercargill,,,,official,,Daniel Simes,FALSE,FALSE,FALSE,FALSE,name:daniel simes|M
-1992,KC00633,Neil Jones,M,finished,10,10,19183,standard,,,,Whakatane,,,,official,,Neil Jones,FALSE,FALSE,FALSE,FALSE,name:neil jones|M
+1992,KC00633,Neil Jones,M,finished,10,10,19183,standard,1963,estimated,29,Whakatane,,,,official,,Neil Jones,FALSE,FALSE,FALSE,FALSE,name:neil jones|M
 1992,KC00001,Russell Prince,M,finished,11,11,19309,standard,1955,duv,37,Christchurch,,,,official,,Russell Prince,FALSE,FALSE,FALSE,FALSE,name:russell prince|M
 1992,KC00634,Paul Coles,M,finished,12,12,19360,standard,,,,Petone,,,,official,,Paul Coles,FALSE,FALSE,FALSE,FALSE,name:paul coles|M
 1992,KC00635,Chris Dagg,M,finished,13,13,19593,standard,,,,Dunedin,,,,official,,Chris Dagg,FALSE,FALSE,FALSE,FALSE,name:chris dagg|M
@@ -927,7 +927,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1992,KC00474,Phil Ferris,M,finished,32,32,21175,standard,1948,duv,44,Cromwell,,,,official,,Phil Ferris,FALSE,FALSE,FALSE,FALSE,name:phil ferris|M
 1992,KC00327,Celia Ryan,F,finished,33,1,21192,standard,1959,duv,33,Wellington,NZL,,,both,exact,Celia Ryan,FALSE,FALSE,FALSE,FALSE,duv:96932
 1992,KC00108,Murray Thomas,M,finished,34,33,21222,standard,1962,duv,30,Alexandra,,,,official,,Murray Thomas,FALSE,FALSE,FALSE,FALSE,name:murray thomas|M
-1992,KC00645,Mark Green,M,finished,35,34,21227,standard,,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
+1992,KC00645,Mark Green,M,finished,35,34,21227,standard,1973,duv,19,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
 1992,KC00470,Kevin Duggan,M,finished,36,35,21256,standard,1963,duv,29,Dunedin,,,,official,,Kevin Duggan,FALSE,FALSE,FALSE,FALSE,name:kevin duggan|M
 1992,KC00646,Lawerence Knowler,M,finished,37,36,21277,standard,,,,Invercargill,,,,official,,Lawerence Knowler,FALSE,FALSE,FALSE,FALSE,name:lawerence knowler|M
 1992,KC00647,Peter Tutty,M,finished,38,37,21422,standard,1965,duv,27,Dunedin,,,,official,,Peter Tutty,FALSE,FALSE,FALSE,FALSE,name:peter tutty|M
@@ -1168,7 +1168,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1993,KC00774,Andrew Peskett,M,finished,3,3,17201,standard,1969,estimated,24,Dunedin,,,,official,,Andrew Peskett,FALSE,FALSE,FALSE,FALSE,name:andrew peskett|M
 1993,KC00154,Gavin Hawke,M,finished,4,4,18435,standard,1969,duv,24,Timaru,,,,official,,Gavin Hawke,FALSE,FALSE,FALSE,FALSE,name:gavin hawke|M
 1993,KC00171,Murray Cairns,M,finished,5,5,18451,standard,1957,duv,36,Dunedin,,,,official,,Murray Cairns,FALSE,FALSE,FALSE,FALSE,name:murray cairns|M
-1993,KC00775,Damon Rodwell,M,finished,6,6,18807,standard,,,,England,,,,official,,Damon Rodwell,FALSE,FALSE,FALSE,FALSE,name:damon rodwell|M
+1993,KC00775,Damon Rodwell,M,finished,6,6,18807,standard,1967,supplied,26,England,,,,official,,Damon Rodwell,FALSE,FALSE,FALSE,FALSE,name:damon rodwell|M
 1993,KC00323,Roland Meyer,M,finished,7,7,18950,standard,1962,duv,31,Christchurch,,,,official,,Roland Meyer,FALSE,FALSE,FALSE,FALSE,name:roland meyer|M
 1993,KC00463,Tony Page,M,finished,8,8,19330,standard,1960,duv,33,Christchurch,,,,official,,Tony Page,FALSE,FALSE,FALSE,FALSE,name:tony page|M
 1993,KC00224,Mark Maginn,M,finished,9,9,19520,standard,1963,duv,30,Winton,,,,official,,Mark Maginn,FALSE,FALSE,FALSE,FALSE,name:mark maginn|M
@@ -1180,7 +1180,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1993,KC00014,David Mangnall,M,finished,15,15,20102,standard,1965,duv,28,Christchurch,,,,official,,David Mangnall,FALSE,FALSE,FALSE,FALSE,name:david mangnall|M
 1993,KC00462,Eric Ross,M,finished,16,16,20170,standard,1952,duv,41,Kurow,,,,official,,Eric Ross,FALSE,FALSE,FALSE,FALSE,name:eric ross|M
 1993,KC00778,Tomas Rusek,M,finished,17,17,20334,standard,,,,Czech Republic,,,,official,,Tomas Rusek,FALSE,FALSE,FALSE,FALSE,name:tomas rusek|M
-1993,KC00645,Mark Green,M,finished,18,18,20373,standard,,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
+1993,KC00645,Mark Green,M,finished,18,18,20373,standard,1973,duv,20,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
 1993,KC00108,Murray Thomas,M,finished,19,19,20381,standard,1962,duv,31,Alexandra,,,,official,,Murray Thomas,FALSE,FALSE,FALSE,FALSE,name:murray thomas|M
 1993,KC00496,Benjamin Lee,M,finished,20,20,20556,standard,1962,duv,31,Invercargill,,,,official,,Benjamin Lee,FALSE,FALSE,FALSE,FALSE,name:benjamin lee|M
 1993,KC00155,Doug Lomax,M,finished,21,21,20668,standard,1949,duv,44,Christchurch,,,,official,,Doug Lomax,FALSE,FALSE,FALSE,FALSE,name:doug lomax|M
@@ -1472,11 +1472,11 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1994,KC00459,Jeff Mitchell,M,finished,3,3,18331,standard,1962,duv,32,Nelson,,,,official,,Jeff Mitchell,FALSE,FALSE,TRUE,FALSE,name:1994_mitchell|M
 1994,KC00224,Mark Maginn,M,finished,4,4,18507,standard,1963,duv,31,Winton,,,,official,,Mark Maginn,FALSE,FALSE,TRUE,FALSE,name:1994_maginn|M
 1994,KC00454,Graham Macky,M,finished,5,5,18678,standard,1954,duv,40,Christchurch,,,,official,,Graham Macky,FALSE,FALSE,TRUE,FALSE,name:1994_macky|M
-1994,KC00631,John Knight,M,finished,6,6,18725,standard,,,,Dunedin,,,,official,,John Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|M
+1994,KC00631,John Knight,M,finished,6,6,18725,standard,1958,supplied,36,Dunedin,,,,official,,John Knight,FALSE,FALSE,TRUE,FALSE,name:1994_knight|M
 1994,KC00934,Were,M,finished,7,7,19028,standard,,,,North Shore,,,,official,,Richard Were,FALSE,FALSE,TRUE,FALSE,name:1994_were|M
 1994,KC00463,Tony Page,M,finished,8,8,19216,standard,1960,duv,34,Christchurch,,,,official,,Tony Page,FALSE,FALSE,TRUE,FALSE,name:1994_page|M
 1994,KC00005,David Gardner,M,finished,9,9,19428,standard,1954,duv,40,Waimate,,,,official,,David Gardner,FALSE,FALSE,TRUE,FALSE,name:1994_gardner|M
-1994,KC00645,Mark Green,M,finished,10,10,19548,standard,,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,TRUE,FALSE,name:1994_green|M
+1994,KC00645,Mark Green,M,finished,10,10,19548,standard,1973,duv,21,Te Anau,,,,official,,Mark Green,FALSE,FALSE,TRUE,FALSE,name:1994_green|M
 1994,KC00004,Geoff Lienert,M,finished,11,11,19645,standard,1948,duv,46,Waiamte,,,,official,,Geoff Lienert,FALSE,FALSE,TRUE,FALSE,name:1994_lienert|M
 1994,KC00784,Robert Norton,M,finished,12,12,19700,standard,,,,Queenstown,,,,official,,Robert Norton,FALSE,FALSE,TRUE,FALSE,name:1994_norton|M
 1994,KC00646,Lawerence Knowler,M,finished,13,13,19887,standard,,,,Invercargill,,,,official,,Lawerence Knowler,FALSE,FALSE,TRUE,FALSE,name:1994_knowler|M
@@ -1773,11 +1773,11 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1995,KC00320,Russell Hurring,M,finished,1,1,17219,standard,1954,duv,41,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M
 1995,KC00459,Jeff Mitchell,M,finished,2,2,17995,standard,1962,duv,33,Nelson,,,,official,,Jeff Mitchell,FALSE,FALSE,FALSE,FALSE,name:jeff mitchell|M
 1995,KC00001,Russell Prince,M,finished,3,3,18420,standard,1955,duv,40,Christchurch,,,,official,,Russell Prince,FALSE,FALSE,FALSE,FALSE,name:russell prince|M
-1995,KC00645,Mark Green,M,finished,4,4,18537,standard,,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
+1995,KC00645,Mark Green,M,finished,4,4,18537,standard,1973,duv,22,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
 1995,KC00150,Thomas Whitehead,M,finished,5,5,18613,standard,1959,duv,36,Te Awamutu,,,,official,,Thomas Whitehead,FALSE,FALSE,FALSE,FALSE,name:thomas whitehead|M
 1995,KC01231,Blair Martin,M,finished,6,6,18835,standard,,,,Dunedin,,,,official,,Blair Martin,FALSE,FALSE,FALSE,FALSE,name:blair martin|M
 1995,KC00463,Tony Page,M,finished,7,7,18950,standard,1960,duv,35,Christchurch,,,,official,,Tony Page,FALSE,FALSE,FALSE,FALSE,name:tony page|M
-1995,KC01232,Mike Potter,M,finished,8,8,19003,standard,,,,Auckland,,,,official,,Mike Potter,FALSE,FALSE,FALSE,FALSE,name:mike potter|M
+1995,KC01232,Mike Potter,M,finished,8,8,19003,standard,1967,estimated,28,Auckland,,,,official,,Mike Potter,FALSE,FALSE,FALSE,FALSE,name:mike potter|M
 1995,KC00458,Daniel Simes,M,finished,9,9,19112,standard,1968,duv,27,Invercargill,,,,official,,Daniel Simes,FALSE,FALSE,FALSE,FALSE,name:daniel simes|M
 1995,KC00323,Roland Meyer,M,finished,10,10,19150,standard,1962,duv,33,Queenstown,,,,official,,Roland Meyer,FALSE,FALSE,FALSE,FALSE,name:roland meyer|M
 1995,KC00455,Keith Murray,M,finished,11,11,19371,standard,1961,duv,34,Christchurch,,,,official,,Keith Murray,FALSE,FALSE,FALSE,FALSE,name:keith murray|M
@@ -2093,7 +2093,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1996,KC00644,Bruce Robb,M,finished,7,7,19556,standard,1952,duv,44,Balclutha,,,,official,,Bruce Robb,FALSE,FALSE,FALSE,FALSE,name:bruce robb|M
 1996,KC01237,Greg Mitchell,M,finished,8,8,19657,standard,,,,Christchurch,,,,official,,Greg Mitchell,FALSE,FALSE,FALSE,FALSE,name:greg mitchell|M
 1996,KC01233,Nick Carter,M,finished,9,9,20188,standard,1959,duv,37,Lyttelton,,,,official,,Nick Carter,FALSE,FALSE,FALSE,FALSE,name:nick carter|M
-1996,KC00631,John Knight,M,finished,10,10,20235,standard,,,,Dunedin,,,,official,,John Knight,FALSE,FALSE,FALSE,FALSE,name:john knight|M
+1996,KC00631,John Knight,M,finished,10,10,20235,standard,1958,supplied,38,Dunedin,,,,official,,John Knight,FALSE,FALSE,FALSE,FALSE,name:john knight|M
 1996,KC00639,Steve Bentley,M,finished,11,11,20384,standard,,,,Dunedin,,,,official,,Steve Bentley,FALSE,FALSE,FALSE,FALSE,name:steve bentley|M
 1996,KC00647,Peter Tutty,M,finished,12,12,20529,standard,1965,duv,31,Dunedin,,,,official,,Peter Tutty,FALSE,FALSE,FALSE,FALSE,name:peter tutty|M
 1996,KC00646,Lawerence Knowler,M,finished,13,13,20777,standard,,,,Invercargill,,,,official,,Lawerence Knowler,FALSE,FALSE,FALSE,FALSE,name:lawerence knowler|M
@@ -2373,7 +2373,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1996,KC01523,Peter Lohmann,M,finished,287,242,40965,standard,,,,Queenstown,,,,official,,Peter Lohmann,FALSE,FALSE,FALSE,FALSE,name:peter lohmann|M
 1997,KC00455,Keith Murray,M,finished,1,1,16770,adjusted,1961,duv,36,Christchurch,,,,official,,Keith Murray,FALSE,FALSE,FALSE,FALSE,name:keith murray|M
 1997,KC01524,Andrey Reyer,M,finished,2,2,17340,adjusted,1972,duv,25,Ukraine,,,,official,,Andrey Reyer,FALSE,FALSE,FALSE,FALSE,name:andrey reyer|M
-1997,KC00645,Mark Green,M,finished,3,3,17382,adjusted,,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
+1997,KC00645,Mark Green,M,finished,3,3,17382,adjusted,1973,duv,24,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
 1997,KC01237,Greg Mitchell,M,finished,4,4,17575,adjusted,,,,Christchurch,,,,official,,Greg Mitchell,FALSE,FALSE,FALSE,FALSE,name:greg mitchell|M
 1997,KC00323,Roland Meyer,M,finished,5,5,17739,adjusted,1962,duv,35,Queenstown,,,,official,,Roland Meyer,FALSE,FALSE,FALSE,FALSE,name:roland meyer|M
 1997,KC00320,Russell Hurring,M,finished,6,6,17907,adjusted,1954,duv,43,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M
@@ -2682,7 +2682,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1998,KC01528,Martin Lukes,M,finished,2,2,17691,standard,1971,duv,27,Christchurch,,,,official,,Martin Lukes,FALSE,FALSE,FALSE,FALSE,name:martin lukes|M
 1998,KC00780,Colin Rolfe,M,finished,3,3,17783,standard,1960,duv,38,Wellington,,,,official,,Colin Rolfe,FALSE,FALSE,FALSE,FALSE,name:colin rolfe|M
 1998,KC00320,Russell Hurring,M,finished,4,4,18691,standard,1954,duv,44,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M
-1998,KC00645,Mark Green,M,finished,5,5,18962,standard,,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
+1998,KC00645,Mark Green,M,finished,5,5,18962,standard,1973,duv,25,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
 1998,KC01664,Ian Sussex,M,finished,6,6,19108,standard,1963,duv,35,Auckland,,,,official,,Ian Sussex,FALSE,FALSE,FALSE,FALSE,name:ian sussex|M
 1998,KC01527,Paul King,M,finished,7,7,20182,standard,,,,Dunedin,,,,official,,Paul King,FALSE,FALSE,FALSE,FALSE,name:paul king|M
 1998,KC01237,Greg Mitchell,M,finished,8,8,20275,standard,,,,Christchurch,,,,official,,Greg Mitchell,FALSE,FALSE,FALSE,FALSE,name:greg mitchell|M
@@ -2986,13 +2986,13 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1998,KC01390,Nicholas Deane,M,finished,306,222,39089,standard,,,,Te Anau,,,,official,,Nicholas Deane,FALSE,FALSE,FALSE,FALSE,name:nicholas deane|M
 1999,KC00780,Colin Rolfe,M,finished,1,1,18428,standard,1960,duv,39,Wellington,,,,official,,Colin Rolfe,FALSE,FALSE,FALSE,FALSE,name:colin rolfe|M
 1999,KC01785,Allan Sinclair,M,finished,2,2,18595,standard,1955,duv,44,Ashburton,,,,official,,Allan Sinclair,FALSE,FALSE,FALSE,FALSE,name:allan sinclair|M
-1999,KC01232,Mike Potter,M,finished,3,3,18832,standard,,,,Auckland,,,,official,,Mike Potter,FALSE,FALSE,FALSE,FALSE,name:mike potter|M
+1999,KC01232,Mike Potter,M,finished,3,3,18832,standard,1967,estimated,32,Auckland,,,,official,,Mike Potter,FALSE,FALSE,FALSE,FALSE,name:mike potter|M
 1999,KC01524,Andrey Reyer,M,finished,4,4,18996,standard,1972,duv,27,Ukraine,,,,official,,Andrey Reyer,FALSE,FALSE,FALSE,FALSE,name:andrey reyer|M
 1999,KC00320,Russell Hurring,M,finished,5,5,19243,standard,1954,duv,45,Dunback,,,,official,,Russell Hurring,FALSE,FALSE,FALSE,FALSE,name:russell hurring|M
 1999,KC01786,Stuart Cottam,M,finished,6,6,19324,standard,1965,duv,34,Cromwell,,,,official,,Stuart Cottam,FALSE,FALSE,FALSE,FALSE,name:stuart cottam|M
 1999,KC01664,Ian Sussex,M,finished,7,7,19368,standard,1963,duv,36,Auckland,,,,official,,Ian Sussex,FALSE,FALSE,FALSE,FALSE,name:ian sussex|M
 1999,KC00154,Gavin Hawke,M,finished,8,8,19524,standard,1969,duv,30,Timaru,,,,official,,Gavin Hawke,FALSE,FALSE,FALSE,FALSE,name:gavin hawke|M
-1999,KC00645,Mark Green,M,finished,9,9,19662,standard,,,,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
+1999,KC00645,Mark Green,M,finished,9,9,19662,standard,1973,duv,26,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
 1999,KC01787,Richard Hendry,M,finished,10,10,20610,standard,,,,Dunedin,,,,official,,Richard Hendry,FALSE,FALSE,FALSE,FALSE,name:richard hendry|M
 1999,KC01788,Nigel Aylott,M,finished,11,11,20938,standard,,,,Australia,,,,official,,Nigel Aylott,FALSE,FALSE,FALSE,FALSE,name:nigel aylott|M
 1999,KC01283,Andrea Murray,F,finished,12,1,20974,standard,,,,Invercargill,,,,official,,Andrea Murray,FALSE,FALSE,FALSE,FALSE,name:andrea murray|F
@@ -5253,7 +5253,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2006,KC02879,Carsten Joergensen,M,finished,1,1,17981,standard,1970,supplied,36,Christchurch,NZL,,,both,same_time_similar_name,Carsten Jorergensen,FALSE,FALSE,FALSE,FALSE,duv:167509
 2006,KC01528,Martin Lukes,M,finished,2,2,18236,standard,1971,duv,35,Christchurch,NZL,,,both,exact,Martin Lukes,FALSE,FALSE,FALSE,FALSE,duv:9645
 2006,KC02880,Tony Fattorini,M,finished,3,3,19240,standard,1974,duv,32,Sydney,AUS,,,both,exact,Tony Fattorini,FALSE,FALSE,FALSE,FALSE,duv:53822
-2006,KC02881,Glen Ferguson,M,finished,4,4,19410,standard,,,,Dunedin,NZL,,,both,exact,Glen Ferguson,FALSE,FALSE,FALSE,FALSE,duv:167507
+2006,KC02881,Glen Ferguson,M,finished,4,4,19410,standard,1964,supplied,42,Dunedin,NZL,,,both,exact,Glen Ferguson,FALSE,FALSE,FALSE,FALSE,duv:167507
 2006,KC02882,Helge Hansen,M,finished,5,5,20080,standard,1977,duv,29,Habichtswald,GER,,,both,exact,Helge Hansen,FALSE,FALSE,FALSE,FALSE,duv:397267
 2006,KC02883,John Winsbury,M,finished,6,6,20454,standard,1975,duv,31,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:107904
 2006,KC02884,Graham Harris,M,finished,7,7,20699,standard,,,,Christchurch,NZL,,,both,exact,Graham Harris,FALSE,FALSE,FALSE,FALSE,duv:107909
@@ -5604,7 +5604,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2007,KC01528,Martin Lukes,M,finished,1,1,17353,standard,1971,duv,36,Christchurch,NZL,*Christchurch,,both,exact,Martin Lukes,FALSE,FALSE,FALSE,FALSE,duv:9645
 2007,KC02883,John Winsbury,M,finished,2,2,18217,standard,1975,duv,32,Dunedin,NZL,*Dunedin,,both,exact,John Winsbury,FALSE,FALSE,FALSE,FALSE,duv:107904
 2007,KC02880,Tony Fattorini,M,finished,3,3,18456,standard,1974,duv,33,Sydney,AUS,,,both,exact,Tony Fattorini,FALSE,FALSE,FALSE,FALSE,duv:53822
-2007,KC02881,Glen Ferguson,M,finished,4,4,19480,standard,,,,Dunedin,NZL,*Dunedin,,both,exact,Glen Ferguson,FALSE,FALSE,FALSE,FALSE,duv:167507
+2007,KC02881,Glen Ferguson,M,finished,4,4,19480,standard,1964,supplied,43,Dunedin,NZL,*Dunedin,,both,exact,Glen Ferguson,FALSE,FALSE,FALSE,FALSE,duv:167507
 2007,KC02706,Lee Moreton,M,finished,5,5,20122,standard,1973,duv,34,Invercargill,NZL,*Invercargill,,both,exact,Lee Moreton,FALSE,FALSE,FALSE,FALSE,duv:99307
 2007,KC00323,Roland Meyer,M,finished,6,6,20410,standard,1962,duv,45,Christchurch,NZL,,,both,exact,Roland Meyer,FALSE,FALSE,FALSE,FALSE,duv:167450
 2007,KC03074,Dennis de Monchy,M,finished,7,7,20596,standard,1976,duv,31,Christchurch,NZL,*Christchurch,,both,exact,Dennis De Monchy,FALSE,FALSE,FALSE,FALSE,duv:167508
@@ -8175,7 +8175,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2013,KC03707,Vajin Luke Armstrong,M,finished,2,2,17717,standard,1980,duv,33,Christchurch,NZL,*Christchurch,,both,same_time_similar_name,Vajin Armstrong,FALSE,FALSE,FALSE,FALSE,duv:167445
 2013,KC04435,Rowan Walker,M,finished,3,3,18571,standard,1970,duv,43,Lower Hutt,AUS,*Canberra,,both,exact,Rowan Walker,FALSE,FALSE,FALSE,FALSE,duv:260813
 2013,KC01528,Martin Lukes,M,finished,4,4,18981,standard,1971,duv,42,Christchurch,NZL,*Christchurch,,both,exact,Martin Lukes,FALSE,FALSE,FALSE,FALSE,duv:9645
-2013,KC04436,Mark Green,M,finished,5,5,19094,standard,1973,duv,40,Invercargill,NZL,*Sydney,,both,exact,Mark Green,FALSE,FALSE,FALSE,FALSE,duv:388920
+2013,KC00645,Mark Green,M,finished,5,5,19094,standard,1973,duv,40,Invercargill,NZL,*Sydney,,both,exact,Mark Green,FALSE,FALSE,FALSE,FALSE,duv:388920
 2013,KC03708,Grant Guise,M,finished,6,6,19640,standard,1980,duv,33,Castle Hill,NZL,*Castle Hill,,both,exact,Grant Guise,FALSE,FALSE,FALSE,FALSE,duv:95360
 2013,KC02883,John Winsbury,M,finished,7,7,20147,standard,1975,duv,38,Canberra,AUS,*Canberra,,both,exact,John Winsbury,FALSE,FALSE,FALSE,FALSE,duv:99300
 2013,KC04437,Simon Green,M,finished,8,8,20165,standard,,,,Invercargill,NZL,*Queenstown,,both,exact,Simon Green,FALSE,FALSE,FALSE,FALSE,duv:479757
@@ -8187,7 +8187,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2013,KC03716,Kristian Day,M,finished,14,13,20735,standard,1990,athletics_nz,23,Napier,NZL,*Napier,,both,exact,Kristian Day,FALSE,FALSE,FALSE,FALSE,duv:167455
 2013,KC04199,Nathan Jones,M,finished,15,14,20781,standard,1978,duv,35,North Canterbury,NZL,*North Canterbury,,both,exact,Nathan Jones,FALSE,FALSE,FALSE,FALSE,duv:368034
 2013,KC02718,Matt Pepler,M,finished,16,15,20888,standard,,,,Christchurch,NZL,*Christchurch,,both,exact,Matt Pepler,FALSE,FALSE,FALSE,FALSE,duv:107906
-2013,KC04441,Hamish Fleming,M,finished,17,16,20913,standard,,,,Queenstown,NZL,*Wanaka,,both,exact,Hamish Fleming,FALSE,FALSE,FALSE,FALSE,duv:480644
+2013,KC04441,Hamish Fleming,M,finished,17,16,20913,standard,1990,estimated,23,Queenstown,NZL,*Wanaka,,both,exact,Hamish Fleming,FALSE,FALSE,FALSE,FALSE,duv:480644
 2013,KC04196,Simon Wooding,M,finished,18,17,20988,standard,1984,duv,29,Christchurch,NZL,*Christchurch,,both,exact,Simon Wooding,FALSE,FALSE,FALSE,FALSE,duv:341557
 2013,KC04442,John Yu,M,finished,19,18,21042,standard,,,,Wellington,NZL,*Wellington,,both,exact,John Yu,FALSE,FALSE,FALSE,FALSE,duv:480645
 2013,KC03753,Tom MacDonald,M,finished,20,19,21192,standard,,,,Wellington,NZL,*Wellington,,both,exact,Tom MacDonald,FALSE,FALSE,FALSE,FALSE,duv:167487
@@ -8635,7 +8635,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2013,KC04680,Tracey Cullen,F,DNF,,,,standard,,,,Te Anau,,,,official,,Tracey Cullen,FALSE,FALSE,FALSE,FALSE,name:tracey cullen|F
 2013,KC04172,Yvonne Kitchingman,F,DNF,,,,standard,,,,Auckland,,,,official,,Yvonne Kitchingman,FALSE,FALSE,FALSE,FALSE,name:yvonne kitchingman|F
 2014,KC04434,Martin Dent,M,finished,1,1,17488,standard,1979,duv,35,Canberra,AUS,*Canberra,111,both,exact,Martin Dent,FALSE,FALSE,FALSE,FALSE,duv:479756
-2014,KC04436,Mark Green,M,finished,2,2,18254,standard,1973,duv,41,Sydney,NZL,*Sydney,160,both,exact,Mark Green,FALSE,FALSE,FALSE,FALSE,duv:388920
+2014,KC00645,Mark Green,M,finished,2,2,18254,standard,1973,duv,41,Sydney,NZL,*Sydney,160,both,exact,Mark Green,FALSE,FALSE,FALSE,FALSE,duv:388920
 2014,KC04681,Stafford Thompson,M,finished,3,3,18579,standard,1980,supplied,34,Dunedin,NZL,*Dunedin,419,both,exact,Stafford Thompson,FALSE,FALSE,FALSE,FALSE,duv:640515
 2014,KC03944,Timo Meyer,M,finished,4,4,19113,standard,1978,duv,36,Berlin,GER,*Berlin,291,both,exact,Timo Meyer,FALSE,FALSE,FALSE,FALSE,duv:197974
 2014,KC04682,Danny Garrett,M,finished,5,5,19557,standard,1990,duv,24,Collingwood,NZL,*Collingwood,143,both,exact,Danny Garrett,FALSE,FALSE,FALSE,FALSE,duv:640516
@@ -9097,9 +9097,9 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2015,KC04936,Sam McCutcheon,M,finished,3,3,18121,standard,1989,duv,26,Wellingotn,NZL,*Wellington,267,both,exact,Sam Mccutcheon,FALSE,FALSE,FALSE,FALSE,duv:752766
 2015,KC04937,Dominic Channon,M,finished,4,4,18362,standard,1989,duv,26,Wanaka,NZL,*Wanaka,72,both,exact,Dominic Channon,FALSE,FALSE,FALSE,FALSE,duv:752767
 2015,KC04681,Stafford Thompson,M,finished,5,5,18497,standard,1980,supplied,35,Dunedin,NZL,*Dunedin,415,both,exact,Stafford Thompson,FALSE,FALSE,FALSE,FALSE,duv:640515
-2015,KC04436,Mark Green,M,finished,6,6,18778,standard,1973,duv,42,Sydney,NZL,*Sydney,151,both,exact,Mark Green,FALSE,FALSE,FALSE,FALSE,duv:388920
+2015,KC00645,Mark Green,M,finished,6,6,18778,standard,1973,duv,42,Sydney,NZL,*Sydney,151,both,exact,Mark Green,FALSE,FALSE,FALSE,FALSE,duv:388920
 2015,KC03262,James Kuegler,M,finished,7,7,19284,standard,1987,duv,28,Auckland,NZL,*Auckland,225,both,exact,James Kuegler,FALSE,FALSE,FALSE,FALSE,duv:107913
-2015,KC04938,Steven McKinstry,M,finished,8,8,19305,standard,,,,Wellington,NZL,*Wellington,279,both,exact,Steven Mckinstry,FALSE,FALSE,FALSE,FALSE,duv:752768
+2015,KC04938,Steven McKinstry,M,finished,8,8,19305,standard,1982,estimated,33,Wellington,NZL,*Wellington,279,both,exact,Steven Mckinstry,FALSE,FALSE,FALSE,FALSE,duv:752768
 2015,KC04195,Ben Aynsley,M,finished,9,9,19755,standard,1987,duv,28,Greymouth,NZL,*Greymouth,23,both,exact,Ben Aynsley,FALSE,FALSE,FALSE,FALSE,duv:368031
 2015,KC04939,Patrick McAuliffe,M,finished,10,10,19856,standard,1984,duv,31,Seattle,USA,"*Seattle, WA",262,both,exact,Patrick Mcauliffe,FALSE,FALSE,FALSE,FALSE,duv:529452
 2015,KC04443,Paul Timothy,M,finished,11,11,19960,standard,1983,duv,32,Christchurch,NZL,*Christchurch,419,both,exact,Paul Timothy,FALSE,FALSE,FALSE,FALSE,duv:480646
@@ -10909,10 +10909,10 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2019,KC03716,Kristian Day,M,finished,4,4,17467,adjusted,1990,athletics_nz,29,Lower Hutt,NZL,,108,both,exact,Kristian Day,FALSE,FALSE,FALSE,FALSE,duv:167455
 2019,KC03707,Vajin Luke Armstrong,M,finished,5,5,17587,adjusted,1980,duv,39,Christchurch,NZL,,12,both,same_time_similar_name,Vajin Armstrong,FALSE,FALSE,FALSE,FALSE,duv:167445
 2019,KC03715,Dwight Grieve,M,finished,6,6,17593,adjusted,1977,duv,42,Te Anau,NZL,,159,both,exact,Dwight Grieve,FALSE,FALSE,FALSE,FALSE,duv:167454
-2019,KC05930,Graeme Taylor,M,finished,7,7,17642,adjusted,,,,Richmond,NZL,,404,both,exact,Graeme Taylor,FALSE,FALSE,FALSE,FALSE,duv:1028479
+2019,KC05930,Graeme Taylor,M,finished,7,7,17642,adjusted,1969,supplied,50,Richmond,NZL,,404,both,exact,Graeme Taylor,FALSE,FALSE,FALSE,FALSE,duv:1028479
 2019,KC05664,Silas Carey,M,finished,8,8,18059,adjusted,1988,duv,31,Westport,USA,,78,both,exact,Silas Carey,FALSE,FALSE,FALSE,FALSE,duv:542738
 2019,KC05164,Robert Rawles,M,finished,9,9,18264,adjusted,1985,duv,34,New Plymouth,NZL,,340,both,exact,Robert Rawles,FALSE,FALSE,FALSE,FALSE,duv:910686
-2019,KC04441,Hamish Fleming,M,finished,10,10,18265,adjusted,,,,Queenstown,NZL,,132,both,exact,Hamish Fleming,FALSE,FALSE,FALSE,FALSE,duv:480644
+2019,KC04441,Hamish Fleming,M,finished,10,10,18265,adjusted,1990,estimated,29,Queenstown,NZL,,132,both,exact,Hamish Fleming,FALSE,FALSE,FALSE,FALSE,duv:480644
 2019,KC05931,Dominic Perry,M,finished,11,11,18422,adjusted,1989,duv,30,Macmasters Beach,AUS,,323,both,exact,Dominic Perry,FALSE,FALSE,FALSE,FALSE,duv:876875
 2019,KC04194,Ruby Muir,F,finished,12,1,18484,adjusted,1990,duv,29,Wellington,NZL,,294,both,exact,Ruby Muir,FALSE,FALSE,FALSE,FALSE,duv:368030
 2019,KC05932,Justin Whitley,M,finished,13,12,18926,adjusted,1980,duv,39,Yeronga,RSA,,450,both,same_time_similar_name,Justin Whitkey,FALSE,FALSE,FALSE,FALSE,duv:959380
@@ -10920,7 +10920,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2019,KC05934,Yoshito Yamatani,M,finished,15,13,19396,adjusted,1970,duv,49,Nagano City,JPN,,467,both,exact,Yoshito Yamatani,FALSE,FALSE,FALSE,FALSE,duv:161563
 2019,KC04200,Granantan Boyle,M,finished,16,14,19491,adjusted,1972,duv,47,Christchurch,NZL,,46,both,exact,Granantan Boyle,FALSE,FALSE,FALSE,FALSE,duv:368035
 2019,KC02306,Stephen O'Neill,M,finished,17,15,19706,adjusted,1969,duv,50,Christchurch,NZL,,304,both,exact,Stephen O'Neill,FALSE,FALSE,FALSE,FALSE,duv:167511
-2019,KC05935,Sam Manson,M,finished,18,16,19966,adjusted,,,,Christchurch,NZL,,256,both,exact,Sam Manson,FALSE,FALSE,FALSE,FALSE,duv:1440673
+2019,KC05935,Sam Manson,M,finished,18,16,19966,adjusted,1991,estimated,28,Christchurch,NZL,,256,both,exact,Sam Manson,FALSE,FALSE,FALSE,FALSE,duv:1440673
 2019,KC05670,Nancy Jiang,F,finished,19,3,19977,adjusted,1990,duv,29,Queenstown,NZL,,210,both,exact,Nancy Jiang,FALSE,FALSE,FALSE,FALSE,duv:1028481
 2019,KC05668,Martin Gaffuri,M,finished,20,17,20079,adjusted,1985,duv,34,Givisiez,FRA,,139,both,exact,Martin Gaffuri,FALSE,FALSE,FALSE,FALSE,duv:192324
 2019,KC02894,Michael Beaumont,M,finished,21,18,20096,adjusted,1975,duv,44,Wellington,NZL,,29,both,exact,Michael Beaumont,FALSE,FALSE,FALSE,FALSE,duv:81730
@@ -13550,11 +13550,11 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 2024,KC07443,Sheree Gamble,F,finished,444,150,42867,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2318872
 2024,KC07444,Jonathan Ogg,M,finished,445,295,43037,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2318874
 2025,KC05662,Daniel Jones,M,finished,1,1,16957,standard,1990,duv,35,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2346158
-2025,KC07446,Quentin Succo,M,finished,2,2,17925,standard,,,,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2530970
+2025,KC07446,Quentin Succo,M,finished,2,2,17925,standard,1998,supplied,27,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2530970
 2025,KC06924,Daniel Balchin,M,finished,3,3,18390,standard,1990,supplied,35,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2124720
 2025,KC07447,Timothy Jorgensen,M,finished,4,4,18812,standard,2002,duv,23,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2530971
 2025,KC07448,Aditya Kesarcodi-Watson,M,finished,5,5,19142,standard,1976,duv,49,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1844578
-2025,KC07449,James Nipperess,M,finished,6,6,19275,standard,,,,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1858381
+2025,KC07449,James Nipperess,M,finished,6,6,19275,standard,1990,supplied,35,,AUS,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1858381
 2025,KC07450,Thomas Callan,M,finished,7,7,19472,standard,1995,athletics_nz,30,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2314873
 2025,KC07451,Douglas Golding,M,finished,8,8,19532,standard,1990,duv,35,,RSA,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:1858377
 2025,KC07177,Franklin Hamilton,M,finished,9,9,19745,standard,1997,duv,28,,NZL,,,duv,,,FALSE,FALSE,FALSE,FALSE,duv:2139175

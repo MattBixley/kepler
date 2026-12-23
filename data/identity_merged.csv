@@ -94,7 +94,7 @@ reason,person_a,name_a,yob_a,seasons_a,town_a,person_b,name_b,yob_b,seasons_b,to
 "first name unknown, same surname and town, similar time",KC00730,Kilner,,1994,dunedin,KC00730,Tony Kilner,,1992 1993,dunedin,name:1994_kilner|M,name:tony kilner|M,,TRUE
 "first name unknown, same surname and town, similar time",KC01550,King,,1994,wellington,KC01550,David King,,1997 1998,wellington,name:1994_king|M,name:david king|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00394,Kirk-Anderson,,1994,christchurch,KC00394,John Kirk-Anderson,1964,1990 1991 2001 2002 2003,christchurch,name:1994_kirk_anderson|M,duv:642920,,TRUE
-"first name unknown, same surname and town, similar time",KC00631,Knight,,1994,dunedin,KC00631,John Knight,,1992 1996,dunedin,name:1994_knight|M,name:john knight|M,,TRUE
+"first name unknown, same surname and town, similar time",KC00631,Knight,,1994,dunedin,KC00631,John Knight,1958,1992 1996,dunedin,name:1994_knight|M,name:john knight|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00479,Knight,,1994,christchurch,KC00479,Judy Knight,,1993 1996 1997,christchurch,name:1994_knight|F,name:judy knight|F,,TRUE
 "first name unknown, same surname and town, similar time",KC00646,Knowler,,1994,invercargill,KC00646,Lawerence Knowler,,1992 1993 1995 1996,invercargill,name:1994_knowler|M,name:lawerence knowler|M,,TRUE
 "first name unknown, same surname and town, similar time",KC00873,Laidlaw,,1994,nightcaps,KC00873,Paul Laidlaw,,1993,nightcaps,name:1994_laidlaw|M,name:paul laidlaw|M,,TRUE

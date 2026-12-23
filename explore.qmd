@@ -6,4 +6,4 @@ toc: false
 
 Tables for each race year and each runner. The first load takes about a minute because R itself runs in your browser. [Open the app in its own tab](app/index.html){target="_blank"}.
 
-<iframe src="app/index.html" title="Kepler Challenge results explorer" style="width:100%; height:85vh; border:1px solid #dddcd8;"></iframe>
+<iframe src="app/index.html" title="Kepler Challenge results explorer" style="width:100%; height:85vh; border:1px solid #D1C7B5;"></iframe>

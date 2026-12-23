@@ -13,7 +13,9 @@ people <- readRDS("people.rds")
 editions <- readRDS("editions.rds")
 
 alternate_route <- "Luxmore and back, then Moturau and back"
-sex_colours <- c(F = "#f47230", M = "#257de0")
+# The Takahē palette from the Manu package, saved by scripts/04_build_app.R.
+takahe <- readRDS("palette.rds")
+sex_colours <- c(F = takahe[["red"]], M = takahe[["blue"]])
 
 format_time <- function(s) {
   if_else(is.na(s), "", sprintf("%d:%02d:%02d", s %/% 3600, (s %% 3600) %/% 60, s %% 60))
@@ -54,7 +56,7 @@ ui <- page_navbar(
   title = "Kepler Challenge results",
   id = "tab",
   fillable = FALSE,
-  theme = bs_theme(version = 5, primary = "#1c5cab"),
+  theme = bs_theme(version = 5, primary = takahe[["blue"]], "headings-color" = takahe[["navy"]], "table-striped-bg" = paste0(takahe[["sand"]], "40")),
   nav_panel(
     "By year",
     layout_columns(
@@ -154,7 +156,10 @@ server <- function(input, output, session) {
       scale_x_continuous(breaks = \(x) unique(round(pretty(x)))) +
       labs(x = "Race year", y = "Finish time (hours)") +
       theme_minimal(base_size = 14) +
-      theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(), legend.position = "top")
+      theme(
+        panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(), legend.position = "top",
+        panel.grid.major.y = element_line(colour = takahe[["sand"]]), axis.title = element_text(colour = takahe[["navy"]])
+      )
   }, res = 96)
   output$runner_hover <- renderText({
     p <- nearPoints(runner_points(), input$plot_hover, xvar = "season", yvar = "hours", maxpoints = 1, threshold = 20)

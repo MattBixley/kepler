@@ -13,4 +13,6 @@ for (t in tables) {
   class(data) <- "data.frame"
   saveRDS(data, file.path(staging, paste0(t, ".rds")))
 }
+source("R/palette.R")
+saveRDS(takahe, file.path(staging, "palette.rds"))
 shinylive::export(staging, "_site/app", quiet = TRUE)

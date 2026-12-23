@@ -25,7 +25,7 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, takahe.scss]
     toc: true
 
 execute:

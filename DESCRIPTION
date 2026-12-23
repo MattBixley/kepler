@@ -8,6 +8,7 @@ Imports:
     dplyr (>= 1.2.0),
     DT,
     knitr,
+    Manu,
     plotly,
     readxl,
     rmarkdown,
@@ -18,3 +19,4 @@ Imports:
     stringi,
     testthat,
     tidyverse
+Remotes: G-Thomson/Manu

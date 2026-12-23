@@ -1,0 +1,24 @@
+/*-- scss:defaults --*/
+// Takahē palette from the Manu R package: https://g-thomson.github.io/Manu/
+$red: #DD3C51;
+$navy: #313657;
+$blue: #1F6683;
+$sky: #6C90B9;
+$sand: #D1C7B5;
+
+$primary: $blue;
+$link-color: $blue;
+$navbar-bg: $navy;
+$navbar-fg: #ffffff;
+$navbar-hl: $sand;
+$headings-color: $navy;
+$table-striped-bg: rgba($sand, 0.25);
+$table-border-color: $sand;
+$footer-border-color: $sand;
+
+/*-- scss:rules --*/
+.quarto-title-block .title { border-bottom: 3px solid $red; display: inline-block; }
+// Cosmo sets its own link colour, so set it again here.
+a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item) { color: $blue; }
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > a:hover { color: $blue !important; border-left-color: $red !important; }

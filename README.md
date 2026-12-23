@@ -54,3 +54,5 @@ Add a row to `data/birth_years.csv` with the runner's `identity_key` from `data/
 ## Credit
 
 Results come from the Kepler Challenge Organising Committee and [DUV Ultra Marathon Statistics](https://statistik.d-u-v.org/), and belong to them. Some birth years come from the [Athletics New Zealand rankings](https://www.anzrankings.org.nz/).
+
+Colours are the Takahē palette from the [Manu](https://g-thomson.github.io/Manu/) package by Geoffrey Thomson.

@@ -106,3 +106,11 @@ test_that("a runner keeps their id when a surname-only result joins them", {
   ids <- assign_person_ids(c("name:1994_day|M" = "a", a = "a"), reg)
   expect_equal(ids$person_id, c("KC00002", "KC00002"))
 })
+
+test_that("the site stylesheet uses the Takahe palette", {
+  root <- if (file.exists("takahe.scss")) "." else "../.."
+  used <- str_match(read_lines(file.path(root, "takahe.scss")), "^\\$(red|navy|blue|sky|sand): (#\\w{6});")
+  used <- used[!is.na(used[, 1]), ]
+  palette <- Manu::get_pal("Takahe")
+  expect_equal(used[, 3], as.character(palette))
+})

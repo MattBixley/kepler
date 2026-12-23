@@ -5,6 +5,7 @@ title: "Kepler Challenge results"
 ```{r}
 library(tidyverse)
 library(plotly)
+source("R/palette.R")
 
 editions <- read_csv("data/editions.csv", show_col_types = FALSE)
 results <- read_csv("data/results.csv", show_col_types = FALSE, guess_max = 20000)
@@ -13,10 +14,10 @@ people <- read_csv("data/people.csv", show_col_types = FALSE, guess_max = 20000)
 finished <- results |>
   filter(status == "finished", !is.na(time_s)) |>
   mutate(field = recode_values(sex, "F" ~ "Women", "M" ~ "Men"))
-sex_colours <- c(Women = "#f47230", Men = "#257de0")
+names(sex_colours) <- recode_values(names(sex_colours), "F" ~ "Women", "M" ~ "Men")
 format_time <- \(s) sprintf("%d:%02d:%02d", s %/% 3600, (s %% 3600) %/% 60, s %% 60)
 big <- \(x) format(x, big.mark = ",")
-quiet_axis <- \(title, ...) list(title = title, gridcolor = "#e6e5e1", zeroline = FALSE, ...)
+quiet_axis <- \(title, ...) list(title = title, gridcolor = paste0(takahe[["sand"]], "80"), zeroline = FALSE, ...)
 ```
 
 The [Kepler Challenge](https://keplerchallenge.co.nz/) is a 60 km mountain run around the Kepler Track in Fiordland, New Zealand. This site collects **`r big(nrow(finished))` finishes** by **`r big(sum(people$finishes > 0))` runners** across `r nrow(editions)` races, `r min(editions$season)` to `r max(editions$season)`.

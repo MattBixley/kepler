@@ -91,3 +91,11 @@ test_that("birth years added by hand are used", {
 test_that("every adjusted course has its route recorded", {
   expect_equal(is.na(editions$course_note), editions$course == "standard")
 })
+
+test_that("display names apply to all of a runner's results", {
+  shown <- read_table("display_names.csv") |>
+    inner_join(distinct(results, identity_key, person_id), by = "identity_key")
+  used <- inner_join(results, select(shown, person_id, shown_name = name), by = "person_id")
+  expect_setequal(used$person_id, shown$person_id)
+  expect_equal(used$name, used$shown_name)
+})

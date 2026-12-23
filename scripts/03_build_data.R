@@ -115,6 +115,11 @@ records <- records |>
   left_join(select(birth_years, identity_key, yob_manual = yob, estimated, yob_origin = source), by = "identity_key") |>
   mutate(yob = coalesce(yob_manual, yob))
 
+# Names to show for runners who changed name. `name_official` keeps the original.
+display_names <- read_csv("data/display_names.csv", col_types = "ccc")
+unknown <- setdiff(display_names$identity_key, records$identity_key)
+if (length(unknown)) stop("Unknown keys in data/display_names.csv: ", str_flatten_comma(unknown))
+
 manual <- read_csv("data/manual_links.csv", col_types = "cccc")
 splits <- manual |> filter(action == "split") |> mutate(p = pair_key(key_a, key_b)) |> pull(p)
 keys <- summarise_keys(records)
@@ -161,10 +166,12 @@ review_ids <- links |> filter(decision == "review") |> select(person_a, person_b
 
 records <- records |>
   left_join(ids, by = "identity_key") |>
+  left_join(select(display_names, identity_key, display_name = name), by = "identity_key") |>
   # A linked surname-only row takes the runner's name from their other results.
   arrange(season) |>
   mutate(
     name = if_else(name_unreliable & any(!name_unreliable), last(name[!name_unreliable]), name),
+    name = coalesce(first(display_name, na_rm = TRUE), name),
     person_yob = coalesce(
       first(yob_manual, na_rm = TRUE), suppressWarnings(as.integer(names(which.max(table(yob))))[1])
     ),

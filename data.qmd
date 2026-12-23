@@ -79,6 +79,7 @@ people |>
 | [people.csv](data/people.csv) | One row per runner |
 | [editions.csv](data/editions.csv) | One row per race year |
 | [birth_years.csv](data/birth_years.csv) | Birth years added by hand |
+| [display_names.csv](data/display_names.csv) | Names shown for runners who changed name |
 | [identity_merged.csv](data/identity_merged.csv) | Automatic merges and the reason for each |
 | [identity_review.csv](data/identity_review.csv) | Possible duplicates waiting for a decision |
 

@@ -1191,7 +1191,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1993,KC00001,Russell Prince,M,finished,26,26,21083,standard,1955,duv,38,Christchurch,,,,official,,Russell Prince,FALSE,FALSE,FALSE,FALSE,name:russell prince|M
 1993,KC00071,Ross Redpath,M,finished,27,27,21103,standard,1953,duv,40,Te Anau,,,,official,,Ross Redpath,FALSE,FALSE,FALSE,FALSE,name:ross redpath|M
 1993,KC00781,John McKenzie,M,finished,28,28,21117,standard,,,,Geraldine,,,,official,,John McKenzie,FALSE,FALSE,FALSE,FALSE,name:john mckenzie|M
-1993,KC00782,Andrea Devine,F,finished,29,1,21120,standard,,,,Christchurch,,,,official,,Andrea Devine,FALSE,FALSE,FALSE,FALSE,name:andrea devine|F
+1993,KC00782,Andrea Murray (née Devine),F,finished,29,1,21120,standard,,,,Christchurch,,,,official,,Andrea Devine,FALSE,FALSE,FALSE,FALSE,name:andrea devine|F
 1993,KC00783,Kevin Raven,M,finished,30,29,21167,standard,,,,Wellsford,,,,official,,Kevin Raven,FALSE,FALSE,FALSE,FALSE,name:kevin raven|M
 1993,KC00646,Lawerence Knowler,M,finished,31,30,21277,standard,,,,Invercargill,,,,official,,Lawerence Knowler,FALSE,FALSE,FALSE,FALSE,name:lawerence knowler|M
 1993,KC00182,Dave Mclean,M,finished,32,31,21373,standard,1953,duv,40,Dunedin,,,,official,,Dave Mclean,FALSE,FALSE,FALSE,FALSE,name:dave mclean|M
@@ -1543,7 +1543,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1994,KC00203,Bruce Fraser,M,finished,74,68,23894,standard,1956,duv,38,Te Anau,,,,official,,David Fraser,FALSE,FALSE,TRUE,FALSE,name:1994_fraser|M|2
 1994,KC00189,Mervyn Gilbert,M,finished,75,69,23902,standard,1946,duv,48,Ashburton,,,,official,,Mark Gilbert,FALSE,FALSE,TRUE,FALSE,name:1994_gilbert|M
 1994,KC00494,Benjamin Winders,M,finished,76,70,23913,standard,1966,duv,28,Invercargill,,,,official,,Geoff Winders,FALSE,FALSE,TRUE,FALSE,name:1994_winders|M
-1994,KC00782,Andrea Devine,F,finished,77,7,23974,standard,,,,Christchurch,,,,official,,Robert Devine,FALSE,FALSE,TRUE,FALSE,name:1994_devine|F
+1994,KC00782,Andrea Murray (née Devine),F,finished,77,7,23974,standard,,,,Christchurch,,,,official,,Robert Devine,FALSE,FALSE,TRUE,FALSE,name:1994_devine|F
 1994,KC00342,Bruce Nowell,M,finished,78,71,24040,standard,1951,duv,43,Kurow,,,,official,,Lawerence Nowell,FALSE,FALSE,TRUE,FALSE,name:1994_nowell|M
 1994,KC01006,Stretch,M,finished,79,72,24122,standard,,,,Dunedin,,,,official,,Eric Stretch,FALSE,FALSE,TRUE,FALSE,name:1994_stretch|M
 1994,KC00020,Robina Bodle,F,finished,80,8,24137,standard,1949,duv,45,Queenstown,,,,official,,Andrew Bodle,FALSE,FALSE,TRUE,FALSE,name:1994_bodle|F
@@ -2695,7 +2695,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1998,KC01283,Andrea Murray,F,finished,15,2,21733,standard,,,,Invercargill,,,,official,,Andrea Murray,FALSE,FALSE,FALSE,FALSE,name:andrea murray|F
 1998,KC00804,Paul Helm,M,finished,16,14,21795,standard,1962,duv,36,Wellington,,,,official,,Paul Helm,FALSE,FALSE,FALSE,FALSE,name:paul helm|M
 1998,KC00644,Bruce Robb,M,finished,17,15,21829,standard,1952,duv,46,Balclutha,,,,official,,Bruce Robb,FALSE,FALSE,FALSE,FALSE,name:bruce robb|M
-1998,KC01669,Andrea Murray,F,finished,18,3,21861,standard,,,,Christchurch,,,,official,,Andrea Murray,FALSE,FALSE,FALSE,FALSE,name:andrea murray|F|2
+1998,KC00782,Andrea Murray (née Devine),F,finished,18,3,21861,standard,,,,Christchurch,,,,official,,Andrea Murray,FALSE,FALSE,FALSE,FALSE,name:andrea murray|F|2
 1998,KC01670,James Ure,M,finished,19,16,21923,standard,,,,Wyndham,,,,official,,James Ure,FALSE,FALSE,FALSE,FALSE,name:james ure|M
 1998,KC01671,Joel Baker,M,finished,20,17,22042,standard,,,,United Kingdom,,,,official,,Joel Baker,FALSE,FALSE,FALSE,FALSE,name:joel baker|M
 1998,KC01672,Jenni Adams,F,finished,21,4,22134,standard,1970,duv,28,Nth Canterbury,,,,official,,Jenni Adams,FALSE,FALSE,FALSE,FALSE,name:jenni adams|F

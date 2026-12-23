@@ -8,3 +8,8 @@
 /data-raw/duv/
 /data-raw/official/
 **/*.quarto_ipynb
+
+# Local birth-year notes about named people, not for publishing
+missing_birth_years.md
+birth_year_candidates.md
+fastest_no_age.md

@@ -26,6 +26,7 @@ Install the packages listed in `DESCRIPTION` with `pak::local_install_deps()`, t
 | Download DUV results (about 12 minutes; the site asks for 20 seconds between requests) | `Rscript scripts/01_download_duv.R` |
 | Download the race's spreadsheets | `Rscript scripts/02_download_official.R` |
 | Build the tables in `data/` | `Rscript scripts/03_build_data.R` |
+| List runners with no birth year (a local file, not published) | `Rscript scripts/list_missing_birth_years.R` |
 | Run the tests and data checks | `Rscript tests/testthat.R` |
 | Preview the site | `quarto render`, then `Rscript -e 'servr::httw("_site")'` |
 

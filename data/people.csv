@@ -1025,7 +1025,7 @@ KC01221,Guise,F,,,Guise,1,1,1994,1994,36276,294,surname_only
 KC01226,Dunne,F,,,Dunne,1,1,1994,1994,37876,299,surname_only
 KC01229,McDonald,F,,,McDonald,1,1,1994,1994,38693,302,surname_only
 KC01230,Henstock,M,,,Henstock,1,1,1994,1994,39354,303,surname_only
-KC01231,Blair Martin,M,,,Blair Martin,1,1,1995,1995,18835,6,ok
+KC01231,Blair Martin,M,1975,supplied,Blair Martin,1,1,1995,1995,18835,6,ok
 KC01232,Mike Potter,M,1967,estimated,Mike Potter,2,2,1995,1999,18832,3,ok
 KC01233,Nick Carter,M,1959,duv,Nick Carter,5,5,1994,2005,19390,9,auto_merged
 KC01234,Nick Boyes,M,1976,duv,Nick Boyes,5,5,1994,2005,19505,14,needs_review

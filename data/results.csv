@@ -1775,7 +1775,7 @@ season,person_id,name,sex,status,position,position_sex,time_s,course,yob,yob_sou
 1995,KC00001,Russell Prince,M,finished,3,3,18420,standard,1955,duv,40,Christchurch,,,,official,,Russell Prince,FALSE,FALSE,FALSE,FALSE,name:russell prince|M
 1995,KC00645,Mark Green,M,finished,4,4,18537,standard,1973,duv,22,Te Anau,,,,official,,Mark Green,FALSE,FALSE,FALSE,FALSE,name:mark green|M
 1995,KC00150,Thomas Whitehead,M,finished,5,5,18613,standard,1959,duv,36,Te Awamutu,,,,official,,Thomas Whitehead,FALSE,FALSE,FALSE,FALSE,name:thomas whitehead|M
-1995,KC01231,Blair Martin,M,finished,6,6,18835,standard,,,,Dunedin,,,,official,,Blair Martin,FALSE,FALSE,FALSE,FALSE,name:blair martin|M
+1995,KC01231,Blair Martin,M,finished,6,6,18835,standard,1975,supplied,20,Dunedin,,,,official,,Blair Martin,FALSE,FALSE,FALSE,FALSE,name:blair martin|M
 1995,KC00463,Tony Page,M,finished,7,7,18950,standard,1960,duv,35,Christchurch,,,,official,,Tony Page,FALSE,FALSE,FALSE,FALSE,name:tony page|M
 1995,KC01232,Mike Potter,M,finished,8,8,19003,standard,1967,estimated,28,Auckland,,,,official,,Mike Potter,FALSE,FALSE,FALSE,FALSE,name:mike potter|M
 1995,KC00458,Daniel Simes,M,finished,9,9,19112,standard,1968,duv,27,Invercargill,,,,official,,Daniel Simes,FALSE,FALSE,FALSE,FALSE,name:daniel simes|M
